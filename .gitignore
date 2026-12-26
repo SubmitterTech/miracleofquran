@@ -25,3 +25,8 @@ yarn-error.log*
 package-lock.json
 
 .venv
+
+# editors and tools
+.claude/
+.vscode/
+.idea/
