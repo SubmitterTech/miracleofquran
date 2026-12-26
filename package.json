@@ -21,7 +21,8 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
     "harekele": "node --no-warnings scripts/harekele.mjs",
-    "denetle": "react-scripts test --watchAll=false"
+    "denetle": "react-scripts test --watchAll=false",
+    "belge": "node --no-warnings scripts/elif-belgesi.mjs"
   },
   "eslintConfig": {
     "extends": [
