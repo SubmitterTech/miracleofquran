@@ -1,10 +1,37 @@
 import React, { useState, useEffect, useCallback, useRef, useMemo } from 'react';
 
-import quran from '../assets/quran.json';
+//import quran from '../assets/quran.json';
+import quran from '../assets/quranwithdiacritics.json';
 import counts from '../assets/counts.json';
 import '../App.css';
 import colorMap from '../utils/ColorMap';
 import VerseDetail from '../components/VerseDetail';
+import FormulaHelp from '../components/FormulaHelp';
+import { letters, toPlain } from '../utils/letters';
+
+// Sayım ve arama harekesiz metin üzerinden yapılır, ekranda harekeli metin gösterilir.
+const plainQuran = Object.fromEntries(Object.entries(quran).map(([sno, verses]) => [
+    sno,
+    Object.fromEntries(Object.entries(verses).map(([vno, text]) => [vno, toPlain(text)])),
+]));
+const displayText = (sno, vno) => quran[sno]?.[vno]?.normalize('NFC') || '';
+
+// How the letters are read, in Turkish
+const LETTER_NAMES = {
+    'ا': 'elif', 'ء': 'hemze', 'ب': 'be', 'ت': 'te', 'ث': 'se', 'ج': 'cim', 'ح': 'ha', 'خ': 'hı', 'د': 'dal', 'ذ': 'zel',
+    'ر': 'ra', 'ز': 'ze', 'س': 'sin', 'ش': 'şın', 'ص': 'sad', 'ض': 'dad', 'ط': 'tı', 'ظ': 'zı', 'ع': 'ayn', 'غ': 'gayn',
+    'ف': 'fe', 'ق': 'kaf', 'ك': 'kef', 'ل': 'lam', 'م': 'mim', 'ن': 'nun', 'ه': 'he', 'ة': 'he/te', 'و': 'vav', 'ى': 'ye', 'ي': 'ye',
+};
+
+const NOT_JOINING = 'ادذرزوةء'; // letters that never join the next one
+const JOINER = '\u200D';
+// The joiner is only for painting, copied verses stay clean
+const copyClean = (e) => {
+    const text = String(window.getSelection());
+    if (!text.includes(JOINER)) return;
+    e.clipboardData.setData('text/plain', text.split(JOINER).join(''));
+    e.preventDefault();
+};
 
 function Dev2() {
     const [quranMap, setQuranMap] = useState({});
@@ -20,6 +47,7 @@ function Dev2() {
     const [loadedVerseDetails, setLoadedVerseDetails] = useState([]);
 
     const [occ, setOcc] = useState(0);
+    const [gvt, setGvt] = useState(0);
     const [sosl, setSosl] = useState(0);
 
     const observerVerses = useRef();
@@ -29,12 +57,46 @@ function Dev2() {
     const batchSize = 38;
     const factor = 19;
 
-    function specialCount(letter, c) {
-        if (letter === 'ا') return ((c['ء'] || 0) + (c['ا'] || 0));
-        if (letter === 'ي') return ((c['ى'] || 0) + (c['ي'] || 0) + (c['ئ'] || 0));
-        if (letter === 'ه') return ((c['ه'] || 0) + (c['ة'] || 0));
-        return c[letter] || 0;
-    };
+    const overColor = 'bg-rose-500';
+    const underColor = 'bg-yellow-500';
+    const balancedColor = 'bg-orange-500'; // sums match, some verses do not
+    const perfectColor = 'bg-emerald-600'; // every verse matches
+
+    const arabicLetterValues = useMemo(() =>
+    ({
+        'ا': 1, 'ب': 2, 'ج': 3, 'د': 4, 'ه': 5, 'و': 6, 'ز': 7, 'ح': 8, 'ط': 9,
+        'ي': 10, 'ك': 20, 'ل': 30, 'م': 40, 'ن': 50, 'س': 60, 'ع': 70, 'ف': 80, 'ص': 90,
+        'ق': 100, 'ر': 200, 'ش': 300, 'ت': 400, 'ث': 500, 'خ': 600, 'ذ': 700, 'ض': 800, 'ظ': 900,
+        'غ': 1000,
+        'ء': 1, 'ئ': 10, 'ى': 10, 'ة': 5, 'ؤ': 6
+    }), []);
+
+    const arabicLetters = [
+        'ا', 'ء',
+        'ب', 'ت', 'ث', 'ج', 'ح', 'خ', 'د', 'ذ', 'ر', 'ز', 'س', 'ش', 'ص', 'ض', 'ط', 'ظ', 'ع', 'غ', 'ف', 'ق', 'ك', 'ل', 'م', 'ن', 'ه', 'ة', 'و',
+        'ى', 'ي'
+    ];
+
+    /**
+   * Count all “equivalent” forms of a given Arabic letter.
+   *
+   * @param {string} letter  One of your arabicLetters, e.g. 'ا','ء','و','ؤ',etc.
+   * @param {object} c       Your counts map, e.g. { 'ا':2, 'ء':1, ... }
+   * @returns {number}       Sum of c[...] over every char whose gematria equals this letter’s
+   */
+    const specialCount = useCallback((letter, c) => {
+        // look up this letter’s numeric value (or 0 if missing)
+        const target = arabicLetterValues[letter] || 0;
+
+        // gather every key whose value matches
+        const equivalents = Object
+            .entries(arabicLetterValues)
+            .filter(([, val]) => val === target)
+            .map(([char]) => char);
+
+        // sum up
+        return equivalents.reduce((sum, ch) => sum + (c[ch] || 0), 0);
+    }, [arabicLetterValues]);
 
     const letterMapping = useMemo(() => ({
         ALM: ['م', 'ل', 'ا'],
@@ -42,8 +104,13 @@ function Dev2() {
         ALMR: ['ر', 'م', 'ل', 'ا'],
         ALMS: ['ص', 'م', 'ل', 'ا'],
         KHYAS: ['ص', 'ع', 'ي', 'ه', 'ك'],
+        TH: ['ط', 'ه'],
+        TSM: ['ط', 'س', 'م'],
+        TS: ['ط', 'س'],
         YS: ['س', 'ي'],
         Q: ['ق'],
+        S: ['ص'],
+        HM: ['ح', 'م'],
         HMASQ: ['ح', 'م', 'ع', 'س', 'ق'],
         N: ['ن'],
     }), []);
@@ -59,7 +126,7 @@ function Dev2() {
         return m;
     }, [letterMapping]);
 
-    const [checkHM, setCheckHM] = useState(true);
+    const [checkHM, setCheckHM] = useState(false);
     const [isExactMatchEnabled, setIsExactMatchEnabled] = useState(false);
 
     const [selectedLetters, setSelectedLetters] = useState([]);
@@ -72,36 +139,42 @@ function Dev2() {
         );
     };
 
-
-
-    const arabicLetterValues = useMemo(() =>
-    ({
-        'ا': 1, 'ب': 2, 'ج': 3, 'د': 4, 'ه': 5, 'و': 6, 'ز': 7, 'ح': 8, 'ط': 9,
-        'ي': 10, 'ك': 20, 'ل': 30, 'م': 40, 'ن': 50, 'س': 60, 'ع': 70, 'ف': 80, 'ص': 90,
-        'ق': 100, 'ر': 200, 'ش': 300, 'ت': 400, 'ث': 500, 'خ': 600, 'ذ': 700, 'ض': 800, 'ظ': 900,
-        'غ': 1000,
-        'ء': 1, 'ئ': 10, 'ى': 10, 'ة': 5, 'ؤ': 6
-    }), []);
-
-    const arabicLetters = [
-        'ا', 'ء',
-        'ب', 'ت', 'ث', 'ج', 'ح', 'خ', 'د', 'ذ', 'ر', 'ز', 'س', 'ش', 'ص', 'ض', 'ط', 'ظ', 'ع', 'غ', 'ف', 'ق', 'ك', 'ل', 'م', 'ن', 'ه', 'ة', 'و', 'ؤ',
-        'ى', 'ئ', 'ي'
-    ];
-
     useEffect(() => {
 
-        setQuranMap(quran);
+        setQuranMap(plainQuran);
     }, []);
 
-    function getRegex(f) {
-        const sunLetters = 'تثدذرزسشصضطظنخ';
-        return new RegExp(`(?<![${sunLetters}])(${f})(?![\\u0600-\\u06FF${(f?.slice(-1) === 'ه' || f?.slice(-1) === 'ن') ? '' : '&&[^ا]'}])`, 'g');
-    }
+    // function getRegex(f) {
+    //     const sunLetters = 'تثدذرزسشصضطظنخ';
+    //     return new RegExp(`(?<![${sunLetters}])(${f})(?![\\u0600-\\u06FF${(f?.slice(-1) === 'ه' || f?.slice(-1) === 'ن') ? '' : '&&[^ا]'}])`, 'g');
+    // }
 
 
     const besmele = (quranMap && quranMap['1']) ? quranMap['1']['1'] : null;
     const verseText = (quranMap && quranMap[selectedSura] && quranMap[selectedSura][selectedVerse]) || '';
+
+    const formatDivisible = useCallback((count) => {
+        if (isDivisible(factor, count)) {
+            return `${count} (${factor} x ${count / factor})`;
+        }
+        return count;
+    }, []);
+
+    // Helper function to check if all verses of a Surah are included
+    const isCompleteSurahIncluded = useCallback((sno) => {
+        const surahVerses = filteredVerses.filter(verseObj => verseObj.sno === sno);
+        const totalVersesInSurah = Object.keys(quranMap[sno]).length; // Get total number of verses in the Surah
+        return ((surahVerses.length === totalVersesInSurah) && sno !== '1' && sno !== '9');
+    }, [filteredVerses, quranMap]);
+
+    const includedBesmeleCount = useMemo(() => {
+        const surahSet = new Set(filteredVerses.map(v => v.sno))
+        let extra = 0
+        for (let sno of surahSet) {
+            if (isCompleteSurahIncluded(sno)) extra++
+        }
+        return extra
+    }, [filteredVerses, isCompleteSurahIncluded])
 
     const lc = useMemo(() => {
         if (selectedVerse !== null) {
@@ -122,13 +195,6 @@ function Dev2() {
             }, {});
         };
 
-        // Helper function to check if all verses of a Surah are included
-        const isCompleteSurahIncluded = (sno) => {
-            const surahVerses = filteredVerses.filter(verseObj => verseObj.sno === sno);
-            const totalVersesInSurah = Object.keys(quranMap[sno]).length; // Get total number of verses in the Surah
-            return surahVerses.length === totalVersesInSurah;
-        };
-
         // When no selectedVerse and formula is provided, sum up the letter counts from filteredVerses
         if (formula.trim() !== '') {
             // Keep track of surahs that have already had Besmele included
@@ -139,7 +205,7 @@ function Dev2() {
                 let fullText = verse;
 
                 // Include "Besmele" only once per Surah (if Surah is not 1 or 9, and all verses of the Surah are included)
-                if (sno !== '1' && sno !== '9' && !includedSurahs.has(sno) && isCompleteSurahIncluded(sno)) {
+                if (!includedSurahs.has(sno) && isCompleteSurahIncluded(sno)) {
                     fullText = besmele + verse;
                     includedSurahs.add(sno); // Mark this Surah as having Besmele included
                 }
@@ -158,7 +224,7 @@ function Dev2() {
 
         // Default case if no selectedVerse and no formula
         return {};
-    }, [filteredVerses, formula, besmele, quranMap, verseText, selectedVerse]);
+    }, [filteredVerses, formula, besmele, verseText, selectedVerse, isCompleteSurahIncluded]);
 
 
 
@@ -180,9 +246,9 @@ function Dev2() {
         // Main scan
         const verseList = [];
         let count = 0;
-        let exactCount = 0;
+        let gematrical = 0;
 
-        for (const [sno, content] of Object.entries(quran)) {
+        for (const [sno, content] of Object.entries(plainQuran)) {
             const entry = snoMap[sno];
             for (const [vno, verse] of Object.entries(content)) {
                 const c = getLetterCounts(verse);
@@ -190,69 +256,188 @@ function Dev2() {
 
                 if (checkHM) {
                     if (entry && isLost(entry.letters, entry.counts, vno, c)) {
+                        gematrical += ns;
                         verseList.push({ sno, vno, verse, c, ns });
                     }
 
                 } else if (filter) {
-                    const regex = getRegex(filter);
+                    const regex = new RegExp(filter, 'g');
                     const matches = verse.match(regex) || [];
                     const hc = matches.length;
 
                     if (isExactMatchEnabled) {
                         const ec = verse
                             .split(/\s+/)
-                            .filter(w => w.trim().toLowerCase() === filter.toLowerCase())
+                            .filter(w => w.trim() === filter)
                             .length;
 
                         if (ec > 0) {
-                            count += hc;
-                            exactCount += ec;
+                            count += ec;
+                            gematrical += ns;
                             verseList.push({ sno, vno, verse, hc, ec, c, ns });
                         }
                     } else if (hc > 0) {
                         count += hc;
+                        gematrical += ns;
                         verseList.push({ sno, vno, verse, hc, c, ns });
                     }
 
                 } else if (formula.trim() !== '') {
-                    const sn = +sno, vn = +vno;
-                    formula.trim().split(' ').forEach(f => {
-                        const [s, vr] = f.split(':');
-                        const entryExists = verseList.some(v => v.sno === sno && v.vno === vno);
+                    const sf = formula.trim().split(' ');
+                    const sn = Number(sno);
+                    const vn = Number(vno);
 
-                        if (!entryExists && vr !== undefined) {
-                            if (vr === '' && sn === +s) {
+                    // regex to detect letter‐position formulas like "24.25.نو"
+                    const letterFormulaRegex = /^(\d+(?:\.\d+)*)\.([\u0600-\u06FF]+)$/;
+
+                    for (const f of sf) {
+                        // skip already‐pushed verses
+                        if (verseList.some(v => v.sno === sno && v.vno === vno)) {
+                            continue;
+                        }
+
+                        // --- 1) LETTER‐POSITION FORMULA (e.g. "24.25.نو") ---
+                        const m = f.match(letterFormulaRegex);
+                        if (m) {
+                            const posParts = m[1].split('.').map(Number);
+                            const letters = Array.from(m[2]).reverse();
+                            const stripped = verse.replace(/\s+/g, '');
+
+                            const allMatch = posParts.every((pos, i) => {
+                                if (stripped.length < pos) return false;
+                                const charAtPos = stripped.charAt(pos - 1);
+                                const targetValue = arabicLetterValues[letters[i]] || 0;
+                                const group = Object.keys(arabicLetterValues)
+                                    .filter(k => arabicLetterValues[k] === targetValue);
+                                return group.includes(charAtPos);
+                            });
+
+                            if (allMatch) {
+                                gematrical += ns;
                                 verseList.push({ sno, vno, verse, hc: 0, c, ns });
+                            }
+                            continue;
+                        }
 
-                            } else if (vr.includes('-')) {
-                                const [start, end] = vr.split('-').map(Number);
-                                const okStart = start === 0 ? sn <= end : sn === +s && vn >= start;
-                                const okEnd = end === 0 ? vn >= start : sn === +s && vn <= end;
-                                if (okStart && okEnd) {
+                        // --- 2) LETTER‐ONLY FORMULA (e.g. "نو" or "اا") ---
+                        if (/^[\u0600-\u06FF]+$/.test(f)) {
+                            const lettersArr = Array.from(f);
+                            const freqMap = lettersArr.reduce((acc, l) => {
+                                acc[l] = (acc[l] || 0) + 1;
+                                return acc;
+                            }, {});
+
+                            const allMatch = Object.entries(freqMap).every(([letter, reqCount]) => {
+                                const foundCount = specialCount(letter, c);
+                                return reqCount === 1
+                                    ? foundCount > 0
+                                    : foundCount === reqCount;
+                            });
+
+                            if (allMatch) {
+                                gematrical += ns;
+                                verseList.push({ sno, vno, verse, hc: 0, c, ns });
+                            }
+                            continue;
+                        }
+
+                        // --- 2.5) PURE-NUMBER FORMULA (e.g. "42" or "42 18") ---
+                        if (/^\d+$/.test(f)) {
+                            const required = Number(f);
+                            const actualCount = Object.values(c).reduce((sum, cnt) => sum + cnt, 0);
+                            if (required === actualCount) {
+                                gematrical += ns;
+                                verseList.push({ sno, vno, verse, hc: 0, c, ns });
+                            }
+                            continue;
+                        }
+
+                        // --- 2.75) GEMATRICAL-VALUE FORMULA (e.g. "!361" or "!361 !212") ---
+                        if (/^!(\d+)$/.test(f)) {
+                            const requiredGV = Number(f.slice(1));
+                            if (ns === requiredGV) {
+                                gematrical += ns;
+                                verseList.push({ sno, vno, verse, hc: 0, c, ns });
+                            }
+                            continue;
+                        }
+
+                        // --- 3) NUMERIC‐BASED FORMULAE (unchanged) ---
+                        const [s, vrange] = f.split(':');
+                        if (vrange === undefined) continue;
+
+                        if (vrange === '' && Number(s) === sn) {
+                            gematrical += ns;
+                            verseList.push({ sno, vno, verse, hc: 0, c, ns });
+
+                        } else if (s === '' && vrange !== '' && !vrange.includes('-')) {
+                            if (vn === Number(vrange)) {
+                                gematrical += ns;
+                                verseList.push({ sno, vno, verse, hc: 0, c, ns });
+                            }
+
+                        } else if (vrange.includes('-')) {
+                            const [vstart, vend] = vrange.split('-').map(Number);
+
+                            if (vstart !== 0 && vend === 0) {
+                                if (Number(s) === sn && vstart <= vn) {
+                                    gematrical += ns;
                                     verseList.push({ sno, vno, verse, hc: 0, c, ns });
                                 }
 
-                            } else if (sn === +s && vn === +vr) {
+                            } else if (vstart === 0 && vend !== 0) {
+                                if (Number(s) <= sn && sn <= vend) {
+                                    gematrical += ns;
+                                    verseList.push({ sno, vno, verse, hc: 0, c, ns });
+                                }
+
+                            } else {
+                                if (Number(s) === sn && vstart <= vn && vn <= vend) {
+                                    gematrical += ns;
+                                    verseList.push({ sno, vno, verse, hc: 0, c, ns });
+                                }
+                            }
+
+                        } else {
+                            if (Number(s) === sn && vn === Number(vrange)) {
+                                gematrical += ns;
                                 verseList.push({ sno, vno, verse, hc: 0, c, ns });
                             }
                         }
-                    });
-
-                } else {
+                    }
+                }
+                else {
+                    gematrical += ns;
                     verseList.push({ sno, vno, verse, hc: 0, c, ns });
                 }
             }
         }
 
         setOcc(count);
+
         if (filter) {
+
             console.log(
-                verseList.map(v => `* ${v.sno}:${v.vno.trim()}`).join('\n'),
-                `\n\n\n${exactCount} EXACT MATCH`,
-                `\n${count} TOTAL`
+                verseList.map(v => `${v.sno}, ${v.vno.trim()}`).join('\n')
             );
             console.log('------');
+            console.log(
+                verseList.map(v => `${v.sno}:${v.vno.trim()}`).join(' ')
+            );
+        } else if (checkHM) {
+            console.log(
+                verseList.map(v => `${v.sno}:${v.vno.trim()}`).join(' ')
+            );
         }
+        else if (formula) {
+            console.log(
+                verseList.map(v => `${v.sno}, ${v.vno}`).join('\n')
+            );
+            console.log(
+                verseList.map(v => `${v.sno}:${v.vno}`).join(' ')
+            );
+        }
+        setGvt(gematrical);
         setFilteredVerses(verseList);
 
     }, [
@@ -261,7 +446,9 @@ function Dev2() {
         arabicLetterValues,
         checkHM,
         isExactMatchEnabled,
-        snoMap
+        snoMap,
+        formatDivisible,
+        specialCount
     ]);
 
 
@@ -289,114 +476,57 @@ function Dev2() {
         }
     }
 
-    const lightMatchWords = useCallback((verse) => {
+    const lightMatchWords = useCallback((verse, display = verse) => {
         if (!filter && selectedLetters.length === 0) {
-            return verse; // No highlights needed
+            return display; // No highlights needed
         }
 
-        // =========================
-        // HELPER: highlightLetters
-        // =========================
-        const highlightLetters = (text, baseColor, parentIndex = 0) => {
-            return text.split('').map((char, charIndex) => {
-                if (selectedLetters.includes(char)) {
-                    return (
-                        <span key={`${parentIndex}-${charIndex}`} style={{ color: colorMap[char] }}>
-                            {char}
-                        </span>
-                    );
-                } else {
-                    return (
-                        <span key={`${parentIndex}-${charIndex}`} style={{ color: baseColor }}>
-                            {char}
-                        </span>
-                    );
-                }
-            });
-        };
+        // 1) Colour every character of the plain text
+        const colors = new Array(verse.length).fill('');
+        const EXACT = '#0ea5e9';
+        const PARTIAL = '#22c55e';
+        const paint = (start, end, color) => colors.fill(color, start, end);
+        const wanted = filter ? filter.trim() : '';
 
-        // Check if the filter has more than one word
-        const filterWords = filter !== null ? filter.trim().split(/\s+/) : [];
-        const isMultiWordFilter = filterWords.length > 1;
-
-        if (isMultiWordFilter) {
-            // ==============================================================
-            // MULTI-WORD FILTER LOGIC (MODIFIED TO DISTINGUISH EXACT vs PARTIAL)
-            // ==============================================================
-            const parts = [];
-            let lastIndex = 0;
-
-            // If you need case-insensitive matching, use /.../gi instead of /.../g
-            const regex = new RegExp(filter.trim(), 'g');
-
-            verse.replace(regex, (match, offset) => {
-                // Push text before this match (per-letter highlighting)
-                const beforeMatch = verse.slice(lastIndex, offset);
-                if (beforeMatch) {
-                    parts.push(highlightLetters(beforeMatch, '', `before-${offset}`));
-                }
-
-                // ---- DETERMINE EXACT vs PARTIAL MATCH ----
-                const isStartBoundary =
-                    offset === 0 || /\s/.test(verse[offset - 1]);
-                const isEndBoundary =
-                    offset + match.length === verse.length || /\s/.test(verse[offset + match.length] || '');
-
-                // "Exact" means the match is surrounded by whitespace or start/end of string
-                const isExactMatch = isStartBoundary && isEndBoundary;
-
-                // Highlight color:
-                // - EXACT MATCH => BLUE (#0ea5e9)
-                // - PARTIAL MATCH => GREEN (#22c55e)
-                const highlightColor = isExactMatch ? '#0ea5e9' : '#22c55e';
-
-                // Highlight the matched substring (per-letter as well)
-                parts.push(highlightLetters(match, highlightColor, `match-${offset}`));
-
-                lastIndex = offset + match.length;
-                return match;
-            });
-
-            // Push leftover text after the last match
-            if (lastIndex < verse.length) {
-                const remainder = verse.slice(lastIndex);
-                if (remainder) {
-                    parts.push(highlightLetters(remainder, '', `after-${lastIndex}`));
-                }
+        if (wanted && /\s/.test(wanted)) {
+            for (let at = verse.indexOf(wanted); at !== -1; at = verse.indexOf(wanted, at + wanted.length)) {
+                const end = at + wanted.length;
+                const isExact = (at === 0 || verse[at - 1] === ' ') && (end === verse.length || verse[end] === ' ');
+                paint(at, end, isExact ? EXACT : PARTIAL);
             }
-
-            return <div dir="rtl">{parts}</div>;
-
-        } else {
-            // ==============================================================
-            // SINGLE-WORD FILTER LOGIC (YOUR ORIGINAL WORD-BY-WORD APPROACH)
-            // ==============================================================
-            const words = verse.split(/(\s+)/).map((word, index) => {
-                const wordContainsSelectedLetter = selectedLetters.some((letter) =>
-                    word.includes(letter)
-                );
-
-                // EXACT MATCH
-                if (word === filter?.trim()) {
-                    return highlightLetters(word, '#0ea5e9', index); // Blue
-                }
-                // PARTIAL/STEM MATCH
-                else if ((word.includes(filter) || (word + ' ').includes(filter) || (' ' + word).includes(filter)) && word.match(getRegex(filter?.trim()))) {
-                    return highlightLetters(word, '#22c55e', index); // Green
-                }
-                // WORD CONTAINS A SELECTED LETTER (but no filter match)
-                else if (wordContainsSelectedLetter) {
-                    return highlightLetters(word, '', index);
-                }
-                // NO MATCH AT ALL
-                else {
-                    return <span key={index}>{word}</span>;
-                }
-            });
-
-            return <div dir="rtl">{words}</div>;
+        } else if (wanted) {
+            let at = 0;
+            for (const word of verse.split(' ')) {
+                if (word === wanted) paint(at, at + word.length, EXACT);
+                else if (!isExactMatchEnabled && (' ' + word + ' ').includes(filter)) paint(at, at + word.length, PARTIAL);
+                at += word.length + 1;
+            }
         }
-    }, [filter, selectedLetters]);
+        selectedLetters.forEach((letter) => {
+            for (let at = verse.indexOf(letter); at !== -1; at = verse.indexOf(letter, at + 1)) colors[at] = colorMap[letter];
+        });
+
+        // 2) Carry the colours over to the displayed text, letter by letter
+        const units = letters(display);
+        const tones = colors.filter((_, i) => verse[i] !== ' ');
+        const sameWord = (i) => units[i - 1]?.end === units[i]?.start;
+        // Lam-alif is one crossed shape, so it takes one colour
+        units.forEach(({ ch }, i) => {
+            if (ch === 'ا' && units[i - 1]?.ch === 'ل' && sameWord(i)) {
+                tones[i - 1] = tones[i] = selectedLetters.includes('ل') ? tones[i - 1] : tones[i];
+            }
+        });
+        // Where the colour changes inside a joined word an invisible joiner keeps the letters joined;
+        // without it Safari paints the neighbouring letter
+        const joiner = (i) => (i > 0 && i < units.length && sameWord(i) && !NOT_JOINING.includes(units[i - 1].ch) && units[i].ch !== 'ء' ? JOINER : '');
+        const parts = [];
+        for (let i = 0, end; i < units.length; i = end) {
+            for (end = i + 1; end < units.length && tones[end] === tones[i];) end++;
+            const text = display.slice(i ? units[i].start : 0, units[end]?.start ?? display.length);
+            parts.push(<span key={i} style={tones[i] ? { color: tones[i] } : undefined}>{joiner(i) + text + joiner(end)}</span>);
+        }
+        return <div dir="rtl">{parts}</div>;
+    }, [filter, selectedLetters, isExactMatchEnabled]);
 
     const lastVerseElementRef = useCallback(node => {
         if (observerVerses.current) observerVerses.current.disconnect();
@@ -452,13 +582,6 @@ function Dev2() {
         return (n > 0 && n % f === 0);
     };
 
-    const formatDivisible = (count) => {
-        if (isDivisible(factor, count)) {
-            return `${count} (${factor} x ${count / factor})`;
-        }
-        return count;
-    };
-
     const formatDivisibleOnlyMultiplier = (count) => {
 
         if (isDivisible(factor, count)) {
@@ -467,15 +590,55 @@ function Dev2() {
         return count;
     };
 
+    const surahSummaries = useMemo(() => {
+        if (!checkHM) return [];
+
+        // 1️⃣ init every Sura with zero diffs + no mismatches
+        const summaryMap = {};
+        Object.entries(snoMap).forEach(([sno, { letters }]) => {
+            summaryMap[sno] = {
+                sno,
+                diffs: letters.reduce((acc, l) => ({ ...acc, [l]: 0 }), {}),
+                net: 0,
+                hasMismatch: false
+            };
+        });
+
+        // 2️⃣ accumulate only your HM-mismatched verses
+        filteredVerses.forEach(({ sno, vno, c }) => {
+            const entry = snoMap[sno];
+            if (!entry) return;
+            const { letters, counts: countsObj } = entry;
+
+            // mark that this Sura actually had a mismatch
+            summaryMap[sno].hasMismatch = true;
+
+            letters.forEach(letter => {
+                const expected = countsObj?.[letter]?.[vno] || 0;
+                const actual = specialCount(letter, c);
+                const delta = actual - expected;
+                summaryMap[sno].diffs[letter] += delta;
+                summaryMap[sno].net += delta;
+            });
+        });
+
+        return Object.values(summaryMap);
+    }, [checkHM, snoMap, filteredVerses, specialCount]);
+
+
+
     return (
-        <div className="App fixed w-screen h-full ">
-            <div className={`w-full h-full bg-neutral-600 text-neutral-100 overflow-auto text-xl grid grid-cols-2 grid-rows-12 gap-y-0.5`}>
-                <div className={`row-span-10 col-span-2 lg:row-span-11 h-full w-full grid grid-cols-2 grid-rows-8`}>
+        <div className="App fixed w-screen h-full " onCopy={copyClean}>
+            <div className={`w-full h-full bg-neutral-600 text-neutral-100 overflow-auto text-xl flex flex-col gap-y-0.5`}>
+                <div className={`flex-1 min-h-0 w-full grid grid-cols-2 grid-rows-8`}>
                     <div className="col-span-2 row-span-3 lg:col-span-1 lg:row-span-8 w-full h-full flex flex-col space-y-1 ">
                         <div className="flex w-full lg:px-0.5">
                             <div className="rounded w-full text-lg md:text-xl lg:text-2xl shadow-lg p-2 text-start bg-neutral-400 text-neutral-900 flex flex-wrap justify-between">
                                 <div>
-                                    {`Verses: ` + formatDivisible(filteredVerses.length)}
+                                    {`Verses: ` + formatDivisible(filteredVerses.length + includedBesmeleCount)}
+                                </div>
+                                <div>
+                                    {`GVT: ` + formatDivisible(gvt)}
                                 </div>
                                 <div>
                                     {`Occurance: ` + formatDivisible(occ)}
@@ -484,16 +647,17 @@ function Dev2() {
                         </div>
                         <div className={`h-full w-full overflow-auto`}>
                             <div className={`text-sm md:text-base text-justify w-full h-full px-1 pb-10`}>
-                                <div className={`flex flex-col space-y-1 pt-1 pb-12 text-neutral-600`}>
+                                <div className={`flex flex-col space-y-1 pt-1 pb-12 text-neutral-200`}>
                                     {
                                         loadedVerses.map(({ sno, vno, verse, c, ns }, index) => {
-                                            const isbesmele = parseInt(sno) !== 1 && parseInt(sno) !== 9 && parseInt(vno) === 1;
+                                            const isbesmele = parseInt(sno) !== 1 && parseInt(sno) !== 9 && parseInt(vno) === 1 && isCompleteSurahIncluded(sno);
                                             //let hastobe;
                                             let has;
                                             const entry = snoMap[sno] || { letters: [], counts: {} };
                                             const letters = entry.letters;
                                             const countsObj = entry.counts;        // { '1':42, '2':13, … }
                                             const hasHM = letters.length > 0;
+                                            const cc = verse.replace(/\s+/g, '').length;
 
                                             if (formula) {
 
@@ -583,8 +747,8 @@ function Dev2() {
                                                                     <div dir="ltr" className="text-neutral-900">
                                                                         {sno}:{0}
                                                                     </div>
-                                                                    <div dir="rtl" className="w-full">
-                                                                        {lightMatchWords(besmele)}
+                                                                    <div dir="rtl" className="w-full font-arabic text-xl md:text-2xl">
+                                                                        {lightMatchWords(besmele, displayText('1', '1'))}
                                                                     </div>
                                                                 </div>
                                                             </div>
@@ -597,26 +761,18 @@ function Dev2() {
                                                                     onClick={() => handleSelectedVerse(sno, vno)}
                                                                     dir="ltr" className="text-sky-500 flex flex-col h-full justify-between w-1/6 p-1 cursor-pointer bg-neutral-900 rounded-l">
                                                                     {sno}:{vno}
+                                                                    <div className='text-nowrap text-sm text-neutral-400'>{formatDivisible(cc)}</div>
                                                                     <div className='text-nowrap text-sm text-neutral-400'>{formatDivisible(ns)}</div>
                                                                 </div>
-                                                                <div dir="rtl" className={` ${hasHM > 0 ? `w-3/4` : `w-full p-1.5`}  p-1 cursor-auto`}>
-                                                                    {lightMatchWords(verse)}
+                                                                <div dir="rtl" className={` ${hasHM > 0 ? `w-3/4` : `w-full p-1.5`}  p-1 cursor-auto font-arabic text-xl md:text-2xl !leading-loose`}>
+                                                                    {lightMatchWords(verse, displayText(sno, vno))}
                                                                 </div>
-
-                                                                {/* <div dir="ltr" className="text-teal-400/70 text-sm flex items-center justify-center w-10">
-                                  {index + 1}
-                                </div> */}
-
-                                                                {hasHM > 0 && <div dir="ltr" className={`min-w-24 flex flex-col text-sm `}>
-                                                                    {/* <div className="flex w-full items-center justify-between p-2 bg-neutral-950 rounded text-nowrap space-x-1">
-                                    <div className="text-neutral-500 text-xs ">{`TO BE`}</div>
-                                    <div dir="rtl">{hastobe}</div>
-                                  </div> */}
-                                                                    <div className="flex w-full items-center justify-between p-1.5 h-full text-nowrap border-l border-neutral-600">
-                                                                        {/* <div className="text-neutral-500 text-xs">{`HAS`}</div> */}
-                                                                        <div className={`w-full text-base flex justify-center px-1`} dir="rtl">{has}</div>
+                                                                {hasHM > 0 &&
+                                                                    <div dir="ltr" className={`min-w-24 flex flex-col text-sm `}>
+                                                                        <div className="flex w-full items-center justify-between p-1.5 h-full text-nowrap border-l border-neutral-600">
+                                                                            <div className={`w-full text-base flex justify-center px-1`} dir="rtl">{has}</div>
+                                                                        </div>
                                                                     </div>
-                                                                </div>
                                                                 }
                                                             </div>
                                                         </div>
@@ -630,30 +786,35 @@ function Dev2() {
                         </div>
                     </div>
                     <div className="col-span-2 row-span-5 lg:col-span-1 lg:row-span-8 w-full h-full flex flex-col space-y-1 ">
-                        <div className="flex w-full lg:px-0.5">
+                        <div className="flex flex-col w-full lg:px-0.5">
                             <div className="rounded w-full text-lg md:text-xl lg:text-2xl shadow-lg shadow-neutral-800 text-center px-2 py-1.5 bg-neutral-400 text-neutral-900 flex justify-between ">
 
                                 <div className={`flex items-center space-x-2 w-2/3 lg:w-3/4 justify-between`}>
                                     <div>Formula:</div>
-                                    <input
-                                        type="text"
-                                        disabled={filter}
-                                        className=" w-full p-0.5 px-2 text-start bg-neutral-500/80 rounded shadow-inner placeholder:text-neutral-100/50"
-                                        value={formula || ''}
-                                        onChange={(e) => setFormula(e.target.value)}
-                                        placeholder={`${selectedVerse ? `${selectedSura}:${selectedVerse}` : `formula e.g. 3:18 33:7 33:40`}`}
-                                    />
+                                    <div className="relative w-full">
+                                        <input
+                                            type="text"
+                                            disabled={filter}
+                                            className=" w-full p-0.5 pl-2 pr-9 text-start bg-neutral-500/80 rounded shadow-inner placeholder:text-neutral-100/50"
+                                            value={formula || ''}
+                                            onChange={(e) => setFormula(e.target.value)}
+                                            placeholder={`${selectedVerse ? `${selectedSura}:${selectedVerse}` : `formula e.g. 3:18 33:7 33:40`}`}
+                                        />
+                                        <FormulaHelp onPick={(f) => { setFilter(null); setCheckHM(false); setFormula(f); }} />
+                                    </div>
                                 </div>
                                 <div className={`flex items-center w-1/2 pl-2`}>
                                     <button className={`flex justify-center`} onClick={() => setCheckHM(!checkHM)}>
                                         {checkHM ?
-                                            (<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className={`w-8 h-8`}>
-                                                <path fillRule="evenodd" d="M4.848 2.771A49.144 49.144 0 0 1 12 2.25c2.43 0 4.817.178 7.152.52 1.978.292 3.348 2.024 3.348 3.97v6.02c0 1.946-1.37 3.678-3.348 3.97a48.901 48.901 0 0 1-3.476.383.39.39 0 0 0-.297.17l-2.755 4.133a.75.75 0 0 1-1.248 0l-2.755-4.133a.39.39 0 0 0-.297-.17 48.9 48.9 0 0 1-3.476-.384c-1.978-.29-3.348-2.024-3.348-3.97V6.741c0-1.946 1.37-3.68 3.348-3.97ZM6.75 8.25a.75.75 0 0 1 .75-.75h9a.75.75 0 0 1 0 1.5h-9a.75.75 0 0 1-.75-.75Zm.75 2.25a.75.75 0 0 0 0 1.5H12a.75.75 0 0 0 0-1.5H7.5Z" clipRule="evenodd" />
-                                            </svg>)
+                                            (<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="size-9">
+                                                <path fillRule="evenodd" d="M2.25 2.25a.75.75 0 0 0 0 1.5H3v10.5a3 3 0 0 0 3 3h1.21l-1.172 3.513a.75.75 0 0 0 1.424.474l.329-.987h8.418l.33.987a.75.75 0 0 0 1.422-.474l-1.17-3.513H18a3 3 0 0 0 3-3V3.75h.75a.75.75 0 0 0 0-1.5H2.25Zm6.04 16.5.5-1.5h6.42l.5 1.5H8.29Zm7.46-12a.75.75 0 0 0-1.5 0v6a.75.75 0 0 0 1.5 0v-6Zm-3 2.25a.75.75 0 0 0-1.5 0v3.75a.75.75 0 0 0 1.5 0V9Zm-3 2.25a.75.75 0 0 0-1.5 0v1.5a.75.75 0 0 0 1.5 0v-1.5Z" clipRule="evenodd" />
+                                            </svg>
+                                            )
                                             :
-                                            (<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className={`w-8 h-8`}>
-                                                <path strokeLinecap="round" strokeLinejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z" />
-                                            </svg>)}
+                                            (<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-9">
+                                                <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0-1 3m8.5-3 1 3m0 0 .5 1.5m-.5-1.5h-9.5m0 0-.5 1.5M9 11.25v1.5M12 9v3.75m3-6v6" />
+                                            </svg>
+                                            )}
                                     </button>
 
                                     <button className={`flex justify-center`} onClick={() => setFilter(null)}>
@@ -661,14 +822,14 @@ function Dev2() {
                                             <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
                                         </svg>
                                     </button>
-                                    <div className=" w-full flex items-center space-x-2">
+                                    <div className=" w-full flex items-center space-x-2 mr-2">
                                         <div>Filter:</div>
                                         <input
                                             type="text"
                                             dir={`rtl`}
                                             className=" w-full p-0.5 px-2 text-start bg-neutral-500/80 rounded shadow-inner placeholder:text-neutral-100/50"
                                             value={filter === null ? '' : filter}
-                                            onChange={(e) => setFilter(e.target.value)}
+                                            onChange={(e) => setFilter(e.target.value === '' ? null : e.target.value)}
                                             placeholder={`N / A`}
                                         />
                                     </div>
@@ -684,13 +845,51 @@ function Dev2() {
                                     </button>
                                 </div>
                             </div>
+                            {checkHM && surahSummaries.length > 0 && (
+                                <div className="flex space-x-1.5 overflow-x-auto mt-4 px-1 pb-4 select-none cursor-pointer">
+                                    {surahSummaries.map(({ sno, net, diffs, hasMismatch }) => {
+                                        let colorClass;
+                                        if (net > 0) colorClass = overColor;
+                                        else if (net < 0) colorClass = underColor;
+                                        else if (hasMismatch) colorClass = balancedColor;
+                                        else colorClass = perfectColor;
 
+                                        return (
+                                            <div
+                                                key={sno}
+                                                onClick={(_) => { setFormula(`${sno}:`); setSelectedSura(sno); setSelectedVerse(null); setCheckHM(false); }}
+                                                title={Object.entries(diffs)
+                                                    .filter(([, d]) => d !== 0)
+                                                    .map(([l, d]) => `${l}${d > 0 ? `+${d}` : d}`)
+                                                    .join(', ')
+                                                }
+                                                className={`
+            relative flex-shrink-0 flex items-end pb-1.5
+            justify-center w-9 h-11 rounded text-white font-bold
+            text-lg shadow-black shadow ${colorClass}
+          `}
+                                            >
+                                                {sno}
+                                                {!hasMismatch && (
+                                                    <span className="absolute -top-0.5 right-0.5 text-xs">✓</span>
+                                                )}
+                                                {net !== 0 && (
+                                                    <span className="absolute -top-0.5 right-0.5 text-xs rounded text-neutral-900">
+                                                        {net > 0 ? `+${net}` : net}
+                                                    </span>
+                                                )}
+                                            </div>
+                                        );
+                                    })}
+                                </div>
+                            )}
                         </div>
                         <div className={`overflow-auto h-full w-full pt-2 pr-0.5 pl-1 pb-14`}>
                             {selectedVerse ?
                                 (
                                     <VerseDetail
                                         quranMap={quranMap}
+                                        displayText={displayText}
                                         handleSelectedWord={handleSelectedWord}
                                         filter={filter}
                                         selectedLetters={selectedLetters}
@@ -708,6 +907,7 @@ function Dev2() {
                                                     key={`${sno}-${vno}-detail`}>
                                                     <VerseDetail
                                                         quranMap={quranMap}
+                                                        displayText={displayText}
                                                         handleSelectedWord={handleSelectedWord}
                                                         filter={filter}
                                                         selectedLetters={selectedLetters}
@@ -726,16 +926,23 @@ function Dev2() {
                         </div>
                     </div>
                 </div>
-                <div className={`col-span-2 row-span-2 w-full h-full bg-neutral-600 relative z-50`}>
-                    <div dir={'ltr'} className={`h-full w-full flex flex-wrap p-0.5 gap-0.5 absolute `}>
+                <div className={`flex-none w-full bg-neutral-600 relative z-50`}>
+                    {isDivisible(factor, sosl) &&
+                        <div className={`absolute bottom-full mb-16 left-1/2 -translate-x-1/2 text-3xl text-nowrap bg-sky-500 p-3 rounded-lg flex select-none items-center justify-center shadow-lg shadow-black`}>
+                            {formatDivisible(sosl)}
+                        </div>}
+                    <div dir={'ltr'} className={`w-full grid grid-cols-11 md:grid-cols-[repeat(16,minmax(0,1fr))] lg:grid-cols-[repeat(31,minmax(0,1fr))] p-0.5 gap-0.5`}>
                         {arabicLetters.map((letter, index) => (
                             <div
                                 key={`${index}${letter}`}
                                 onClick={() => toggleLetterSelection(letter)}
-                                className={`relative grow rounded cursor-pointer flex flex-col justify-between py-1 transition-transform ${selectedLetters.includes(letter) ? `-translate-y-7 ring-1 ring-sky-500` : ``}  ${lc[letter] ? `bg-neutral-900` : `bg-neutral-800/50`}  ${isDivisible(factor, lc[letter]) || (isDivisible(factor, sosl) && selectedLetters.includes(letter)) ? `border-t-4 border-sky-500` : ``}  `}
+                                className={`relative rounded border-t-4 cursor-pointer flex flex-col justify-between py-1 transition-transform ${selectedLetters.includes(letter) ? `-translate-y-7 ring-1 ring-sky-500` : ``}  ${lc[letter] ? `bg-neutral-900` : `bg-neutral-800/50`}  ${isDivisible(factor, lc[letter]) || (isDivisible(factor, sosl) && selectedLetters.includes(letter)) ? `border-sky-500` : `border-transparent`}  `}
                                 dir="rtl">
                                 <div className={`text-lg md:text-xl lg:text-3xl min-w-6 w-full flex items-center md:items-end justify-center  ${lc[letter] ? ` brightness-100` : ` brightness-50`}`} style={{ color: colorMap[letter] }}>
                                     {letter}
+                                </div>
+                                <div dir="ltr" className={`text-[9px] md:text-xs lg:text-[9px] xl:text-[11px] leading-4 tracking-tight text-nowrap flex justify-center ${lc[letter] ? `text-neutral-200` : `text-neutral-400`}`}>
+                                    {`(${LETTER_NAMES[letter]})`}
                                 </div>
                                 {isDivisible(factor, lc[letter]) &&
                                     <div dir="ltr" className={`absolute whitespace-pre-line -top-8 left-0 text-xs text-nowrap w-full py-1  rounded text-neutral-950 ${selectedLetters.includes(letter) ? `bg-sky-500` : `bg-sky-500/90`}`}>
@@ -749,14 +956,10 @@ function Dev2() {
                         ))}
                     </div>
                 </div>
-                {isDivisible(factor, sosl) ?
-                    (<div className={`absolute z-10 text-3xl bg-sky-500 p-3 rounded-lg bottom-36 lg:bottom-28 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex select-none items-center justify-center shadow-lg shadow-black`}>
-                        {formatDivisible(sosl)}
-                    </div>) :
-                    (sosl > 0 &&
-                        <div className={`absolute z-10 text-xl bg-neutral-500 px-2 py-1.5 rounded-lg top-6 left-1/4 transform -translate-x-1/2 -translate-y-1/2 flex select-none items-center justify-center shadow-md shadow-black`}>
-                            {sosl}
-                        </div>)}
+                {sosl > 0 && !isDivisible(factor, sosl) &&
+                    <div className={`absolute z-10 text-xl bg-neutral-600 px-2 py-2.5 rounded-lg top-6 left-1/4 transform -translate-x-1/2 -translate-y-1/2 flex select-none items-center justify-center shadow-lg shadow-black`}>
+                        {`SLC: ` + sosl}
+                    </div>}
             </div>
         </div>
     );

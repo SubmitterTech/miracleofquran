@@ -1,7 +1,7 @@
 import colorMap from '../utils/ColorMap';
 import React, { useState, useEffect } from 'react';
 
-const VerseDetail = ({ quranMap, handleSelectedWord, filter, selectedLetters, arabicLetterValues, surano, verseno, lightMatchWords, single = true }) => {
+const VerseDetail = ({ quranMap, displayText, handleSelectedWord, filter, selectedLetters, arabicLetterValues, surano, verseno, lightMatchWords, single = true }) => {
     // 1. Keep track of total gematrical value in a React state
     const [totalGemValue, setTotalGemValue] = useState(0);
     const factor = 19;
@@ -37,6 +37,8 @@ const VerseDetail = ({ quranMap, handleSelectedWord, filter, selectedLetters, ar
         }
     }, [quranMap, surano, verseno, arabicLetterValues]);
 
+    const displayWords = displayText ? displayText(surano, verseno).split(' ') : [];
+
     return (
         <div className={`flex flex-col space-y-1 px-1 rounded border border-black relative w-full`}>
             {/* <div
@@ -62,8 +64,8 @@ const VerseDetail = ({ quranMap, handleSelectedWord, filter, selectedLetters, ar
                         <div className={`px-1 text-lg w-full text-center font-semibold ${filter === word.trim() ? "text-amber-600 " : "text-amber-400  "}`}>
                             {index + 1}
                         </div>
-                        <div className={`p-1.5 w-full `} >
-                            {lightMatchWords(word)}
+                        <div className={`p-1.5 w-full font-arabic text-2xl !leading-relaxed`} >
+                            {lightMatchWords(word, displayWords[index])}
                         </div>
                     </div>
                 ))}
