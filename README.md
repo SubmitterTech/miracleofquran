@@ -53,3 +53,8 @@ A Great Prophecy*
 #### These two letters prefix Sura 36. The letter “Y” occurs in this sura 237 times, while the letter “S” (Seen) occurs 48 times. The total of both letters is 285, 19x15.
 
 #### It is noteworthy that the letter “Y” is written in the Quran in two forms; one is obvious and the other is subtle. The subtle form of the letter may be confusing to those who are not thoroughly familiar with the Arabic language. A good example is the word “Araany ارينى ” which is mentioned twice in 12:36. The letter “Y” is used twice in this word, the first “Y” is subtle and the second is obvious. Sura 36 does not contain a single “Y” of the subtle type. This is a remarkable phenomenon, and one that does not normally occur in a long sura like Sura 36. In my book QURAN: VISUAL PRESENTATION OF THE MIRACLE (Islamic Productions, 1982) every “Y” and “S” in Sura 36 is marked with a star.
+
+# LICENSE
+The project is free for everyone, may not be used to make money, and may not be changed: [CC BY-NC-ND 4.0](LICENSE.md). The mushaf is outside this license. It belongs to GOD, and everyone may do with it as they wish.
+
+Proje herkese ücretsizdir, para kazanmak için kullanılamaz ve değiştirilemez: [CC BY-NC-ND 4.0](LICENSE.md). Mushaf bu lisansın dışındadır. TANRI'ya aittir, dileyen dilediğini yapabilir.
