@@ -1,6 +1,7 @@
 // Mushafı herkesin kullanabileceği biçimlerde mushaf/ klasörüne yazar.
 //   npm run mushaf          JSON, CSV, TXT, XML, SQLite, Excel, EPUB, fark listesi, özetler
-//   npm run mushaf -- --pdf  ayrıca PDF (Chrome gerekir; yolu CHROME değişkeniyle verilebilir)
+//   npm run mushaf -- --pdf     ayrıca PDF (Chrome gerekir; yolu CHROME değişkeniyle verilebilir)
+//   npm run mushaf -- --renkli  ayrıca her harfi kendi renginde PDF
 import { execFileSync } from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -11,7 +12,9 @@ import { pathToFileURL } from 'node:url';
 import { countOf } from '../src/utils/letters.js';
 import { SURE_ADLARI } from '../src/utils/sureler.js';
 import { esle, harfleri } from './esle.mjs';
+import { isaretleriAyir } from './isaret.mjs';
 import { ayetler, harekeli, harekesiz, kaynakMetin, yol } from './kaynak.mjs';
+import { RENK_STILI, boya, renkSeti } from './renk.mjs';
 import { zip } from './zip.mjs';
 
 const { metin: kaynak, adlar } = kaynakMetin();
@@ -63,37 +66,44 @@ yaz('quran.xlsx', zip([
 
 // Hafs yazı tipi bu rakamları ayet gülünün içinde çizer
 const rakam = (n) => String(n).replace(/\d/g, (r) => String.fromCharCode(0x660 + Number(r)));
-const sureHtml = (s) => `<section id="s${s}"><h2><span>${rakam(s)}</span> ${x(adlar[s])}</h2>${s !== 1 && s !== 9 ? `<p class="b">${BESMELE}</p>` : ''}<p>${Object.entries(METIN.diacritics[s]).map(([v, t]) => `${t}\u00A0<span class="n">${rakam(v)}</span>`).join(' ')}</p></section>`;
+const sureHtml = (s, yazi = (t) => t) => `<section id="s${s}"><h2><span>${rakam(s)}</span> ${x(adlar[s])}</h2>${s !== 1 && s !== 9 ? `<p class="b">${yazi(BESMELE)}</p>` : ''}<p>${Object.entries(METIN.diacritics[s]).map(([v, t]) => `${yazi(t)}\u00A0<span class="n">${rakam(v)}</span>`).join(' ')}</p></section>`;
 const STIL = `@font-face{font-family:Hafs;src:url(Hafs.ttf)}
 body{margin:0;direction:rtl;font-family:Hafs,serif;color:#111}
 h2{margin:1.4em 2px .5em;padding:.25em .6em;border:1.5px solid #1d3f8f;border-radius:.4em;color:#1d3f8f;font-weight:400;text-align:center;break-after:avoid;page-break-after:avoid}
 p{margin:0;line-height:2.15;text-align:justify}
 .b{text-align:center;break-after:avoid;page-break-after:avoid}.n{color:#1d3f8f;white-space:nowrap}
 .on{direction:ltr;text-align:center;font-family:Georgia,serif;line-height:1.6}`;
-const ON = '<section class="on"><h1 lang="ar" dir="rtl">ٱلْقُرْءَانُ</h1><p>In the name of GOD, Most Gracious, Most Merciful.</p><p>The mushaf belongs to GOD. No one owns it and no license covers it. Everyone may read, copy, print and use it as they wish.</p><p>Mushaf TANRI&#8217;ya aittir. Kimsenin malı değildir, hiçbir lisans kapsamında değildir. Dileyen okur, kopyalar, basar, dilediği gibi kullanır.</p><p>How this text was reached: docs/MUSHAF.md in the project&#8217;s repository.</p></section>';
+const ON = '<section class="on"><h1 lang="ar" dir="rtl">الْقُرْءَانُ</h1><p>In the name of GOD, Most Gracious, Most Merciful.</p><p>The mushaf belongs to GOD. No one owns it and no license covers it. Everyone may read, copy, print and use it as they wish.</p><p>Mushaf TANRI&#8217;ya aittir. Kimsenin malı değildir, hiçbir lisans kapsamında değildir. Dileyen okur, kopyalar, basar, dilediği gibi kullanır.</p></section>';
 const sureler = Object.keys(adlar).map(Number), font = fs.readFileSync(yol('src/assets/Hafs.ttf'));
 const sayfa = (baslik, govde) => `<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="ar" xml:lang="ar" dir="rtl"><head><meta charset="utf-8"/><title>${x(baslik)}</title><link rel="stylesheet" href="stil.css"/></head><body>${govde}</body></html>`;
 yaz('quran.epub', zip([
     ['mimetype', 'application/epub+zip', false],
     ['META-INF/container.xml', '<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="q/icerik.opf" media-type="application/oebps-package+xml"/></rootfiles></container>'],
-    ['q/icerik.opf', `<?xml version="1.0" encoding="UTF-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id" xml:lang="ar"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">urn:sha256:${crypto.createHash('sha256').update(JSON.stringify(METIN.diacritics)).digest('hex')}</dc:identifier><dc:title>ٱلْقُرْءَان</dc:title><dc:language>ar</dc:language><dc:rights>The mushaf belongs to GOD. No license covers it.</dc:rights><meta property="dcterms:modified">2026-12-26T00:00:00Z</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="on" href="on.xhtml" media-type="application/xhtml+xml"/><item id="stil" href="stil.css" media-type="text/css"/><item id="hafs" href="Hafs.ttf" media-type="font/ttf"/>${sureler.map((s) => `<item id="s${s}" href="s${s}.xhtml" media-type="application/xhtml+xml"/>`).join('')}</manifest><spine page-progression-direction="rtl"><itemref idref="on"/>${sureler.map((s) => `<itemref idref="s${s}"/>`).join('')}</spine></package>`],
-    ['q/nav.xhtml', sayfa('ٱلْقُرْءَان', `<nav epub:type="toc"><ol>${sureler.map((s) => `<li><a href="s${s}.xhtml">${x(adlar[s])}</a></li>`).join('')}</ol></nav>`)],
-    ['q/on.xhtml', sayfa('ٱلْقُرْءَان', ON)],
+    ['q/icerik.opf', `<?xml version="1.0" encoding="UTF-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id" xml:lang="ar"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">urn:sha256:${crypto.createHash('sha256').update(JSON.stringify(METIN.diacritics)).digest('hex')}</dc:identifier><dc:title>الْقُرْءَان</dc:title><dc:language>ar</dc:language><dc:rights>The mushaf belongs to GOD. No license covers it.</dc:rights><meta property="dcterms:modified">2026-12-26T00:00:00Z</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="on" href="on.xhtml" media-type="application/xhtml+xml"/><item id="stil" href="stil.css" media-type="text/css"/><item id="hafs" href="Hafs.ttf" media-type="font/ttf"/>${sureler.map((s) => `<item id="s${s}" href="s${s}.xhtml" media-type="application/xhtml+xml"/>`).join('')}</manifest><spine page-progression-direction="rtl"><itemref idref="on"/>${sureler.map((s) => `<itemref idref="s${s}"/>`).join('')}</spine></package>`],
+    ['q/nav.xhtml', sayfa('الْقُرْءَان', `<nav epub:type="toc"><ol>${sureler.map((s) => `<li><a href="s${s}.xhtml">${x(adlar[s])}</a></li>`).join('')}</ol></nav>`)],
+    ['q/on.xhtml', sayfa('الْقُرْءَان', ON)],
     ['q/stil.css', STIL],
     ['q/Hafs.ttf', font],
     ...sureler.map((s) => [`q/s${s}.xhtml`, sayfa(adlar[s], sureHtml(s))]),
 ]));
 
-if (process.argv.includes('--pdf')) {
+// Yazı alanı satırdan 4 mm geniştir: Chrome alanın dışını keser, satır başındaki ve sonundaki işaretler taşabilir
+function pdfYaz(ad, { yazi, stil = '', son = '', secenek = [] } = {}) {
     const chrome = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
     const gecici = fs.mkdtempSync(path.join(os.tmpdir(), 'mushaf-'));
     fs.writeFileSync(path.join(gecici, 'Hafs.ttf'), font);
-    fs.writeFileSync(path.join(gecici, 'q.html'), `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>ٱلْقُرْءَان</title><style>${STIL}
-@page{size:A5;margin:14mm 13mm 16mm;@bottom-center{content:counter(page);font:9pt Georgia,serif;color:#1d3f8f}}
-body{font-size:17pt}.on{break-after:page;padding-top:45mm;font-size:12pt}.on h1{font:400 40pt Hafs;color:#1d3f8f;margin:0 0 10mm}.on p{text-align:center;margin:0 4mm 5mm}</style></head><body>${ON}${sureler.map(sureHtml).join('')}</body></html>`);
-    execFileSync(chrome, ['--headless=new', '--disable-gpu', `--user-data-dir=${path.join(gecici, 'profil')}`, '--no-pdf-header-footer', '--virtual-time-budget=20000', `--print-to-pdf=${yol('mushaf', 'quran.pdf')}`, pathToFileURL(path.join(gecici, 'q.html')).href], { stdio: 'ignore', timeout: 240000 });
+    fs.writeFileSync(path.join(gecici, 'q.html'), `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>الْقُرْءَان</title><style>${STIL}
+@page{size:A5;margin:14mm 9mm 16mm;@bottom-center{content:counter(page);font:9pt Georgia,serif;color:#1d3f8f}}
+body{font-size:17pt;padding:0 4mm}.on{break-after:page;padding-top:45mm;font-size:12pt}.on h1{font:400 40pt Hafs;color:#1d3f8f;margin:0 0 10mm}.on p{text-align:center;margin:0 4mm 5mm}${stil}</style></head><body>${ON}${sureler.map((s) => sureHtml(s, yazi)).join('')}${son}</body></html>`);
+    execFileSync(chrome, ['--headless=new', '--disable-gpu', `--user-data-dir=${path.join(gecici, 'profil')}`, '--no-pdf-header-footer', '--virtual-time-budget=20000', ...secenek, `--print-to-pdf=${yol('mushaf', ad)}`, pathToFileURL(path.join(gecici, 'q.html')).href], { stdio: 'ignore', timeout: 240000 });
     fs.rmSync(gecici, { recursive: true, force: true });
+    const { pdf, n } = isaretleriAyir(fs.readFileSync(yol('mushaf', ad)), font);
+    yaz(ad, pdf);
+    console.log(`${ad}: üst üste binen ${n} işaret ayrıldı`);
 }
+if (process.argv.includes('--pdf')) pdfYaz('quran.pdf');
+// 300 binden fazla renkli parçanın etiket ağacı dosyayı şişirir, o yüzden etiketsiz
+if (process.argv.includes('--renkli')) pdfYaz('quran-colored.pdf', { yazi: boya, stil: RENK_STILI, son: renkSeti(JSON.stringify(METIN.diacritics)), secenek: ['--disable-pdf-tagging'] });
 
 // ---- Kaynak metinden farklar ----
 

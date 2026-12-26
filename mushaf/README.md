@@ -9,6 +9,7 @@
 | File · Dosya | For · Ne için |
 |---|---|
 | [quran.pdf](quran.pdf) | Reading and printing, with diacritics · Okumak ve basmak için, harekeli |
+| [quran-colored.pdf](quran-colored.pdf) | Every letter in its own color, color key on the last page · Her harf kendi renginde, renkler son sayfada |
 | [quran.epub](quran.epub) | Reading on a phone, with diacritics · Telefonda okumak için, harekeli |
 | [quran.xlsx](quran.xlsx) | Excel, both texts side by side · Excel, iki metin yan yana |
 | [quran.sqlite](quran.sqlite) | Database, both texts · Veritabanı, iki metin |
