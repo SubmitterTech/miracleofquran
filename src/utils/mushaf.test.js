@@ -175,7 +175,7 @@ test('her kanıt resminin dosyası, künyesi ve kaynağı vardır; gösterdiği 
     l.forEach((x) => {
         expect([x.dosya, x.soz.tr && x.soz.en ? 'tam' : 'eksik']).toEqual([x.dosya, 'tam']);
         x.yer.forEach((y) => { const [s, v] = y.split(':'); expect([x.dosya, y, x.kelime[y].every((n) => harekesiz[s][v].split(' ')[n])]).toEqual([x.dosya, y, true]); });
-        if (x.tur === 'yazma' || x.tur === 'ceviri') expect(x).toMatchObject({ kurum: { en: expect.any(String) }, no: { en: expect.any(String) }, yaprak: expect.any(String), kaynak: expect.stringMatching(/^https:\/\/corpuscoranicum\.org\/en\/manuscripts\/\d+\/page\/\d+[rv]$/) });
+        if (x.tur === 'yazma' || x.tur === 'ceviri') expect(x).toMatchObject({ kurum: { en: expect.any(String) }, no: { en: expect.any(String) }, yaprak: expect.any(String), kaynak: expect.stringMatching(/^https:\/\/(corpuscoranicum\.org\/en\/manuscripts\/\d+\/page\/\d+[rv]|archive\.org\/details\/\w+\/page\/n\d+\/mode\/1up)$/) });
         if (x.tur === 'yazma') expect([x.dosya, typeof x.hak]).toEqual([x.dosya, 'string']);
         if (x.tur === 'ceviri') expect([x.dosya, !!x.ceviriyazi]).toEqual([x.dosya, true]);
         // yayımlanmış çevriyazıdaki harfler, noktaları kalkınca bizim okuduğumuzdur
@@ -184,6 +184,22 @@ test('her kanıt resminin dosyası, künyesi ve kaynağı vardır; gösterdiği 
         if (x.yazi) x.yer.filter((y) => x.benzer !== true && !x.benzer?.includes(y)).forEach((y) => { const [s, v] = y.split(':'), w = harekesiz[s][v].split(' '); expect([x.dosya, y, x.yazi[y].filter((g, i) => !ayni(w[x.kelime[y][i]], g))]).toEqual([x.dosya, y, []]); });
     });
     expect(l.filter((x) => x.benzer).map((x) => x.dosya.replace('.jpg', ''))).toEqual(['7-95-arabe-328', '7-95-or-2165', '7-204-or-2165', '10-28-we-ii-1913', '10-28-e-20', '31-32-is-1615', '32-9-ma-vi-165', '32-15-ma-vi-165', '32-22-ma-vi-165']);
+});
+
+test('lam yalnız 11:70 ve 30:21’de kaynaktan bir eksiktir, ikisini de basılı sayı ister', () => {
+    const lam = (t) => countOf(t, 'ل'), farkli = duz(harekesiz).map((x) => x.split('|')).filter(([s, v, t]) => lam(t) !== lam(kaynak[s][v])).map(([s, v, t]) => [`${s}:${v}`, lam(kaynak[s][v]), lam(t)]);
+    expect(farkli).toEqual([['11:70', 9, 8], ['30:21', 8, 7]]);
+    const basili = (s, v) => Object.values(counts).find((g) => g[s]?.['ل'])[s]['ل'][v];
+    expect([basili('11', '70'), basili('30', '21')]).toEqual([8, 7]);
+    const besmele = harekesiz[1][1], sure = (s, harfler) => [...harfler].reduce((n, h) => n + countOf(besmele, h) + Object.values(harekesiz[s]).reduce((a, t) => a + countOf(t, h), 0), 0);
+    expect([sure(11, 'الر'), sure(30, 'الم')]).toEqual([19 * 131, 19 * 66]);
+    expect(duz(harekesiz).reduce((n, x) => n + lam(x), 112 * lam(besmele))).toBe(19 * 2028); // numarasız Besmelelerle bütün metin
+    const kelimeler = duz(harekesiz).flatMap((x) => x.split('|')[2].split(' ')), var_ = new Set(kelimeler);
+    expect(kelimeler.filter((w) => w === 'خلقكم')).toHaveLength(19);
+    // lamlar tek tek çıkınca geriye Kuran'da geçen hangi kelimeler kalıyor
+    const kalan = (metin) => metin.split(' ').flatMap((w) => [...w].flatMap((h, i) => (h === 'ل' ? [w.slice(0, i) + w.slice(i + 1)] : []))).filter((w) => var_.has(w));
+    expect(kalan(harekesiz[11][70].replace('فمارءا', 'فلما رءا'))).toEqual(['فما', 'ايه', 'اى']);
+    expect(kalan(harekesiz[30][21].replace('خلقكم', 'خلق لكم'))).toEqual(['كم', 'ايها', 'ءايت', 'قوم']);
 });
 
 test('belgedeki sayılar ve tablolar veriyle aynıdır', () => {

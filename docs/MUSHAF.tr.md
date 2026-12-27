@@ -20,7 +20,7 @@ Mushafı [indirebilirsiniz](../mushaf/README.md). TANRI'ya aittir, dileyen diled
 
 Kitabın birinci eki daha ilk paragrafında, sayı düzeninin kelimelerin yazımına kadar indiğini söyler: "belirli kelimelerin eşsiz yazımı" ve kelimelerin içindeki "belirli harflerin yokluğu veya kasıtlı değiştirilmesi". Yani bir kelime bir ayette, başka yerlerdekinden farklı yazılabilir. Kitabın örnekleri arasında 3:96'daki Becca ile 48:24'teki Mekke ve 7:69'da sin ile yazılan بَسْطَةً vardır.
 
-Düzeltmelerin hepsi buna dayanır ve aynı yoldan geçer. Yolun şeması Aralık 2024'ten beri README'dedir:
+Düzeltmeler buna dayanır ve aynı yoldan geçer; yalnız [iki lam düzeltmesi](#lam-düzeltmeleri) ayrı durur. Yolun şeması Aralık 2024'ten beri README'dedir:
 
 ![Yöntemin şeması](../pictures/mothod.png)
 
@@ -31,7 +31,7 @@ Düzeltmelerin hepsi buna dayanır ve aynı yoldan geçer. Yolun şeması Aralı
 
 Harekeler bunun sağlamasıdır: harf değişse de kelimenin aynı kelime olduğunu onlar gösterir. Bir betik, elle yazılan [beş kelime](#okunuş-değişmez) dışında, her kelimede üç kurala bakar. Biri bile bozulursa mushafı yazmaz.
 
-- **Okunuş değişmez.** Kaynağın harekeleri yerinde durur. Yalnız hemze ile uzun a'nın tek elif olduğu 20 kelimede ikisini birden çeker gösterir: ءَا‎ → اٰ. Elif yalnız kendi sesi olmayan yere eklenir ya da oradan çıkar: hemze, uzun a ya da okunmayan bir harf.
+- **Okunuş değişmez.** Kaynağın harekeleri yerinde durur. Yalnız hemze ile uzun a'nın tek elif olduğu 20 kelimede ikisini birden çeker gösterir: ءَا‎ → اٰ. Elif yalnız kendi sesi olmayan yere eklenir ya da oradan çıkar: hemze, uzun a ya da okunmayan bir harf. Bu kuralın dışında 21:112 ile [iki lam düzeltmesi](#lam-düzeltmeleri) kalır.
 - **Harf boşuna değişmez.** Değişen harfi ya basılı bir sayı ister ya da dayanağı adıyla yazılıdır.
 - **Aynı kelime aynı yazılır.** Sayının bir ayette gösterdiği yazım, sayının ulaşmadığı ayetlerde ve kelimenin öteki çekimlerinde de kullanılır.
 
@@ -56,7 +56,7 @@ Dosyanın kitapla aynı olduğunu iki yoldan denetledik. Son çözülen 48 ayeti
 ## Yol
 
 1. **Eylül 2024.** quran.com'daki metinle başladık, kelimeleri basılı mushafın sayfalarıyla karşılaştırarak düzelttik ([adımlar, resimleriyle](STEPS.md)).
-2. **8 Mayıs 2025.** Uthmani yazımını koruyan Tanzil metniyle baştan başladık ([adımlar](STEPS-v2.md)). Bugünkü mushafın kaynağı budur. Elle yapılan düzeltmelerle, kitabın harf sayımlarından en az birini tutmayan ayet sayısı önce 76'ya, sonra 48'e indi.
+2. **8 Mayıs 2025.** Uthmani yazımını koruyan Tanzil metniyle baştan başladık ([adımlar](STEPS-v2.md)). Bugünkü mushafın kaynağı budur. Elle yapılan düzeltmelerle, kitabın harf sayımlarından en az birini tutmayan ayet sayısı önce 76'ya, sonra 48'e indi. [İki lam düzeltmesi](#lam-düzeltmeleri) de bunlardandır.
 3. **26 Aralık 2026.** Tutmayan son 48 ayeti tamamladık. Sayımı tutan ama anlamı zorlayan altı eski düzeltmeyi (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) anlamı koruyan yazıma çevirdik.
 4. **Aynı gün.** Sayımlar oturunca metni sadeleştirdik: sayılmayan hemzeler kalktı, harekeli metinde yalnız harekeler kaldı. Basılı sayımların hiçbiri değişmedi.
 5. **27 Aralık 2026.** 81 ayeti kelime gruplarıyla yeniden taradık, kelimeleri eski nüshaların gösterdiği harflerle yazdık. Bir gün önceki sadeleştirmede 652 kelimenin harekesi eksilmiş ya da kaymıştı, çoğunda cezm düşmüştü: 11:9'daki لَيَـُٔوسٌ‎, لَيُوسٌ olmuştu. Hepsini yerine koyduk ve bir daha olmasın diye [okunuş denetimini](#okunuş-değişmez) yazdık. ["Kul" ile "Kale"nin](#kul-mu-kale-mi) dört yerine baktık, üç ayet düzeldi. [ما ile kurulan sözleri](#bitişik-yazılan-sözler) bitişik yazdık. Resimleri [kaynaklarıyla topladık](kanitlar.tr.md).
@@ -264,7 +264,7 @@ Sadeliğin bir bedeli var. Kaynakta 90 kelimede küçük bir harf, yazıda olmay
 
 ## Okunuş değişmez
 
-Harekeli mushafı elle yazmadık. Bir betik ([`esle.mjs`](../scripts/esle.mjs)) kaynaktaki harekeleri bizim harflerimize taşır. İkinci bir betik ([`okunus.mjs`](../scripts/okunus.mjs)), birinciden hiçbir şey almadan, her kelimeyi kaynağıyla karşılaştırır: aynı sesler, aynı sırada, aynı harekelerle durmalıdır. 75542 kelimenin 75537 tanesi bu denetimden geçiyor. Kalan beşi elle yazıldı: ikisi [21:112'nin](#kul-mu-kale-mi) ilk kelimeleri, öteki üçü [`differences.csv`](../mushaf/differences.csv) listesinde. Bu üçünden biri 68:1'dir: harfin adı üç harfle yazılır, نون, ve suredeki Nun sayısı böyle tutar ([resmi](kanitlar.tr.md#r68-1)).
+Harekeli mushafı elle yazmadık. Bir betik ([`esle.mjs`](../scripts/esle.mjs)) kaynaktaki harekeleri bizim harflerimize taşır. İkinci bir betik ([`okunus.mjs`](../scripts/okunus.mjs)), birinciden hiçbir şey almadan, her kelimeyi kaynağıyla karşılaştırır: aynı sesler, aynı sırada, aynı harekelerle durmalıdır. 75542 kelimenin 75537 tanesi bu denetimden geçiyor. Kalan beşi elle yazıldı: ikisi [21:112'nin](#kul-mu-kale-mi) ilk kelimeleri, ikisi [lam düzeltmeleri](#lam-düzeltmeleri), biri de 68:1'deki نون. Orada harfin adı üç harfle yazılır, suredeki Nun sayısı böyle tutar ([resmi](kanitlar.tr.md#r68-1)).
 
 Kaynaktan farklı yazılıp aynı okunan kelimeler şunlar:
 
@@ -398,6 +398,43 @@ Bunlar iki yazımın da kullanıldığını gösterir. Hangisinin hangi ayette d
 
 [Dört yerin bütün resimleri](kanitlar.tr.md#kul-ve-kale)
 
+## Lam düzeltmeleri
+
+Kitap, elifi saydığı 1422 ayetin lamını da sayar. Bu sayıların 1420'si kaynak metinde zaten tutuyordu. Kalan iki ayette kaynağın lamı basılı sayıdan bir fazlaydı. İkisini elle düzelttik:
+
+| Ayet | Kaynakta | Bu mushafta | Kaynakta lam | Basılı lam |
+|---|---|---|--:|--:|
+| 11:70 | فَلَمَّا رَءَآ, "felemmâ reâ" | فَمَارَءَا, "femâ reâ" | 9 | 8 |
+| 30:21 | خَلَقَ لَكُم, "halaka lekum" | خَلَقَكُم, "halakakum" | 8 | 7 |
+
+<!-- r11-70 -->
+![11:70](../src/assets/evidence/11-70-sayim.jpg)
+
+*11:70. Bu ayette 8 lam sayılmıştır. Bugünkü baskıda 9 lam vardır. Quran: Visual Presentation of the Miracle, 1982, ayet ayet harf sayıları (Türkçe baskı, s. 225).*
+<!-- /r11-70 -->
+
+<!-- r30-21 -->
+![30:21](../src/assets/evidence/30-21-sayim.jpg)
+
+*30:21. Bu ayette 7 lam sayılmıştır. Bugünkü baskıda 8 lam vardır. Quran: Visual Presentation of the Miracle, 1982, ayet ayet harf sayıları (Türkçe baskı, s. 215).*
+<!-- /r30-21 -->
+
+11:70'teki فما da, ما ile kurulan öteki sözler gibi, ardından gelen fiile [bitişik yazılır](#bitişik-yazılan-sözler).
+
+**Hangi lam?** Sayı, fazla lamın hangi kelimede durduğunu söylemez. Bu yüzden iki ayetin lamlarını tek tek çıkarıp baktık:
+
+- **11:70.** Dokuz lamın yalnız üçünde geriye Kur'an'da geçen bir kelime kalır: فما‎, اى ve ايه. "Hangi" anlamındaki اى ile "ey" anlamındaki ايه cümleye uymaz. فما harfleri bir önceki ayette de vardır: فَمَالَبِثَ, "gecikmedi" (11:69).
+- **30:21.** Burada dört lam böyledir, geriye كم‎, ايها‎, ءايت ve قوم kalır. "Ey" anlamındaki ايها cümleye uymaz. Ayetin son sözü lamını hep korur: "ان فى ذلك" Kur'an'da 50 yerde geçer, ardından hep lam gelir. "Ayet" kelimesinin ardındaki لقوم da 35 yerin hepsinde lamlıdır. Geriye لكم kelimesinin lamı kalır. كم tek başına "kaç" demektir, خلق kelimesine bitişince "sizi" olur: خلقكم, "sizi yarattı". Böylece ayet bir önceki ayetin, 30:20'nin sözleriyle başlar: وَمِنْ ءَايَٰتِهِ اَنْ خَلَقَكُم مِّن.
+
+Başka sayımlar da bu iki yazımla tutar. Sure toplamları kitapta basılıdır, ötekiler bizim sayımımızdır:
+
+- **Surelerin toplamı.** Besmele ile 11. surede elif, lam ve ra 2489 = 19 x 131'dir, 30. surede elif, lam ve mim 1254 = 19 x 66'dır (Türkçe baskı, s. 226 ve 216). Bunlar ayet sayılarının toplamıdır, yani 8 ile 7 baskı hatası değildir. Bu iki lam kalsaydı toplamlar 2490 ve 1255 olurdu.
+- **Bütün metnin lamı.** 112 numarasız Besmele ile 38532 = 19 x 2028'dir. İki düzeltmeden biri bile yapılmasa 19'a bölünmez.
+- **‎خلقكم.** Önünde başka harf olmadan bu yazım bütün metinde 19 yerde geçer, düzeltmeden önce 18'di. 17 yerde "sizi yarattı", 31:28 ile 45:4'te "yaratılışınız" anlamındadır.
+- **‎فما.** Bu üç harf yan yana 95 = 19 x 5 ayette geçer, düzeltmeden önce 94'tü. Geçtiği yer sayısı ise 95'ten 96'ya çıkar, bu yüzden ancak zayıf bir işarettir.
+
+Bu iki yer öteki düzeltmelerden ayrılır: eksilen lamın kendi sesi vardır, yani kelimenin kendisi değişir. Böyle yazan eski bir nüsha bulamadık. 30:21 için elimizdeki tek örnek geç bir nüshadır, orada da lam sonradan eklenmiştir ([resmi](kanitlar.tr.md#r30-21)). Buradaki dayanağımız sayımlardır. Sayım, eski bir nüshadan daha zayıf bir kanıttır.
+
 ## Bitişik yazılan sözler
 
 Kitap kelimeyi anlamıyla sayar. Numaralı kelime listelerinde ما, ardından gelen sözle tek numara alır: مالم‎ (96:5), ومايسطرون‎ (68:1), ماانت‎ (68:2), مايقولون‎ (73:10). 27. surede iki Besmele arasındaki 342 kelime de (kitabın tablolarında 27:1-29) بمالم‎ (27:22), ماتخفون ve وماتعلنون‎ (27:25) tek sayılınca çıkar.
@@ -452,6 +489,7 @@ Yaygın baskıdaki 9:128 ve 9:129 ayet değildir, 9. surenin sonuna sonradan ekl
 - **Aynı kelime iki türlü yazılabiliyor.** Kaynaktaki لئن bu 13 surede 25 yerde geçiyor. Basılı sayı istediği için 10 yerde hemzesi sayılıyor (لاين‎), 15 yerde sayılmıyor (لين‎). 81 ayetin 47'sinde durum böyle: değişen kelime başka bir yerde başka türlü yazılı.
 - **Üç ayette harfi yalnız sayı istiyor: 7:204, 10:28 ve 13:41.** 7:204'te nüshalar hemzeyi göstermez, 10:28'de yalnız vavın yazılmadığını gösterir. 13:41'de elif üstünde olmayan bir hemze yok, baktığımız 37 nüshada da fazladan elif görmedik. 32:10'daki iki ye ise kaynağın kendi yazımıdır, nüshalarda görmedik.
 - **Hemzesiz bir nüsha, hemzenin sayılmadığını kanıtlamaz.** En eski nüshalar hemzeyi yazmaz, sayıldığı ayetlerde de. O ayetlerin resimleri kalan harflerin eski yazım olduğunu gösterir. Hemzenin orada sayılmadığını sayı söyler.
+- **Yüzde yüz doğru mushafı elde ettiğimizi iddia etmiyoruz.** Eski bir nüshayla gösteremediğimiz yerlerde dayanağımız sayımlardır ve bu daha zayıf bir kanıttır. [İki lam düzeltmesi](#lam-düzeltmeleri) böyledir.
 - **Nüshalarda düzeltmeler var.** Bir harf sonradan silinmiş, eklenmiş ya da düzeltilmişse resmin altında yazıyoruz.
 - **Nüsha fotoğraflarını biz okuduk.** Zincirde ✓ olan yerlerde okuyuşumuz yayımlanmış çevriyazıyla aynıdır, ötekilere bir uzman bakmadı. Bir yanlış görürseniz bize yazın.
 - **Bu metin Tanzil'in metni değildir.** 1767 ayette 2392 kelimenin harfleri farklı; 21:112'nin ilk kelimesinde yalnız okunuş farklı. 1599 kelimede ye ya da vav düz yazıldı, yüzen 720 hemze satıra indi, gerisi tek tek çözülen kelimeler. Tam liste: [`differences.csv`](../mushaf/differences.csv). Harekeli metinde ayrıca yukarıda saydığımız işaretler yok.

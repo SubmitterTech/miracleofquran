@@ -6,7 +6,7 @@ An attempt to visualize the miracle of quran CODE 19. I hope GOD is with us.
 # THE MUSHAF
 **The mushaf belongs to GOD. No license covers it. Everyone may use it as they wish.**
 
-The alif count is settled. In all 13 suras where the book counts the alifs, every one of the 1,422 verses matches the printed number. All 7,740 printed letter counts of the 29 initialed suras hold. The text is written so that it can be both read and counted: a letter that is counted stands on the line, and what is not counted is not written. The spelling of a word may differ in one place, but no alif correction changes how it is read or what it means. A script checks this word by word.
+The alif count is settled. In all 13 suras where the book counts the alifs, every one of the 1,422 verses matches the printed number. All 7,740 printed letter counts of the 29 initialed suras hold. The text is written so that it can be both read and counted: a letter that is counted stands on the line, and what is not counted is not written. The spelling of a word may differ in one place, but no alif correction changes how it is read or what it means; a script checks this word by word. Two corrections of the lam, in 11:70 and 30:21, do change the word: they rest on the printed numbers ([their reasons](docs/MUSHAF.md#two-corrections-of-the-lam)).
 
 - [Download the mushaf](mushaf/README.md), with and without diacritics: PDF, EPUB, Excel, JSON, CSV, TXT, XML, SQLite · Mushafı indirin, harekeli ve harekesiz
 - [How we reached this mushaf](docs/MUSHAF.md) · [Bu mushafa nasıl ulaştık](docs/MUSHAF.tr.md)
@@ -81,7 +81,7 @@ By seeking refuge in GOD, we are striving to obtain a verifiable and accessible 
 
 ## METHODOLOGY
 
-Appendix 1 of the book begins with "the unique spelling of certain words". A word may be spelled differently in one place; its reading and its meaning never change. The harakat are there to prove it ([the method, step by step](docs/MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)).
+Appendix 1 of the book begins with "the unique spelling of certain words". A word may be spelled differently in one place; its reading and its meaning do not change, and the harakat are there to prove it ([the method, step by step](docs/MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). Only 21:112 and [two corrections of the lam](docs/MUSHAF.md#two-corrections-of-the-lam) stand outside this rule.
 
 ![mothod.png](pictures/mothod.png)
 

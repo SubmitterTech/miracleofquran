@@ -8,9 +8,9 @@ Bu mushafın dayandığı eski nüshalardan kırpılıp çerçevelenmiş resimle
 - To add one: put the picture here, add its entry to `evidence.json` with the section it belongs to (`konu`) and run `npm run belge`. The script stops if a picture has no section or no source.
 - Yeni bir kanıt için: resmi buraya koyun, `evidence.json` dosyasına bölümüyle (`konu`) birlikte kaydını ekleyin ve `npm run belge` çalıştırın. Bölümü ya da kaynağı olmayan resimde betik durur.
 
-The manuscripts were photographed by the libraries named below and are shown by [Corpus Coranicum](https://corpuscoranicum.org/en). Where the site has no photograph, the picture shows the letter-by-letter transcription it publishes. The printed page of 7:204 is the Medina mushaf as shown by [quran.com](https://quran.com). The rights to the pictures stay with them; they are not under the license of this project.
+The manuscripts were photographed by the libraries named below and are shown by [Corpus Coranicum](https://corpuscoranicum.org/en). Where the site has no photograph, the picture shows the letter-by-letter transcription it publishes. The printed page of 7:204 is the Medina mushaf as shown by [quran.com](https://quran.com). BV 70 of Bryn Mawr is shown by [OPenn](https://openn.library.upenn.edu/Data/0003/html/bv_070.html), in the public domain. The numbers of 11:70 and 30:21 and the word list of 68:1 are cropped from the pages of the book. The rights to the other pictures stay with their owners; none of them is under the license of this project.
 
-Nüshaların fotoğrafları aşağıda adı geçen kütüphanelerindir, [Corpus Coranicum](https://corpuscoranicum.org/en) sitesinde gösterilir. Fotoğrafı olmayan nüshalarda sitenin yayımladığı harf harf çevriyazı görünür. 7:204'ün basılı sayfası, [quran.com](https://quran.com)'un gösterdiği Medine mushafıdır. Resimlerin hakları onlarındır, bu projenin lisansına girmez.
+Nüshaların fotoğrafları aşağıda adı geçen kütüphanelerindir, [Corpus Coranicum](https://corpuscoranicum.org/en) sitesinde gösterilir. Fotoğrafı olmayan nüshalarda sitenin yayımladığı harf harf çevriyazı görünür. 7:204'ün basılı sayfası, [quran.com](https://quran.com)'un gösterdiği Medine mushafıdır. Bryn Mawr'daki BV 70'i [OPenn](https://openn.library.upenn.edu/Data/0003/html/bv_070.html) gösterir, kamu malıdır. 11:70 ile 30:21'in sayıları ve 68:1'in kelime listesi kitabın sayfalarından kırpıldı. Öteki resimlerin hakları sahiplerinindir, hiçbiri bu projenin lisansına girmez.
 
 <!-- liste -->
 | File | Verse | From | Source |
@@ -148,4 +148,7 @@ Nüshaların fotoğrafları aşağıda adı geçen kütüphanelerindir, [Corpus 
 | [81-8-arabe-5122.jpg](81-8-arabe-5122.jpg) | 81:8 | Bibliothèque nationale de France, Paris, Arabe 5122, folio 288v, 700–800. Picture: gallica.bnf.fr / Bibliothèque nationale de France | [page](https://corpuscoranicum.org/en/manuscripts/755/page/288v) |
 | [7-69-samarkand.jpg](7-69-samarkand.jpg) | 7:69 | 1905 facsimile of the Samarkand codex, Berlin State Library, gr.2" Zu 5956, folio 181r, 700–800. Picture: Staatsbibliothek zu Berlin | [page](https://corpuscoranicum.org/en/manuscripts/141/page/181r) |
 | [68-1-nun.jpg](68-1-nun.jpg) | 68:1 | *Quran: Visual Presentation of the Miracle*, 1982, numbered word list (Turkish edition, p. 26) |  |
+| [11-70-sayim.jpg](11-70-sayim.jpg) | 11:70 | *Quran: Visual Presentation of the Miracle*, 1982, letter counts verse by verse (Turkish edition, p. 225) |  |
+| [30-21-sayim.jpg](30-21-sayim.jpg) | 30:21 | *Quran: Visual Presentation of the Miracle*, 1982, letter counts verse by verse (Turkish edition, p. 215) |  |
+| [30-21-bv-70.jpg](30-21-bv-70.jpg) | 30:21 | Bryn Mawr College Libraries, Pennsylvania, BV 70, folio 204r, about 1775–1850. Picture: Bryn Mawr College Libraries, Special Collections (OPenn, public domain) | [page](https://archive.org/details/bv_070/page/n410/mode/1up) |
 <!-- /liste -->

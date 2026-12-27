@@ -2,9 +2,9 @@
 
 [English](evidence.md) · [Bu mushafa nasıl ulaştık](MUSHAF.tr.md) · [Tek tek çözülen 81 ayet](elif-81.tr.md)
 
-Bu mushafta yazımı eski nüshalara dayanan yerlerin resimleri. Bir kelime bir yerde farklı yazılabilir, ama hep aynı okunur ([yöntem](MUSHAF.tr.md#yöntem-yazım-farklı-olabilir-okunuş-ve-anlam-asla)). 21:112'nin okunuşu kaynaktakinden ayrıdır; dayanağı aşağıdadır. Mavi çerçeve sözü edilen kelimeyi gösterir. Turuncu çerçeve, varsa, karşılaştırma için aynı resimdeki başka bir kelimedir. Her resmin altında nüshası, yaprağı, tarihi ve kaynağı yazar.
+Bu mushafta yazımı eski nüshalara dayanan yerlerin resimleri. Bir kelime bir yerde farklı yazılabilir, ama hep aynı okunur ([yöntem](MUSHAF.tr.md#yöntem-yazım-farklı-olabilir-okunuş-ve-anlam-asla)). 21:112'nin ve [iki lam düzeltmesinin](#lam-düzeltmeleri) okunuşu kaynaktakinden ayrıdır; dayanakları aşağıdadır. Mavi çerçeve sözü edilen kelimeyi gösterir. Turuncu çerçeve, varsa, karşılaştırma için aynı resimdeki başka bir kelimedir. Her resmin altında kaynağı yazar: nüshası, yaprağı ve tarihi ya da kitabın sayfası.
 
-Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscoranicum.org/en)'dan alındı; resimler alıntı için kırpıldı, hakları adı geçen kurumlarındır. Fotoğrafı orada bulunmayan nüshalarda sitenin yayımladığı harf harf çevriyazıyı gösteriyoruz. Oradaki renkler sitenindir: yeşil, bugünkü baskıda olmayan harf; pembe, ilk yazımda olup sonradan silinen harf; mavi, sonradan düzeltilmiş harf; açık mavi, bugünkü baskıdakinden farklı bir harf; sarı, bugünkü baskının ardına bir harf eklediği yer; bej, zor okunan yer; gri, sayfada bulunmayan ve sitenin bugünkü baskının harfleriyle doldurduğu yer. Resimler ve künyeleri [`src/assets/evidence`](../src/assets/evidence) klasöründedir.
+Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscoranicum.org/en)'dan alındı, yalnız Bryn Mawr'daki BV 70 (30:21) [OPenn](https://openn.library.upenn.edu/Data/0003/html/bv_070.html)'dendir ve kamu malıdır. Öteki resimler alıntı için kırpıldı, hakları adı geçen kurumlarındır. Fotoğrafı Corpus Coranicum'da bulunmayan nüshalarda sitenin yayımladığı harf harf çevriyazıyı gösteriyoruz. Oradaki renkler sitenindir: yeşil, bugünkü baskıda olmayan harf; pembe, ilk yazımda olup sonradan silinen harf; mavi, sonradan düzeltilmiş harf; açık mavi, bugünkü baskıdakinden farklı bir harf; sarı, bugünkü baskının ardına bir harf eklediği yer; bej, zor okunan yer; gri, sayfada bulunmayan ve sitenin bugünkü baskının harfleriyle doldurduğu yer. Resimler ve künyeleri [`src/assets/evidence`](../src/assets/evidence) klasöründedir.
 
 Üç nüshada akılda tutulması gereken bir şey var. Semerkant nüshasının resimleri 1905 tıpkıbasımındandır; onu basan S. Pisarev, silinmiş yerlerin üstünden önce mürekkeple geçmişti (Jeffery ve Mendelsohn, "The Orthography of the Samarqand Codex", 1942). Berlin'deki Wetzstein II 1913'te sonraki bir el birçok harfin üstünden siyah mürekkeple geçmiştir. Tübingen'deki Ma VI 165'te satırların üstündeki gri işaretler sonradan konmuştur.
 
@@ -106,7 +106,7 @@ Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscorani
 
 ✓ Corpus Coranicum o yaprağın harf harf çevriyazısını da yayımlamıştır; kelime orada da bu harflerle durur. Bir harfi ayrı olan nüshanın farkı resminin altında yazılıdır.
 
-Bölümler: ["Kul" ve "Kale"](#kul-ve-kale) · [Sayılan hemze, elif olarak yazılı](#sayılan-hemze-elif-olarak-yazılı) · [Uzun elif, harf olarak yazılı](#uzun-elif-harf-olarak-yazılı) · [Kaynakta küçük harf olan ye](#kaynakta-küçük-harf-olan-ye) · [Yazılmayan hemze](#yazılmayan-hemze) · [Yazılmayan uzun elif](#yazılmayan-uzun-elif) · [Ayrı kalan çekimler](#ayrı-kalan-çekimler) · [Sin](#sin-ile-yazılan-kelime) · [Nun](#nun)
+Bölümler: ["Kul" ve "Kale"](#kul-ve-kale) · [Sayılan hemze, elif olarak yazılı](#sayılan-hemze-elif-olarak-yazılı) · [Uzun elif, harf olarak yazılı](#uzun-elif-harf-olarak-yazılı) · [Kaynakta küçük harf olan ye](#kaynakta-küçük-harf-olan-ye) · [Yazılmayan hemze](#yazılmayan-hemze) · [Yazılmayan uzun elif](#yazılmayan-uzun-elif) · [Ayrı kalan çekimler](#ayrı-kalan-çekimler) · [Sin](#sin-ile-yazılan-kelime) · [Nun](#nun) · [Lam düzeltmeleri](#lam-düzeltmeleri)
 
 ## "Kul" ve "Kale"
 
@@ -1081,3 +1081,29 @@ Kelime Sin ile yazılı: بسطه. Bu nüsha bugün Taşkent’tedir.<br><sub>Se
 
 Harfin adı üç harfle yazılı: نون.<br><sub>*Quran: Visual Presentation of the Miracle*, 1982, numaralı kelime listesi (Türkçe baskı, s. 26).</sub>
 <!-- /nun -->
+
+## Lam düzeltmeleri
+
+Kaynak metnin lamı, basılı sayılardan yalnız bu iki ayette ayrılır: ikisinde de bir fazladır. Bu yazımı eski bir nüshada bulamadık, dayanağı sayımlardır. Öteki sayımlar [burada](MUSHAF.tr.md#lam-düzeltmeleri).
+
+<!-- lam -->
+<a id="r11-70"></a>
+
+### ‎11:70, فَمَارَءَا
+
+![11:70: Quran: Visual Presentation of the Miracle, 1982, ayet ayet harf sayıları (Türkçe baskı, s. 225)](../src/assets/evidence/11-70-sayim.jpg)
+
+Bu ayette 8 lam sayılmıştır. Bugünkü baskıda 9 lam vardır.<br><sub>*Quran: Visual Presentation of the Miracle*, 1982, ayet ayet harf sayıları (Türkçe baskı, s. 225).</sub>
+
+<a id="r30-21"></a>
+
+### ‎30:21, خَلَقَكُم
+
+![30:21: Quran: Visual Presentation of the Miracle, 1982, ayet ayet harf sayıları (Türkçe baskı, s. 215)](../src/assets/evidence/30-21-sayim.jpg)
+
+Bu ayette 7 lam sayılmıştır. Bugünkü baskıda 8 lam vardır.<br><sub>*Quran: Visual Presentation of the Miracle*, 1982, ayet ayet harf sayıları (Türkçe baskı, s. 215).</sub>
+
+![30:21: Bryn Mawr Koleji Kütüphaneleri, Pennsylvania, BV 70, yaprak 204r, 1775–1850 dolayı. Görüntü: Bryn Mawr College Libraries, Special Collections (OPenn, public domain)](../src/assets/evidence/30-21-bv-70.jpg)
+
+Satırda önce خلقكم yazılmış, bir lam eksik. Altındaki küçük ل sonradan eklenmiştir. Nüsha geç olduğu için zayıf bir örnektir.<br><sub>Bryn Mawr Koleji Kütüphaneleri, Pennsylvania, BV 70, yaprak 204r, 1775–1850 dolayı. Görüntü: Bryn Mawr College Libraries, Special Collections (OPenn, public domain). [Kaynak](https://archive.org/details/bv_070/page/n410/mode/1up)</sub>
+<!-- /lam -->

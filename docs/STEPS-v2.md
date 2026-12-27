@@ -166,7 +166,7 @@
 ---
 ---
 
-After step 12, 76 verses still missed a printed count. Corrections by hand brought them down to 48, and the last 48 were settled on 26 December 2026. The 81 verses that had to be settled one by one are in [alif-81.md](alif-81.md), with their evidence. Parts of steps 8, 9 and 12 were taken back since: 33:14 and 81:8 have a plain ya, 2:145 has اتيت and 3:121 has تبوى, as in the source. How the hamza is written since then is in [MUSHAF.md](MUSHAF.md#what-is-counted-is-written-what-is-not-counted-is-not). The steps below follow them. In every step but 13 and 27 only the spelling changes; the word is read as before ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). All pictures and their sources are in [evidence.md](evidence.md).
+After step 12, 76 verses still missed a printed count. Corrections by hand brought them down to 48, and the last 48 were settled on 26 December 2026. The 81 verses that had to be settled one by one are in [alif-81.md](alif-81.md), with their evidence. Parts of steps 8, 9 and 12 were taken back since: 33:14 and 81:8 have a plain ya, 2:145 has اتيت and 3:121 has تبوى, as in the source. How the hamza is written since then is in [MUSHAF.md](MUSHAF.md#what-is-counted-is-written-what-is-not-counted-is-not). The steps below follow them. In every step but 13, 27, 30 and 31 only the spelling changes; the word is read as before ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). All pictures and their sources are in [evidence.md](evidence.md).
 
 ---
 ---
@@ -487,6 +487,35 @@ The source shows this ya with a small letter. Without it the word is cut short, 
 * 1,861 places in all, listed in [joined-words.csv](../mushaf/joined-words.csv)
 
 Only the gap closes, no letter changes. The rule and the places where the gap stays are in [MUSHAF.md](MUSHAF.md#phrases-written-as-one-word).
+
+---
+---
+
+![11:70](../src/assets/evidence/11-70-sayim.jpg)
+
+30. FEMA, corrected by hand, in the text since 26 December 2026; the reasons were written down on 27 December
+```
+فلما رءا -> فمارءا
+```
+* 11:70
+
+The printed number of lams in this verse is 8, the source has 9. With 8 the letters ALR of the sura add up to 2489 = 19 x 131, with 9 to 2490. The letters of FEMA stand in the verse before, 11:69, too. FEMA is joined to the verb after it, as in step 29.
+
+---
+---
+
+![30:21](../src/assets/evidence/30-21-sayim.jpg)
+![30:21](../src/assets/evidence/30-21-bv-70.jpg)
+
+31. HgALAGAKUM, corrected by hand, in the text since the same day
+```
+خلق لكم -> خلقكم
+```
+* 30:21
+
+It is written so in the verse before, 30:20, too. The printed number of lams is 7, the source has 8. With 7 the letters ALM of the sura add up to 1254 = 19 x 66, with 8 to 1255. With both corrections the lams of the whole text, with the 112 unnumbered Basmalahs, are 38532 = 19 x 2028.
+
+In these two steps the word itself changes, and we found no old manuscript that writes it so. They rest on the counts ([all the reasons](MUSHAF.md#two-corrections-of-the-lam)).
 
 ---
 ---

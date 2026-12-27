@@ -2,9 +2,9 @@
 
 [Türkçe](kanitlar.tr.md) · [How we reached this mushaf](MUSHAF.md) · [The 81 verses settled one by one](alif-81.md)
 
-These are the places in this mushaf whose spelling rests on old manuscripts. A word may be spelled differently in one place, but it is always read the same ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). In 21:112 the reading differs from the source; its support is given below. The blue frame marks the word in question. An orange frame, where there is one, marks another word in the same picture for comparison. Under every picture stand the manuscript, the folio, the date and the source.
+These are the places in this mushaf whose spelling rests on old manuscripts. A word may be spelled differently in one place, but it is always read the same ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). In 21:112 and in [two corrections of the lam](#two-corrections-of-the-lam) the reading differs from the source; their support is given below. The blue frame marks the word in question. An orange frame, where there is one, marks another word in the same picture for comparison. Under every picture stands its source: the manuscript with its folio and date, or the page of the book.
 
-The pictures and the dates of the manuscripts come from [Corpus Coranicum](https://corpuscoranicum.org/en). The pictures were cropped for quotation, the rights stay with the institutions named. For manuscripts whose photographs are not there we show the letter-by-letter transcription published by the site. Its colours are the site's: green, a letter today's print does not have; pink, a letter of the first hand that was erased later; blue, a letter that was corrected later; pale blue, a letter that differs from today's print; yellow, a place where today's print adds a letter; beige, a place that is hard to read; grey, a place missing from the page, which the site fills with the letters of today's print. The pictures and their captions are in [`src/assets/evidence`](../src/assets/evidence).
+The pictures and the dates of the manuscripts come from [Corpus Coranicum](https://corpuscoranicum.org/en); only BV 70 at Bryn Mawr (30:21) comes from [OPenn](https://openn.library.upenn.edu/Data/0003/html/bv_070.html) and is in the public domain. The other pictures were cropped for quotation, the rights stay with the institutions named. For manuscripts whose photographs are not at Corpus Coranicum we show the letter-by-letter transcription it publishes. Its colours are the site's: green, a letter today's print does not have; pink, a letter of the first hand that was erased later; blue, a letter that was corrected later; pale blue, a letter that differs from today's print; yellow, a place where today's print adds a letter; beige, a place that is hard to read; grey, a place missing from the page, which the site fills with the letters of today's print. The pictures and their captions are in [`src/assets/evidence`](../src/assets/evidence).
 
 Three manuscripts need a word. The pictures of the Samarkand codex are from the facsimile of 1905; S. Pisarev, who printed it, had first gone over worn places with ink (Jeffery and Mendelsohn, "The Orthography of the Samarqand Codex", 1942). In Wetzstein II 1913 in Berlin a later hand went over many letters in black. In Ma VI 165 in Tübingen the grey signs above the lines were added later.
 
@@ -106,7 +106,7 @@ Three manuscripts need a word. The pictures of the Samarkand codex are from the 
 
 ✓ Corpus Coranicum has also published a letter-by-letter transcription of that folio, and the word stands there with the same letters. Where a manuscript differs in a letter, the caption of its picture says so.
 
-Sections: ["Qul" and "qāla"](#qul-and-qāla) · [The counted hamza, written as an alif](#the-counted-hamza-written-as-an-alif) · [The long alif, written as a letter](#the-long-alif-written-as-a-letter) · [The ya that is a small letter in the source](#the-ya-that-is-a-small-letter-in-the-source) · [The hamza that is not written](#the-hamza-that-is-not-written) · [The long alif that is not written](#the-long-alif-that-is-not-written) · [Forms that stay apart](#forms-that-stay-apart) · [Sin](#the-word-written-with-a-sin) · [Nun](#nun)
+Sections: ["Qul" and "qāla"](#qul-and-qāla) · [The counted hamza, written as an alif](#the-counted-hamza-written-as-an-alif) · [The long alif, written as a letter](#the-long-alif-written-as-a-letter) · [The ya that is a small letter in the source](#the-ya-that-is-a-small-letter-in-the-source) · [The hamza that is not written](#the-hamza-that-is-not-written) · [The long alif that is not written](#the-long-alif-that-is-not-written) · [Forms that stay apart](#forms-that-stay-apart) · [Sin](#the-word-written-with-a-sin) · [Nun](#nun) · [Two corrections of the lam](#two-corrections-of-the-lam)
 
 ## "Qul" and "qāla"
 
@@ -1081,3 +1081,29 @@ When the name of the letter at the head of sura 68 is spelled out with three let
 
 The name of the letter is spelled out with three letters: نون.<br><sub>*Quran: Visual Presentation of the Miracle*, 1982, numbered word list (Turkish edition, p. 26).</sub>
 <!-- /nun -->
+
+## Two corrections of the lam
+
+The lams of the source text differ from the printed numbers only in these two verses: in both there is one too many. We have not found this spelling in an old manuscript; it rests on the counts. The other counts are [here](MUSHAF.md#two-corrections-of-the-lam).
+
+<!-- lam -->
+<a id="r11-70"></a>
+
+### ‎11:70, فَمَارَءَا
+
+![11:70: Quran: Visual Presentation of the Miracle, 1982, letter counts verse by verse (Turkish edition, p. 225)](../src/assets/evidence/11-70-sayim.jpg)
+
+In this verse 8 lams were counted. Today’s print has 9.<br><sub>*Quran: Visual Presentation of the Miracle*, 1982, letter counts verse by verse (Turkish edition, p. 225).</sub>
+
+<a id="r30-21"></a>
+
+### ‎30:21, خَلَقَكُم
+
+![30:21: Quran: Visual Presentation of the Miracle, 1982, letter counts verse by verse (Turkish edition, p. 215)](../src/assets/evidence/30-21-sayim.jpg)
+
+In this verse 7 lams were counted. Today’s print has 8.<br><sub>*Quran: Visual Presentation of the Miracle*, 1982, letter counts verse by verse (Turkish edition, p. 215).</sub>
+
+![30:21: Bryn Mawr College Libraries, Pennsylvania, BV 70, folio 204r, about 1775–1850. Picture: Bryn Mawr College Libraries, Special Collections (OPenn, public domain)](../src/assets/evidence/30-21-bv-70.jpg)
+
+The line first had خلقكم, one lam fewer. The small ل below it was added later. The copy is late, so this is a weak example.<br><sub>Bryn Mawr College Libraries, Pennsylvania, BV 70, folio 204r, about 1775–1850. Picture: Bryn Mawr College Libraries, Special Collections (OPenn, public domain). [Source](https://archive.org/details/bv_070/page/n410/mode/1up)</sub>
+<!-- /lam -->

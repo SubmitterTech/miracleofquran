@@ -20,7 +20,7 @@ You can [download the mushaf](../mushaf/README.md). It belongs to GOD, and every
 
 In its very first paragraph, Appendix 1 of the book says that the numerical order reaches down to the spelling of words: "the unique spelling of certain words" and the absence or deliberate change of certain letters inside them. So a word may be spelled in one verse differently from other places. Among the book's examples are Becca in 3:96 and Mecca in 48:24, and بَسْطَةً in 7:69, written with a Sin.
 
-All corrections rest on this and go the same way. The diagram has been in the README since December 2024:
+The corrections rest on this and go the same way; only [two corrections of the lam](#two-corrections-of-the-lam) stand apart. The diagram has been in the README since December 2024:
 
 ![The method as a diagram](../pictures/mothod.png)
 
@@ -31,7 +31,7 @@ All corrections rest on this and go the same way. The diagram has been in the RE
 
 The harakat prove the result: whatever happens to a letter, they show that the word is still the same word. A script looks at three rules in every word but the [five typed by hand](#the-reading-does-not-change). If a single one is broken, it writes no mushaf.
 
-- **The reading does not change.** The vowel signs of the source stay in their places. Only in the 20 words where a hamza and a long a become one alif does the small upper alif stand for both: ءَا‎ → اٰ. An alif is added or left out only where it has no sound of its own: a hamza, a long a or a silent letter.
+- **The reading does not change.** The vowel signs of the source stay in their places. Only in the 20 words where a hamza and a long a become one alif does the small upper alif stand for both: ءَا‎ → اٰ. An alif is added or left out only where it has no sound of its own: a hamza, a long a or a silent letter. Outside this rule stand 21:112 and [two corrections of the lam](#two-corrections-of-the-lam).
 - **No letter changes without a reason.** Either a printed number asks for it, or its support is listed by name.
 - **The same word is spelled the same.** A spelling that the number shows in one verse is also used in verses the numbers never reach, and in the other forms of the word.
 
@@ -56,7 +56,7 @@ We checked the file against the book in two ways. We read the numbers of the las
 ## The path
 
 1. **September 2024.** We started from the text on quran.com and corrected words by comparing them with the pages of the printed mushaf ([steps, with pictures](STEPS.md)).
-2. **8 May 2025.** We restarted from the Tanzil text, which keeps the Uthmani spelling ([steps](STEPS-v2.md)). It is the source of today's mushaf. Corrections made by hand brought the number of verses that missed one of the book's letter counts down to 76, and then to 48.
+2. **8 May 2025.** We restarted from the Tanzil text, which keeps the Uthmani spelling ([steps](STEPS-v2.md)). It is the source of today's mushaf. Corrections made by hand brought the number of verses that missed one of the book's letter counts down to 76, and then to 48. [Two corrections of the lam](#two-corrections-of-the-lam) are among them.
 3. **26 December 2026.** We settled the last 48 verses that did not match. We also replaced six older edits that fitted the count but strained the meaning (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) with spellings that keep the meaning.
 4. **The same day.** Once the counts were settled we simplified the text: the uncounted hamzas went, and only the harakat stayed in the vocalised text. None of the printed counts changed.
 5. **27 December 2026.** We went through the 81 verses again, this time by groups of words, and wrote the words with the letters old manuscripts show. The day before, while the text was simplified, 652 words had lost or misplaced a vowel sign, most of them a sukun: لَيَـُٔوسٌ‎ (11:9) had become لَيُوسٌ. We put all of them back and wrote a [check of the reading](#the-reading-does-not-change) so that it cannot happen again. We looked up the four places of ["qul" and "qāla"](#qul-or-qāla), and three verses were corrected. We joined [the phrases with ما](#phrases-written-as-one-word). The pictures are collected [with their sources](evidence.md).
@@ -264,7 +264,7 @@ The small circle that says "this letter is not read" is gone too. In most places
 
 ## The reading does not change
 
-The vocalised mushaf was not typed by hand. A script ([`esle.mjs`](../scripts/esle.mjs)) moves the harakat of the source text onto our letters. A second script ([`okunus.mjs`](../scripts/okunus.mjs)), which takes nothing from the first, compares every word with its source: the same sounds must stand in the same order with the same vowel signs. 75,537 of the 75,542 words pass this check. The other five were typed by hand: two are the first words of [21:112](#qul-or-qāla), the other three are listed in [`differences.csv`](../mushaf/differences.csv). One of these three is 68:1: the name of the letter is spelled out with three letters, نون, and so the Nuns of the sura come out right ([picture](evidence.md#r68-1)).
+The vocalised mushaf was not typed by hand. A script ([`esle.mjs`](../scripts/esle.mjs)) moves the harakat of the source text onto our letters. A second script ([`okunus.mjs`](../scripts/okunus.mjs)), which takes nothing from the first, compares every word with its source: the same sounds must stand in the same order with the same vowel signs. 75,537 of the 75,542 words pass this check. The other five were typed by hand: two are the first words of [21:112](#qul-or-qāla), two are the [corrections of the lam](#two-corrections-of-the-lam), and one is نون in 68:1. There the name of the letter is spelled out with three letters, and so the Nuns of the sura come out right ([picture](evidence.md#r68-1)).
 
 These are the words that are spelled differently from the source and read the same:
 
@@ -398,6 +398,43 @@ They show that both spellings were in use. Which one stands in which verse is sa
 
 [All pictures of the four places](evidence.md#qul-and-qāla)
 
+## Two corrections of the lam
+
+In the 1,422 verses where the book counts the alifs it counts the lams as well. 1,420 of these numbers already matched the source text. In the other two verses the source had one lam more than the printed number. We corrected both by hand:
+
+| Verse | In the source | In this mushaf | Lams in the source | Lams printed |
+|---|---|---|--:|--:|
+| 11:70 | فَلَمَّا رَءَآ, "falammā raʾā" | فَمَارَءَا, "famā raʾā" | 9 | 8 |
+| 30:21 | خَلَقَ لَكُم, "khalaqa lakum" | خَلَقَكُم, "khalaqakum" | 8 | 7 |
+
+<!-- r11-70 -->
+![11:70](../src/assets/evidence/11-70-sayim.jpg)
+
+*11:70. In this verse 8 lams were counted. Today’s print has 9. Quran: Visual Presentation of the Miracle, 1982, letter counts verse by verse (Turkish edition, p. 225).*
+<!-- /r11-70 -->
+
+<!-- r30-21 -->
+![30:21](../src/assets/evidence/30-21-sayim.jpg)
+
+*30:21. In this verse 7 lams were counted. Today’s print has 8. Quran: Visual Presentation of the Miracle, 1982, letter counts verse by verse (Turkish edition, p. 215).*
+<!-- /r30-21 -->
+
+In 11:70 فما is [joined](#phrases-written-as-one-word) to the verb after it, like the other phrases with ما.
+
+**Which lam?** The number does not say in which word the extra lam stands. So we took the lams of the two verses out one at a time:
+
+- **11:70.** Only three of the nine lams leave a word that occurs in the Quran: فما‎, اى and ايه‎. اى, "which", and ايه, "O", do not fit the sentence. The letters فما stand in the verse before as well: فَمَالَبِثَ, "he did not delay" (11:69).
+- **30:21.** Here four of the lams do, and leave كم‎, ايها‎, ءايت and قوم‎. ايها, "O", does not fit the sentence. The closing words always keep their lams: "ان فى ذلك" occurs in 50 places in the Quran, and a lam always follows. لقوم after the word "sign" has its lam in all 35 places, too. That leaves the lam of لكم. By itself كم means "how many"; joined to خلق it is "you": خلقكم, "created you". So the verse opens with the words of the verse before, 30:20: وَمِنْ ءَايَٰتِهِ اَنْ خَلَقَكُم مِّن.
+
+Other counts come out with these two spellings as well. The sura totals are printed in the book, the rest are our own counts:
+
+- **The totals of the suras.** With the Basmalah, the alif, lam and ra of sura 11 are 2489 = 19 x 131, the alif, lam and mim of sura 30 are 1254 = 19 x 66 (Turkish edition, pp. 226 and 216). These are the sums of the verse numbers, so the 8 and the 7 are not misprints. With the two lams the totals would be 2490 and 1255.
+- **The lams of the whole text.** With the 112 unnumbered Basmalahs they are 38532 = 19 x 2028. If even one of the two corrections were left out, the total would not be a multiple of 19.
+- **‎خلقكم.** Without a prefix this spelling stands in 19 places in the whole text; before the correction it was 18. In 17 of them it means "created you", in 31:28 and 45:4 "your creation".
+- **‎فما.** These three letters stand side by side in 95 = 19 x 5 verses; before the correction it was 94. The number of places, however, goes from 95 to 96, so this is only a weak sign.
+
+These two places differ from the other corrections: the lam that is left out has a sound of its own, so the word itself changes. We found no old manuscript that writes them so. The only example we have for 30:21 is a late copy, and there the lam was added afterwards ([picture](evidence.md#r30-21)). What we rest on here are the counts. A count is weaker evidence than an old manuscript.
+
 ## Phrases written as one word
 
 The book counts words by their meaning. In its numbered word lists ما takes a single number together with the word after it: مالم‎ (96:5), ومايسطرون‎ (68:1), ماانت‎ (68:2), مايقولون‎ (73:10). The 342 words between the two Basmalahs of sura 27 (27:1-29 in the book's tables) also come out only when بمالم‎ (27:22), ماتخفون and وماتعلنون‎ (27:25) are counted as one word each.
@@ -452,6 +489,7 @@ All of them, with their verses, are in [`joined-words.csv`](../mushaf/joined-wor
 - **One word may be spelled in two ways.** The لئن of the source occurs 25 times in these 13 suras. Its hamza is counted in 10 places (لاين), because the printed number asks for it, and not in the other 15 (لين). This is so in 47 of the 81 verses: the word we changed is spelled differently somewhere else.
 - **In three verses only the number asks for the letter: 7:204, 10:28 and 13:41.** In 7:204 the manuscripts do not show the hamza, in 10:28 they only show that the waw was not written. 13:41 has no hamza that is not on an alif, and we saw no extra alif in the 37 manuscripts we checked. The two ya's of 32:10 are the source's own spelling; we have not seen them in a manuscript.
 - **A manuscript without a hamza does not prove that the hamza is not counted.** The oldest manuscripts do not write it, not even in verses where it is counted. The pictures of those verses show that the remaining letters are the old spelling. That the hamza is not counted there is what the number says.
+- **We do not claim that this mushaf is one hundred percent right.** Where we cannot show an old manuscript we rest on the counts, and that is weaker evidence. The [two corrections of the lam](#two-corrections-of-the-lam) are of this kind.
 - **Manuscripts were corrected too.** Where a letter was erased, added or corrected later, we say so under the picture.
 - **We read the manuscript photographs ourselves.** Where the chain has a ✓ our reading agrees with the published transcription; no specialist has looked at the others. If you see a mistake, please write to us.
 - **This is not the Tanzil text.** 2,392 words in 1,767 verses have different letters; in the first word of 21:112 only the reading differs. In 1,599 words the ya or the waw became plain, 720 floating hamzas moved onto the line, and the rest are words settled one by one. The full list: [`differences.csv`](../mushaf/differences.csv). The vocalised text also lacks the signs named above.

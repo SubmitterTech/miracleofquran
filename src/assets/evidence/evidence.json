@@ -6427,5 +6427,94 @@
   "en": 1200,
   "boy": 202,
   "odak": 19
+ },
+ {
+  "dosya": "11-70-sayim.jpg",
+  "konu": "lam",
+  "tur": "sayim",
+  "yer": [
+   "11:70"
+  ],
+  "sayfa": 225,
+  "soz": {
+   "tr": "Bu ayette 8 lam sayılmıştır. Bugünkü baskıda 9 lam vardır.",
+   "en": "In this verse 8 lams were counted. Today’s print has 9."
+  },
+  "kaynak": null,
+  "kelime": {
+   "11:70": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 380,
+  "odak": 36
+ },
+ {
+  "dosya": "30-21-sayim.jpg",
+  "konu": "lam",
+  "tur": "sayim",
+  "yer": [
+   "30:21"
+  ],
+  "sayfa": 215,
+  "soz": {
+   "tr": "Bu ayette 7 lam sayılmıştır. Bugünkü baskıda 8 lam vardır.",
+   "en": "In this verse 7 lams were counted. Today’s print has 8."
+  },
+  "kaynak": null,
+  "kelime": {
+   "30:21": [
+    3
+   ]
+  },
+  "en": 1200,
+  "boy": 380,
+  "odak": 36
+ },
+ {
+  "dosya": "30-21-bv-70.jpg",
+  "konu": "lam",
+  "tur": "yazma",
+  "yer": [
+   "30:21"
+  ],
+  "yan": true,
+  "yazi": {
+   "30:21": [
+    "خلقكم"
+   ]
+  },
+  "kurum": {
+   "tr": "Bryn Mawr Koleji Kütüphaneleri, Pennsylvania",
+   "en": "Bryn Mawr College Libraries, Pennsylvania"
+  },
+  "no": {
+   "tr": "BV 70",
+   "en": "BV 70"
+  },
+  "kisa": {
+   "tr": "Bryn Mawr, BV 70",
+   "en": "Bryn Mawr, BV 70"
+  },
+  "yaprak": "204r",
+  "tarih": {
+   "tr": "1775–1850 dolayı",
+   "en": "about 1775–1850"
+  },
+  "hak": "Bryn Mawr College Libraries, Special Collections (OPenn, public domain)",
+  "soz": {
+   "tr": "Satırda önce خلقكم yazılmış, bir lam eksik. Altındaki küçük ل sonradan eklenmiştir. Nüsha geç olduğu için zayıf bir örnektir.",
+   "en": "The line first had خلقكم, one lam fewer. The small ل below it was added later. The copy is late, so this is a weak example."
+  },
+  "kaynak": "https://archive.org/details/bv_070/page/n410/mode/1up",
+  "kelime": {
+   "30:21": [
+    3
+   ]
+  },
+  "en": 1200,
+  "boy": 280,
+  "odak": 66
  }
 ]
