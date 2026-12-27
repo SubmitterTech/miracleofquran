@@ -1,11 +1,17 @@
 {
+  "name": "19 MIRACLE: Evidence of the Quran",
   "short_name": "19 MIRACLE",
-  "name": "Evidence of QURAN",
+  "description": "Evidence of the Quran: search its verses by sura, letter, word or numerical value, and count the letters yourself.",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education"
+  ],
   "icons": [
     {
-      "src": "favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
     },
     {
       "src": "logo192.png",
@@ -18,7 +24,7 @@
       "sizes": "512x512"
     }
   ],
-  "start_url": ".",
+  "start_url": "./",
   "display": "standalone",
   "theme_color": "#000000",
   "background_color": "#ffffff"
