@@ -24,9 +24,9 @@ Bütün dosyalarda aynı 114 sure ve 6234 ayet var. İki metin aynı harfleri ve
 
 ## Counting letters · Harfleri saymak
 
-Every letter on the line is counted, and nothing else looks like a letter. The hamza on the line (ء) counts as an alif, ى as a ya, ة as a ha. A hamza that is not counted is not written. The vocalised files have only harakat: fatha, kasra, damma, sukun, shadda, tanwin and the small upper alif (ٰ) that marks a long a. The small alif is not counted.
+Every letter on the line is counted, and nothing else looks like a letter. The hamza on the line (ء) counts as an alif, ى as a ya, ة as a ha. The letter of a hamza that is not counted is not written; its vowel stays in its place, on the connecting line: لَيَـُوسٌ. The vocalised files have only harakat: fatha, kasra, damma, sukun, shadda, tanwin and the small upper alif (ٰ) that marks a long a. The small alif and the connecting line (ـ) are not counted.
 
-Satırdaki her harf sayılır, başka hiçbir şey harf gibi görünmez. Satırdaki hemze (ء) elif, ى ye, ة he sayılır. Sayılmayan hemze yazılmaz. Harekeli dosyalarda yalnız hareke vardır: üstün, esre, ötre, cezm, şedde, tenvin ve uzun a'yı gösteren çeker (küçük üst elif, ٰ). Çeker sayılmaz.
+Satırdaki her harf sayılır, başka hiçbir şey harf gibi görünmez. Satırdaki hemze (ء) elif, ى ye, ة he sayılır. Sayılmayan hemzenin harfi yazılmaz, harekesi yerinde, bağ çizgisinde durur: لَيَـُوسٌ. Harekeli dosyalarda yalnız hareke vardır: üstün, esre, ötre, cezm, şedde, tenvin ve uzun a'yı gösteren çeker (küçük üst elif, ٰ). Çeker de bağ çizgisi (ـ) de sayılmaz.
 
 How this text was reached, with evidence: [docs/MUSHAF.md](../docs/MUSHAF.md). Bu metne nasıl ulaştık, kanıtlarıyla: [docs/MUSHAF.tr.md](../docs/MUSHAF.tr.md).
 

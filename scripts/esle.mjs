@@ -1,8 +1,12 @@
 // Kaynak metnin kelimelerini bizim metnin kelimeleriyle eşler, harekeleri bizim harflerimize taşır.
 //
 // Yazım kuralı: sayılan harf satırda durur, sayılmayan hiçbir şey harf gibi görünmez.
-//   Sayılan hemze satırda ء olur. Sayılmayan hemze yazılmaz: ئ düz ye, ؤ düz vav, أ إ آ ٱ düz elif olur.
+//   Sayılan hemze satırda ء olur. Sayılmayan hemzenin işareti yazılmaz: ئ düz ye, ؤ düz vav, أ إ آ ٱ düz elif olur.
+//   Bir harfin üstündeki hemze sayılıyorsa ء o harfin yanına konur: وَلَىءِن.
+// Okunuş kuralı: kaynağın hiçbir harekesi düşmez, yer değiştirmez, başka bir harekeyle birleşmez.
 //   İşaret olarak yalnız harekeler kalır: üstün, esre, ötre, cezm, şedde, tenvin ve çeker (küçük üst elif).
+//   Harfi yazılmayan hemzenin harekesi, kaynaktaki gibi bağ çizgisinde durur: لَيَـُٔوسٌ → لَيَـُوسٌ, iki yazım da "leyeûsun". Çizgi yalnız bunun içindir.
+//   Bunu okunus.mjs, buradan bağımsız olarak, kelime kelime denetler.
 import { CLASS_OF } from '../src/utils/letters.js';
 
 const USTUN = '\u064E', OTRE = '\u064F', ESRE = '\u0650', SEDDE = '\u0651', CEZM = '\u0652', CEKER = '\u0670';
@@ -12,12 +16,19 @@ export const HAREKELER = `${SESLI}${SEDDE}${CEZM}${CEKER}`;
 const HEMZE = '\u0654', UZATMA = '\u0640', OKUNMAZ = '\u06DF', KUCUK_HARF = /[\u06E5-\u06E8]/; // küçük vav, ye, üst ye, nun
 const DUZ = { [HEMZE]: 'ء', 'ئ': 'ي', 'ؤ': 'و', 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا' };
 
-// Kaynağın harflerinden türetilemeyen dört kelime: [yazılışı, kaynaktan aldığı kelime sayısı]
-const ELLE = { '13:14 دعوا': ['دُعَٰوُا', 1], '68:1 نون': ['نُون', 1], '11:70 فما': ['فَمَا', 1], '30:21 خلقكم': ['خَلَقَكُم', 2] };
+// Kaynağın harflerinden türetilemeyen kelimeler: [yazılışı, kaynaktan aldığı kelime sayısı]
+// Son beşinin küçük ye'si kendi başına bir sestir; harf olarak yazılmadıkça harekesi yerine konamaz.
+export const ELLE = {
+    '13:14 دعوا': ['دُعَٰوُا', 1], '68:1 نون': ['نُون', 1], '11:70 فما': ['فَمَا', 1], '30:21 خلقكم': ['خَلَقَكُم', 2],
+    '7:196 ولى': ['وَلِىَّ', 1], '25:49 لنحى': ['لِّنُحِىَ', 1], '27:36 ءاتىن': ['ءَاتَىٰنِ', 1], '46:33 يحى': ['يُحِىَ', 1], '75:40 يحى': ['يُحِىَ', 1],
+};
 
 const at = (m, x) => m.split(x).join('');
-/** Harekeleri silinen metin: geriye yalnız harfler kalır, harekesiz mushafla harfi harfine aynıdır. */
-export const harekeSil = (t) => [...t].filter((c) => !HAREKELER.includes(c)).join('');
+/**
+ * Harekeleri ve onları taşıyan bağ çizgisi silinen metin: geriye yalnız harfler kalır, harekesiz mushafla harfi harfine aynıdır.
+ * Çizginin önünde ortada kalan ye (شَيْـٍ), çizgi silinince kelimenin sonundadır; metnin her yerinde olduğu gibi noktasız yazılır (شى).
+ */
+export const harekeSil = (t) => [...t].filter((c) => !HAREKELER.includes(c) && c !== UZATMA).join('').replace(/ي(?= |$)/g, 'ى');
 /** Kaynaktaki bir kelimenin satırda duran harfleri; elifin üstündeki ve altındaki işaret harf değildir. */
 export const harfleri = (t) => [...t.normalize('NFC')].filter((c) => CLASS_OF[c]).map((c) => ('أإآٱ'.includes(c) ? 'ا' : c)).join('');
 
@@ -30,7 +41,7 @@ function harekesi(m) {
 
 /**
  * Kelimeyi harf ve üzerindeki işaretler olarak böler: [{ c, m }]
- * Yüzen hemze kendi başına bir birimdir. Yazıda olmayıp küçük harfle gösterilen harfin (لِّنُحْـِۧىَ) birimi c: '' olur.
+ * Yüzen hemze kendi başına bir birimdir. Kendi harekesi olan küçük ye'nin (لِّنُحْـِۧىَ) birimi c: '' olur.
  */
 function birimler(w) {
     const o = [];
@@ -39,11 +50,12 @@ function birimler(w) {
         if (c === UZATMA) {
             let j = i + 1, m = '', h = false;
             for (; j < w.length && !CLASS_OF[w[j]] && w[j] !== UZATMA; j++) if (w[j] === HEMZE) h = true; else m += w[j];
-            const eksik = KUCUK_HARF.test(m);
-            if (h) o.push({ c: HEMZE, m }); else if (eksik) o.push({ c: '', m: m.replace(KUCUK_HARF, '') }); else if (o.length) o.at(-1).m += m;
+            const sesli = [...m].some((x) => HAREKELER.includes(x));
+            if (h) o.push({ c: HEMZE, m }); else if (KUCUK_HARF.test(m)) { if (sesli) o.push({ c: '', m: m.replace(KUCUK_HARF, '') }); } else if (o.length) o.at(-1).m += m;
             i = j;
             continue;
         }
+        if (c === HEMZE && o.length) o.at(-1).m = at(o.at(-1).m, CEKER); // 2:72 فَٱدَّٰرَْٰٔتُمْ: küçük elif uzun a değil, üstündeki hemzenin yeridir
         if (c === HEMZE || CLASS_OF[c]) o.push({ c, m: '' });
         else if (o.length) o.at(-1).m += c;
         i++;
@@ -57,12 +69,12 @@ function yazimlar(us, i) {
     const duz = u.c === 'ئ' && !n ? 'ى' : DUZ[u.c] ?? u.c; // sondaki ye noktasız yazılır, metnin her yerinde olduğu gibi
     const o = [[1, [{ c: duz, m: u.m, koltuk }], 0, u.c === HEMZE ? 'yuzen-sayildi' : koltuk ? 'koltuk-duz' : '']];
     if (hemze) {
-        o.push([1, [{ c: '', m: u.m, hemze }], 1, 'hemze-yazilmadi']);
+        o.push([1, [{ c: '', m: u.m }], 1, 'hemze-yazilmadi']);
         if (n?.c === 'ا' && u.m.includes(USTUN)) o.push([2, [{ c: 'ا', m: CEKER }], 0.9, 'medli-elif']); // hemze ile uzun a: tek elif
     }
     if (u.c === 'ء') o.push([1, [{ c: 'ي', m: u.m }], 1.1, 'hemze-ye']);
     if (koltuk) o.push([1, [{ c: u.c === 'ئ' ? 'ى' : 'و', m: '' }, { c: 'ء', m: u.m }], 1, 'koltuk-yanina']);
-    if (u.c === 'أ') o.push([1, [{ c: '', m: u.m, hemze: true }], 1.3, 'hemze-yazilmadi'], [1, [{ c: 'ا', m: '' }, { c: 'ء', m: u.m }], 1.4, 'koltuk-yanina']);
+    if (u.c === 'أ') o.push([1, [{ c: '', m: u.m }], 1.3, 'hemze-yazilmadi'], [1, [{ c: 'ا', m: '' }, { c: 'ء', m: u.m }], 1.4, 'koltuk-yanina']);
     if (u.m.includes(CEKER)) o.push([1, [{ c: duz, m: at(u.m, CEKER) }, { c: 'ا', m: '' }], 1, 'uzun-elif-yazildi']);
     if (u.c === 'ى' && u.m.includes(CEKER)) o.push([1, [{ c: 'ا', m: at(u.m, CEKER) }], 1, 'uzun-elif-yazildi']);
     if (u.c === 'ا') o.push(u.m.includes(OKUNMAZ) ? [1, [], 1, 'okunmayan-elif'] : [1, [{ c: '', m: CEKER }], 1, 'uzun-elif-kucuk']);
@@ -70,24 +82,27 @@ function yazimlar(us, i) {
     return o;
 }
 
-/** Yazılmayan bir hemzenin ya da eksik harfin harekesi önceki harfe geçer. */
-function gecir(once, m, sonraki, eksik) {
+const BAGLANMAZ = 'اءدذرزوةى';
+
+/** Harfi yazılmayan bir sesin harekesini kaynaktaki yerinde bırakır; hiçbir harekeyi atmaz, birleştirmez. */
+function yerinde(o, m) {
+    const once = o.at(-1);
+    if (!m || !once) return;
     if (m === CEKER) { once.m += CEKER; return; }
-    const sesli = [...m].find((c) => SESLI.includes(c));
-    if (m.includes(CEZM) && once.m.includes(USTUN)) once.m += CEKER; // ye'temennâ değil, uzun a: تَٰمَنَّا
-    else if (sesli && once.c !== 'ا' && (!eksik || once.m.includes(CEZM))) once.m = [...once.m].filter((c) => c === SEDDE).join('') + sesli;
-    if (eksik && m.includes(SEDDE) && sonraki) sonraki.m = SEDDE + sonraki.m; // وَلِىَّ
+    if (once.c === 'ا' && !once.m) { // uzun a'dan sonraki hemze: elif hemzenin harekesini taşır, uzunluğu çeker gösterir: دُعَآءُ → دُعَٰاُ
+        const uzun = o.at(-2);
+        if (uzun?.m.includes(USTUN) && !uzun.m.includes(CEKER)) uzun.m += CEKER;
+        once.m = m;
+        return;
+    }
+    if (once.c === 'ى' && !once.m.includes(CEKER)) once.c = 'ي'; // çizgi gelince ye ortada kalır: شَىْءٍ → شَيْـٍ
+    if (BAGLANMAZ.includes(once.c)) throw new Error(`${once.c} harfinden sonra bağ çizgisi olmaz`);
+    o.push({ c: UZATMA, m });
 }
 
 function yazdir(birim) {
     const l = birim.map((x) => ({ ...x, m: harekesi(x.m) })), o = [];
-    l.forEach((x, i) => {
-        const once = o.at(-1);
-        if (!x.c) { if (once) gecir(once, x.m, l[i + 1], !x.hemze); return; }
-        // uzun sese dönen hemze cezm taşımaz: بِيسَ, يُومِنُونَ
-        if (x.koltuk && x.m.includes(CEZM) && once?.m.includes(x.c === 'و' ? OTRE : ESRE)) x.m = at(x.m, CEZM);
-        o.push(x);
-    });
+    l.forEach((x) => { if (x.c) o.push(x); else yerinde(o, x.m); });
     return o.map(({ c, m }) => c + m).join('').normalize('NFC');
 }
 

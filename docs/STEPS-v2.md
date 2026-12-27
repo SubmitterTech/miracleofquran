@@ -165,3 +165,27 @@
 * 3:121
 ---
 ---
+
+After step 12, 76 verses still missed a printed count. Corrections by hand brought them down to 48, and the last 48 were settled on 26 December 2026. The 81 verses that had to be settled one by one are in [alif-81.md](alif-81.md), with their evidence. Parts of steps 8 and 9 were taken back since: 33:14 and 81:8 have a plain ya and 2:145 has اتيت, as in the source. How the hamza is written since then is in [MUSHAF.md](MUSHAF.md#what-is-counted-is-written-what-is-not-counted-is-not). The steps below follow them. In every step only the spelling changes; the word is read as before.
+
+---
+---
+
+13. every vowel sign of the source, back in its place
+```
+لَيُوسٌ -> لَيَـُوسٌ
+يُومِنُونَ -> يُوْمِنُونَ
+شَىٍ -> شَيْـٍ
+وَجَاتْهُ -> وَجَٰاَتْهُ
+```
+* 11:9
+* 2:3
+* 14:38
+* 11:74
+
+<>
+* 652 words in all
+
+The letter of a hamza that is not counted is not written, but its vowel stays: on the connecting line, or on the long alif before it. The sukun of a ya or a waw that lost its hamza sign stays too. [`okunus.mjs`](../scripts/okunus.mjs) compares every word but nine with its source and stops the whole build if a single sound is missing.
+---
+---

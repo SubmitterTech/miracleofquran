@@ -10,6 +10,7 @@ The book counts the alifs in 1,422 verses, across 13 suras. In this mushaf **all
 - When the hamza that floats above the line is counted as a letter, 1,341 verses (94.3%) match.
 - The remaining 81 verses were settled one by one. [All of them, with reasons](alif-81.md).
 - A table we did not use for the count, the Alhamdulillah table, separately supported the last word we corrected.
+- A script checks [word by word](#the-reading-does-not-change) that the reading is still in place.
 - Once the counts were settled we simplified the text: [what is counted is written, what is not counted is not](#what-is-counted-is-written-what-is-not-counted-is-not).
 
 You can [download the mushaf](../mushaf/README.md). It belongs to GOD, and everyone may use it as they wish.
@@ -38,6 +39,7 @@ We checked the file against the book in two ways. We read the numbers of the las
 2. **8 May 2025.** We restarted from the Tanzil text, which keeps the Uthmani spelling ([steps](STEPS-v2.md)). It is the source of today's mushaf. Corrections made by hand brought the number of verses that missed one of the book's letter counts down to 76, and then to 48.
 3. **26 December 2026.** We settled the last 48 verses that did not match. We also replaced six older edits that fitted the count but strained the meaning (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) with spellings that keep the meaning.
 4. **The same day.** Once the counts were settled we simplified the text: the uncounted hamzas went, and only the harakat stayed in the vocalised text. None of the printed counts changed.
+5. **27 December 2026.** While the text was simplified the day before, 652 words had lost or misplaced a vowel sign, most of them a sukun: لَيَـُٔوسٌ (11:9) had become لَيُوسٌ. We put all of them back and wrote a [check of the reading](#the-reading-does-not-change) so that it cannot happen again.
 
 Every step is in the project's git history.
 
@@ -76,7 +78,7 @@ A floating hamza occurs in 238 verses. The rule makes 198 of them match. In 29 o
 | What happens | Verses | Example |
 |---|--:|---|
 | A hamza sitting on a letter is counted too | 27 | 3:121: تُبَوِّئُ → تُبَوِّىءُ |
-| The hamza is not counted | 42 | 2:123: شَيْـًٔا → شَيًا |
+| The hamza is not counted | 42 | 2:123: شَيْـًٔا → شَيْـًا |
 | The long alif is written as a letter, not as a small sign | 7 | 3:66: حَٰجَجْتُمْ → حَاجَجْتُمْ |
 | A long or silent alif is not written as a letter | 6 | 13:38: كِتَابٌ → كِتَٰبٌ |
 <!-- /tur -->
@@ -130,20 +132,26 @@ The table also showed how to write the word. In ولئن the counted hamza does 
 
 ## What is counted is written, what is not counted is not
 
-Once the counts were settled one question remained: how can someone looking at the text tell which hamza was counted? In some places the hamza stood on the line, in others above a ya, a waw or an alif. Some were counted and some were not. We wrote the answer into the text itself: **if you see ء on the line, it is counted. A hamza that is not counted is not written at all.**
+Once the counts were settled one question remained: how can someone looking at the text tell which hamza was counted? In some places the hamza stood on the line, in others above a ya, a waw or an alif. Some were counted and some were not. We wrote the answer into the text itself: **if you see ء on the line, it is counted. The letter of a hamza that is not counted is not written.**
 
 | In the source | In this mushaf | Why |
 |---|---|---|
 | A counted floating hamza: ٱلْـَٔاخِرَةِ | On the line: الْءَاخِرَةِ | A counted letter is visible. |
-| An uncounted hamza above a ya or a waw: ٱلْمَلَٰٓئِكَةِ، يُؤْمِنُونَ | A plain ya, a plain waw: الْمَلَٰيِكَةِ، يُومِنُونَ | The book counts the ya in suras 19 and 36. In all 9 verses there that contain ئ, it counted this letter as a ya. |
-| An uncounted hamza with no letter under it: شَيْـًٔا (2:123) | Not written: شَيًا | In all 12 verses of the same suras that contain such a hamza, the book counted no ya for it. |
+| An uncounted hamza above a ya or a waw: ٱلْمَلَٰٓئِكَةِ، يُؤْمِنُونَ | A plain ya, a plain waw: الْمَلَٰيِكَةِ، يُوْمِنُونَ | The book counts the ya in suras 19 and 36. In all 9 verses there that contain ئ, it counted this letter as a ya. |
+| An uncounted hamza with no letter under it: شَيْـًٔا (2:123) | No letter, the vowel stays in its place: شَيْـًا | In all 12 verses of the same suras that contain such a hamza, the book counted no ya for it. |
 | A counted hamza above a letter: وَلَئِن (29:63) | The letter stays, the hamza stands next to it: وَلَىءِن | The Alhamdulillah table, and the tooth of the ya in two old manuscripts. |
 
 In this way the ya or the waw became plain in 1,582 words. None of the 7,740 printed counts changed.
 
+The letter of a hamza may not be written, but its vowel stays:
+
+- **On the line.** The vowel stays on the connecting line (ـ) between the letters, as in the source: لَيَـُٔوسٌ → لَيَـُوسٌ, شَىْءٍ → شَيْـٍ. The line is not a letter and is not counted. It only says "here is a hamza without a letter".
+- **On the alif.** An alif does not join the next letter. It carries the vowel of a hamza that follows it, and the small alif shows the length: وَجَآءَتْهُ → وَجَٰاَتْهُ (11:74).
+- **The sukun.** A ya or a waw that became plain keeps its sukun: يُؤْمِنُونَ → يُوْمِنُونَ. The sukun shows that this letter is not a long vowel but the seat of a hamza.
+
 ### The vocalised text has harakat only
 
-We kept the harakat so that the text can be read: fatha, kasra, damma, sukun, shadda and tanwin. The rest went: the small waw, ya, nun and mim, the madda signs, the one pause mark left in the source (68:1), the zeros, the hamza above and below the alif, and the wasla sign. If you delete the harakat, the text without diacritics comes back letter for letter.
+We kept the harakat so that the text can be read: fatha, kasra, damma, sukun, shadda and tanwin. The rest went: the small waw, ya, nun and mim, the madda signs, the one pause mark left in the source (68:1), the zeros, the hamza above and below the alif, and the wasla sign. If you delete the harakat and the connecting line, the text without diacritics comes back letter for letter.
 
 One sign stayed next to the harakat: the small upper alif (ٰ). It marks a long a and is not counted as a letter. Without it 16 words, in 50 places, would turn into a different word of the Quran:
 
@@ -155,11 +163,13 @@ One sign stayed next to the harakat: the small upper alif (ٰ). It marks a long 
 
 Simplicity has a price. In 90 words of the source a small letter stood for a letter that is missing from the writing: إِبْرَٰهِـۧمَ (2:124). Ours says اِبْرَٰهِمَ, and the reader supplies the missing sound.
 
-## The alif corrections do not change the word
+## The reading does not change
 
-Except for four words, the vocalised mushaf was not typed by hand. A script moves the harakat of the source text onto our letters. If a single word does not fit, or a single number does not match, it writes no file.
+In the alif corrections no word was replaced by another word; only the spelling of a hamza or a long alif changed. The word is read as in the source.
 
-In the alif corrections no word was replaced by another word; only the spelling of a hamza or a long alif changed. Where an uncounted hamza is not written, the word is read without it: يُومِنُونَ, "yūminūn". Reading without the hamza is not new. According to reading manuals about a thousand years old, Nāfiʿ reads وَالصَّٰبِينَ in 2:62 ([source](https://corpuscoranicum.org/en/verse-navigator/sura/2/verse/62/variants)) and بِيسٍ in 7:165 ([source](https://corpuscoranicum.org/en/verse-navigator/sura/7/verse/165/variants)), and Ibn Kathīr and al-Kisāʾī read وَسَلِ in 12:82 ([source](https://corpuscoranicum.org/en/verse-navigator/sura/12/verse/82/variants)). In these three places the spelling of this mushaf is the same as theirs, letter for letter.
+A script ([`esle.mjs`](../scripts/esle.mjs)) moves the harakat of the source text onto our letters. A second script ([`okunus.mjs`](../scripts/okunus.mjs)), which takes nothing from the first, compares every word with its source: the same sounds must stand in the same order with the same vowel signs. If a single word does not fit, or a single number does not match, no mushaf is written.
+
+Nine words are outside this check. Four were typed by hand. In five (7:196, 25:49, 27:36, 46:33, 75:40) a ya that the source shows with a small letter is still missing.
 
 ## Sura 9 has 127 verses
 
@@ -197,4 +207,4 @@ npm install
 npm run denetle
 ```
 
-The tests compare every printed number with the text and check that nothing but letters and harakat is left in it. To rebuild the files from the source, use `npm run harekele`, `npm run mushaf` and `npm run belge`.
+The tests compare every printed number with the text, check the reading of every word against its source, and make sure that nothing but letters, harakat and the connecting line is left in it. To rebuild the files from the source, use `npm run harekele`, `npm run mushaf` and `npm run belge`.

@@ -2,10 +2,12 @@ import harekeli from '../assets/quranwithdiacritics.json';
 import harekesiz from '../assets/quran.json';
 import counts from '../assets/counts.json';
 import { CLASS_OF, countOf, letters, parcala, toPlain, valueOf } from './letters';
+import { harekeSil } from '../../scripts/esle.mjs';
 
 const her = (fn) => Object.entries(harekeli).forEach(([s, ayetler]) => Object.entries(ayetler).forEach(([v, t]) => fn(s, v, t)));
 const siniflar = (t) => [...toPlain(t)].map((c) => (c === ' ' ? ' ' : CLASS_OF[c])).join('');
 const HAREKE = /[\u064B-\u0652\u0670]/g; // tenvin, üstün, ötre, esre, şedde, cezm, çeker
+const CIZGI = 'ـ'; // harfi yazılmayan hemzenin harekesini taşıyan bağ çizgisi
 
 test('harekeli metin counts.json ile tam tutar', () => {
     const tutmayan = [];
@@ -19,17 +21,23 @@ test('harekeli metin counts.json ile tam tutar', () => {
     expect(tutmayan).toEqual([]);
 });
 
-test('harekeler silinince harekesiz metin harfi harfine geri gelir', () => {
+test('harekeler ve bağ çizgisi silinince harekesiz metin harfi harfine geri gelir', () => {
     const farkli = [];
-    her((s, v, t) => { if (t.replace(HAREKE, '') !== harekesiz[s][v]) farkli.push(`${s}:${v}`); });
+    her((s, v, t) => { if (harekeSil(t) !== harekesiz[s][v] || toPlain(t) !== harekesiz[s][v]) farkli.push(`${s}:${v}`); });
     expect(farkli).toEqual([]);
 });
 
-test('metinde harf ve harekeden başka bir şey yok', () => {
-    // sayılan hemze satırda ء, sayılmayan hemze yazılmaz: ئ ؤ أ إ آ ٱ, küçük harf, med ve durak işareti geçmez
+test('metinde harf, hareke ve bağ çizgisinden başka bir şey yok', () => {
+    // sayılan hemze satırda ء, sayılmayan hemzenin harfi yazılmaz: ئ ؤ أ إ آ ٱ, küçük harf, med ve durak işareti geçmez
     const yabanci = new Set();
-    her((s, v, t) => { [...t.replace(HAREKE, ''), ...harekesiz[s][v]].forEach((c) => { if (!'ءابةتثجحخدذرزسشصضطظعغفقكلمنهويى '.includes(c)) yabanci.add(c); }); });
+    her((s, v, t) => { [...t.replace(HAREKE, '').replaceAll(CIZGI, ''), ...harekesiz[s][v]].forEach((c) => { if (!'ءابةتثجحخدذرزسشصضطظعغفقكلمنهويى '.includes(c)) yabanci.add(c); }); });
     expect([...yabanci]).toEqual([]);
+});
+
+test('bağ çizgisi yalnız bir harekeyi taşır, harf arasında boş durmaz', () => {
+    const bos = [];
+    her((s, v, t) => { if (/(^| )ـ|ـ(?![\u064B-\u0652])/.test(t)) bos.push(`${s}:${v}`); });
+    expect(bos).toEqual([]);
 });
 
 test('her harfte en çok bir ses vardır, harekeler üst üste binmez', () => {

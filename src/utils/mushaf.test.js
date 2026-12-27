@@ -6,7 +6,8 @@ import harekeli from '../assets/quranwithdiacritics.json';
 import harekesiz from '../assets/quran.json';
 import counts from '../assets/counts.json';
 import { countOf, valueOf } from './letters';
-import { esle } from '../../scripts/esle.mjs';
+import { ELLE, esle } from '../../scripts/esle.mjs';
+import { okunusAyni } from '../../scripts/okunus.mjs';
 
 const yol = (...p) => path.join(process.cwd(), ...p);
 const oku = (ad) => fs.readFileSync(yol('mushaf', ad), 'utf8');
@@ -34,6 +35,25 @@ test('mushaf tamdır: 114 sure, 6234 ayet, boşluklar düzgün', () => {
         expect(l).toHaveLength(6234);
         expect(l.filter((x) => /\|\s|\s$| {2}|\|$/.test(x))).toEqual([]);
     });
+});
+
+test('dokuzu dışında her kelime kaynağındaki gibi okunur', () => {
+    const ayri = Object.entries(harekesiz).flatMap(([s, ayetler]) => Object.entries(ayetler).flatMap(([v, t]) => esle(`${s}:${v}`, kaynak[s][v], t).satirlar.filter((x) => !okunusAyni(x.kaynak.replace(/ /g, ''), x.yazi)).map((x) => `${s}:${v} ${x.bizim}`)));
+    expect(ayri.filter((x) => !ELLE[x])).toEqual([]);
+    expect(Object.keys(ELLE)).toHaveLength(9);
+});
+
+test('okunuş denetçisi harekesi eksilen ya da kayan kelimeyi geçirmez', () => {
+    [['لَيَـُٔوسٌ', 'لَيَـُوسٌ'], ['يُؤْمِنُونَ', 'يُوْمِنُونَ'], ['شَىْءٍ', 'شَيْـٍ'], ['بَرِىٓءٌ', 'بَرِيـٌ'], ['دُعَآءُ', 'دُعَٰاُ'], ['وَلَئِن', 'وَلَاِين'], ['جِئْتُكُم', 'جِايْتُكُم'], ['سُئِلَ', 'سُايِلَ']]
+        .forEach(([k, b]) => expect([k, b, !!okunusAyni(k, b.normalize('NFC'))]).toEqual([k, b, true]));
+    [
+        // 26 Aralık 2026'da mushafa giren hatalar
+        ['لَيَـُٔوسٌ', 'لَيُوسٌ'], ['يُؤْمِنُونَ', 'يُومِنُونَ'], ['أَنۢبِـُٔونِى', 'اَنبُونِى'], ['شَىْءٍ', 'شَىٍ'], ['بَرِىٓءٌ', 'بَرِىٌ'], ['دُعَآءُ', 'دُعَا'], ['دُعَآءُ', 'دُعَاُ'], ['وَجَآءَتْهُ', 'وَجَاتْهُ'], ['وَلِـِّۧىَ', 'وَلِىَّ'],
+        // uzayan ya da kısalan ses
+        ['سُئِلَ', 'سُاِيلَ'], ['شَىْءٍ', 'شَىٍْ'], ['جَآءَ', 'جَاَ'], ['سُوٓءَ', 'سُوَ'], ['قُرُوٓءٍ', 'قُرُوٍ'], ['كَفَرُوا۟', 'كَفَرُوٰ'], ['ثَمُودَا۟', 'ثَمُودَٰ'], ['كِتَٰبًا', 'كِتَٰبًٰ'], ['مِا۟ئَةَ', 'مِٰيَةَ'],
+        // başka bir harf, başka bir hareke, fazladan bir işaret
+        ['ءَامَنُوا۟', 'يَامَنُوا'], ['ٱلْقُرْءَانُ', 'الْقُرْيَانُ'], ['لَهُۥ', 'لَـُ'], ['بِهِۦ', 'بِـِ'], ['دَاوُۥدَ', 'دَاـُدَ'], ['يُحْـِۧىَ', 'يُحْـِىَ'], ['كَفَرُوا۟', 'كَفِرُوا'], ['ٱلْحَمْدُ', 'الْحَمَدُ'], ['ٱلصَّلَوٰةَ', 'الصَّلَواةَ'], ['هَدَىٰهُمْ', 'هَدَىاهُمْ'], ['أُو۟لَٰٓئِكَ', 'اُولَٰاِيكَ'], ['دُعَآءُ', 'دُعَٰاَ'], ['لَهُۥ', 'لَهُۥ'], ['شَىْءٍ', 'شَىْءٍۛ'], ['مُوسَىٰ', 'مُوسَيٰ'],
+    ].forEach(([k, b]) => expect([k, b, okunusAyni(k, b.normalize('NFC'))]).toEqual([k, b, null]));
 });
 
 test('indirilen dosyalar mushafla aynı metni taşır', () => {

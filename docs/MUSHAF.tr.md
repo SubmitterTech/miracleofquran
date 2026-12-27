@@ -10,6 +10,7 @@ Kitabın elif saydığı 13 surede 1422 ayet var. Bu mushafta **1422 ayetin heps
 - Satırın üstünde yüzen hemze harf sayılınca tutan ayet sayısı 1341'e (%94,3) çıkıyor.
 - Kalan 81 ayet tek tek çözüldü. [Hepsi, gerekçesiyle burada](elif-81.tr.md).
 - Sayımda kullanmadığımız bir tablo, elhamdülillah tablosu, son düzelttiğimiz kelimeyi ayrıca destekledi.
+- Okunuşun yerinde durduğunu bir betik [kelime kelime denetliyor](#okunuş-değişmez).
 - Sayımlar oturunca metni sadeleştirdik: [sayılan yazılır, sayılmayan yazılmaz](#sayılan-yazılır-sayılmayan-yazılmaz).
 
 Mushafı [indirebilirsiniz](../mushaf/README.md). TANRI'ya aittir, dileyen dilediği gibi kullanır.
@@ -38,6 +39,7 @@ Dosyanın kitapla aynı olduğunu iki yoldan denetledik. Son çözülen 48 ayeti
 2. **8 Mayıs 2025.** Uthmani yazımını koruyan Tanzil metniyle baştan başladık ([adımlar](STEPS-v2.md)). Bugünkü mushafın kaynağı budur. Elle yapılan düzeltmelerle, kitabın harf sayımlarından en az birini tutmayan ayet sayısı önce 76'ya, sonra 48'e indi.
 3. **26 Aralık 2026.** Tutmayan son 48 ayeti tamamladık. Sayımı tutan ama anlamı zorlayan altı eski düzeltmeyi (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) anlamı koruyan yazıma çevirdik.
 4. **Aynı gün.** Sayımlar oturunca metni sadeleştirdik: sayılmayan hemzeler kalktı, harekeli metinde yalnız harekeler kaldı. Basılı sayımların hiçbiri değişmedi.
+5. **27 Aralık 2026.** Bir gün önceki sadeleştirmede 652 kelimenin harekesi eksilmiş ya da kaymıştı, çoğunda cezm düşmüştü: 11:9'daki لَيَـُٔوسٌ, لَيُوسٌ olmuştu. Hepsini yerine koyduk ve bir daha olmasın diye [okunuş denetimini](#okunuş-değişmez) yazdık.
 
 Her adım projenin git geçmişinde duruyor.
 
@@ -76,7 +78,7 @@ Yüzen hemze 238 ayette geçiyor. Kural bunların 198'inde sayıyı tutturuyor. 
 | Ne oluyor | Ayet | Örnek |
 |---|--:|---|
 | Bir harfin üstündeki hemze de sayılıyor | 27 | 3:121: تُبَوِّئُ → تُبَوِّىءُ |
-| Hemze sayılmıyor | 42 | 2:123: شَيْـًٔا → شَيًا |
+| Hemze sayılmıyor | 42 | 2:123: شَيْـًٔا → شَيْـًا |
 | Uzun elif küçük işaretle değil, harf olarak yazılı | 7 | 3:66: حَٰجَجْتُمْ → حَاجَجْتُمْ |
 | Uzun ya da okunmayan elif harf olarak yazılmıyor | 6 | 13:38: كِتَابٌ → كِتَٰبٌ |
 <!-- /tur -->
@@ -130,20 +132,26 @@ Tablo kelimenin nasıl yazılacağını da gösterdi. ولئن kelimesinde sayı
 
 ## Sayılan yazılır, sayılmayan yazılmaz
 
-Sayımlar oturunca geriye bir soru kaldı: metne bakan biri, hangi hemzenin sayıldığını nasıl anlayacak? Hemze kimi yerde satırda, kimi yerde ye'nin, vavın ya da elifin üstünde duruyordu. Bazısı sayılmıştı, bazısı sayılmamıştı. Cevabı metnin kendisine yazdık: **satırda ء görüyorsanız sayılmıştır. Sayılmayan hemze hiç yazılmaz.**
+Sayımlar oturunca geriye bir soru kaldı: metne bakan biri, hangi hemzenin sayıldığını nasıl anlayacak? Hemze kimi yerde satırda, kimi yerde ye'nin, vavın ya da elifin üstünde duruyordu. Bazısı sayılmıştı, bazısı sayılmamıştı. Cevabı metnin kendisine yazdık: **satırda ء görüyorsanız sayılmıştır. Sayılmayan hemzenin harfi yazılmaz.**
 
 | Kaynakta | Bu mushafta | Neden |
 |---|---|---|
 | Sayılan yüzen hemze: ٱلْـَٔاخِرَةِ | Satırda: الْءَاخِرَةِ | Sayılan harf görünür. |
-| Ye'nin ya da vavın üstünde, sayılmayan hemze: ٱلْمَلَٰٓئِكَةِ، يُؤْمِنُونَ | Düz ye, düz vav: الْمَلَٰيِكَةِ، يُومِنُونَ | Kitap ye'yi 19. ve 36. surelerde sayar. Orada ئ geçen 9 ayetin 9'unda da bu harfi ye saymış. |
-| Altında harf olmayan, sayılmayan hemze: شَيْـًٔا (2:123) | Yazılmaz: شَيًا | Kitap aynı surelerde böyle bir hemze geçen 12 ayetin 12'sinde de ye saymamış. |
+| Ye'nin ya da vavın üstünde, sayılmayan hemze: ٱلْمَلَٰٓئِكَةِ، يُؤْمِنُونَ | Düz ye, düz vav: الْمَلَٰيِكَةِ، يُوْمِنُونَ | Kitap ye'yi 19. ve 36. surelerde sayar. Orada ئ geçen 9 ayetin 9'unda da bu harfi ye saymış. |
+| Altında harf olmayan, sayılmayan hemze: شَيْـًٔا (2:123) | Harfi yok, harekesi yerinde: شَيْـًا | Kitap aynı surelerde böyle bir hemze geçen 12 ayetin 12'sinde de ye saymamış. |
 | Bir harfin üstünde, sayılan hemze: وَلَئِن (29:63) | Harf kalır, hemze yanına yazılır: وَلَىءِن | Elhamdülillah tablosu ve iki eski nüshadaki ye dişi. |
 
 Böylece 1582 kelimede ye ya da vav düz yazıldı. Basılı 7740 sayımın hiçbiri değişmedi.
 
+Hemzenin harfi yazılmasa da harekesi yerinde durur:
+
+- **Çizgide.** Hareke, kaynaktaki gibi iki harfin arasındaki bağ çizgisinde (ـ) kalır: لَيَـُٔوسٌ → لَيَـُوسٌ, شَىْءٍ → شَيْـٍ. Çizgi harf değildir, sayılmaz. Yalnız "burada harfi olmayan bir hemze var" der.
+- **Elifte.** Elif sonraki harfe bağlanmaz. Ondan sonraki hemzenin harekesini elif taşır, uzunluğu çeker gösterir: وَجَآءَتْهُ → وَجَٰاَتْهُ (11:74).
+- **Cezm.** Düz yazılan ye'nin ve vavın cezmi de durur: يُؤْمِنُونَ → يُوْمِنُونَ. Cezm, bu harfin uzun okunmadığını, hemzenin yeri olduğunu gösterir.
+
 ### Harekeli metinde yalnız hareke var
 
-Okunabilsin diye harekeleri bıraktık: üstün, esre, ötre, cezm, şedde ve tenvin. Gerisini kaldırdık: küçük vav, ye, nun ve mimler, med işaretleri, kaynakta kalmış tek durak işareti (68:1), sıfırlar, elifin üstündeki ve altındaki hemze, vasıl işareti. Harekeleri silince harekesiz metin harfi harfine geri gelir.
+Okunabilsin diye harekeleri bıraktık: üstün, esre, ötre, cezm, şedde ve tenvin. Gerisini kaldırdık: küçük vav, ye, nun ve mimler, med işaretleri, kaynakta kalmış tek durak işareti (68:1), sıfırlar, elifin üstündeki ve altındaki hemze, vasıl işareti. Harekeleri ve bağ çizgisini silince harekesiz metin harfi harfine geri gelir.
 
 Harekelerin yanında bir tek çeker kaldı, yani küçük üst elif (ٰ). Uzun a'yı gösterir, harf olarak sayılmaz. O da kalksaydı 16 kelime, 50 yerde Kur'an'daki başka bir kelimeye dönüşürdü:
 
@@ -155,11 +163,13 @@ Harekelerin yanında bir tek çeker kaldı, yani küçük üst elif (ٰ). Uzun a
 
 Sadeliğin bir bedeli var. Kaynakta 90 kelimede küçük bir harf, yazıda olmayan bir harfi gösteriyordu: إِبْرَٰهِـۧمَ (2:124). Bizde اِبْرَٰهِمَ yazar, eksik sesi okuyan tamamlar.
 
-## Elif düzeltmeleri kelimeyi değiştirmez
+## Okunuş değişmez
 
-Harekeli mushafı, dört kelime dışında, elle yazmadık. Bir betik, kaynak metindeki harekeleri bizim harflerimize taşıyor. Yerine oturmayan tek bir kelime ya da tutmayan tek bir sayı kalırsa dosyayı yazmıyor.
+Elif düzeltmelerinde hiçbir kelimenin yerine başka bir kelime gelmedi, yalnız hemzenin ya da uzun elifin yazımı değişti. Kelime kaynaktaki gibi okunur.
 
-Elif düzeltmelerinde hiçbir kelimenin yerine başka bir kelime gelmedi, yalnız hemzenin ya da uzun elifin yazımı değişti. Sayılmayan hemze yazılmayınca kelime hemzesiz okunur: يُومِنُونَ, "yûminûn". Hemzesiz okuyuş yeni değildir. Yaklaşık bin yıllık kıraat kitaplarına göre Nâfi' 2:62'de وَالصَّٰبِينَ ([kaynak](https://corpuscoranicum.org/en/verse-navigator/sura/2/verse/62/variants)), 7:165'te بِيسٍ ([kaynak](https://corpuscoranicum.org/en/verse-navigator/sura/7/verse/165/variants)) diye okur; İbn Kesir ve Kisâî 12:82'de وَسَلِ ([kaynak](https://corpuscoranicum.org/en/verse-navigator/sura/12/verse/82/variants)) diye okur. Bu mushafın yazımı bu üç yerde onlarla harfi harfine aynıdır.
+Bir betik ([`esle.mjs`](../scripts/esle.mjs)) kaynaktaki harekeleri bizim harflerimize taşır. İkinci bir betik ([`okunus.mjs`](../scripts/okunus.mjs)), birinciden hiçbir şey almadan, her kelimeyi kaynağıyla karşılaştırır: aynı sesler, aynı sırada, aynı harekelerle durmalıdır. Yerine oturmayan tek bir kelime ya da tutmayan tek bir sayı kalırsa mushaf yazılmaz.
+
+Dokuz kelime bu denetimin dışındadır. Dördü elle yazıldı. Beşinde (7:196, 25:49, 27:36, 46:33, 75:40) kaynağın küçük harfle gösterdiği bir ye eksik kalıyor.
 
 ## 9. sure 127 ayettir
 
@@ -197,4 +207,4 @@ npm install
 npm run denetle
 ```
 
-Testler basılı sayıların hepsini metinle karşılaştırır, metinde harf ve harekeden başka bir şey kalmadığına da bakar. Dosyaları kaynaktan yeniden üretmek için `npm run harekele`, `npm run mushaf` ve `npm run belge` komutlarını kullanabilirsiniz.
+Testler basılı sayıların hepsini metinle karşılaştırır, her kelimenin okunuşunu kaynağıyla sınar, metinde harf, hareke ve bağ çizgisinden başka bir şey kalmadığına da bakar. Dosyaları kaynaktan yeniden üretmek için `npm run harekele`, `npm run mushaf` ve `npm run belge` komutlarını kullanabilirsiniz.

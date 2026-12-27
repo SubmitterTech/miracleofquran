@@ -20,6 +20,9 @@ export const VALUE = {
     'ر': 200, 'ش': 300, 'ت': 400, 'ث': 500, 'خ': 600, 'ذ': 700, 'ض': 800, 'ظ': 900, 'غ': 1000,
 };
 
+// شَيْـٍ: harfi yazılmayan hemzenin bağ çizgisi, kelimenin sonundaki ye'yi ortada gösterir; harf yine sondaki ye'dir (شى)
+const SON_YE = /ي(?=[\u064B-\u0652]*\u0640[\u064B-\u0652]*(?:\s|$))/g, sonYe = (t) => t.replace(SON_YE, 'ى');
+
 const isSpace = (c) => c === ' ' || c === '\u00A0' || c === '\n' || c === '\t';
 
 /**
@@ -27,14 +30,14 @@ const isSpace = (c) => c === ' ' || c === '\u00A0' || c === '\n' || c === '\t';
  * { ch, plain, cls, start, end }. Aralıklar metni bölmeden boyamaya yarar.
  */
 export function letters(text) {
-    const src = text.normalize('NFC');
+    const src = text.normalize('NFC'), duz = sonYe(src);
     const out = [];
     let last = null;
     for (let i = 0; i < src.length; i++) {
         const c = src[i];
         const cls = CLASS_OF[c];
         if (cls) {
-            last = { ch: c, plain: PLAIN[c] || c, cls, start: i, end: i + 1 };
+            last = { ch: c, plain: PLAIN[c] || duz[i], cls, start: i, end: i + 1 };
             out.push(last);
         } else if (isSpace(c)) {
             last = null;
@@ -63,7 +66,7 @@ export function parcala(text, wanted) {
 /** Harekesiz, yalnız sayılan harflerden oluşan metin (kelime araları korunur). */
 export function toPlain(text) {
     let out = '';
-    for (const c of text.normalize('NFC')) {
+    for (const c of sonYe(text.normalize('NFC'))) {
         if (CLASS_OF[c]) out += PLAIN[c] || c;
         else if (isSpace(c) && out && out[out.length - 1] !== ' ') out += ' ';
     }

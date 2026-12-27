@@ -20,7 +20,7 @@ const SAYFA = {
 const sayfa = (s, v) => SAYFA[s].find(([son]) => v <= son)[1];
 
 const ISLEM = {
-    'hemze-yazilmadi': ['hemze yazılmıyor', 'the hamza is not written'],
+    'hemze-yazilmadi': ['hemzenin harfi yok, harekesi yerinde', 'the hamza has no letter, its vowel stays'],
     'hemze-ye': ['hemzenin yerinde düz ye var', 'a plain ya stands in place of the hamza'],
     'medli-elif': ['hemze ile elif tek harf', 'hamza and alif as one letter'],
     'koltuk-yanina': ['hemze, üstünde durduğu harfin yanında sayılıyor', 'the hamza is counted next to the letter that carried it'],
@@ -36,17 +36,12 @@ const nusha = (yer, tr, en) => {
     const [s, v] = yer.split(':'), l = `https://corpuscoranicum.org/en/verse-navigator/sura/${s}/verse/${v}/manuscripts`;
     return [`${tr} ([nüshalar](${l}))`, `${en} ([manuscripts](${l}))`];
 };
-const okuyus = (yer, tr, en, yazi) => {
-    const [s, v] = yer.split(':'), l = `https://corpuscoranicum.org/en/verse-navigator/sura/${s}/verse/${v}/variants`;
-    return [`${tr} aynen böyle okur: ${yazi} ([kıraatler](${l}))`, `read exactly so by ${en}: ${yazi} ([readings](${l}))`];
-};
+const HEMZESIZ = (yer) => nusha(yer, 'eski nüshalarda bu harflerle, hemzesiz yazılı', 'written with these letters, without a hamza, in old manuscripts');
 const LEIN = nusha('29:63', '29:63 ile aynı kelime; orada diş nüshalarda görünüyor, elifin eklendiğini elhamdülillah tablosu da gösteriyor', 'same word as in 29:63, where manuscripts show the tooth and the Alhamdulillah table shows an added alif');
 // Kendiliğinden bulunamayan dayanaklar
 const NOT = {
     '2:31': foto('2-31'), '2:108': foto('2-108'), '2:282': foto('2-282'), '3:121': foto('3-121'),
-    '2:62': okuyus('2:62', 'Nâfi‘', 'Nāfiʿ', 'وَالصَّٰبِينَ'),
-    '7:165': okuyus('7:165', 'Nâfi‘', 'Nāfiʿ', 'بِيسٍ'),
-    '12:82': okuyus('12:82', 'İbn Kesir ve Kisâî', 'Ibn Kathīr and al-Kisāʾī', 'وَسَلِ'),
+    '2:62': HEMZESIZ('2:62'), '7:165': HEMZESIZ('7:165'), '12:82': HEMZESIZ('12:82'),
     '3:66': ['[eski nüshada uzun elif açıkça yazılı](../pictures/uthmani-mushaf-changes/3-66.png)', '[an old manuscript writes the long alif in full](../pictures/uthmani-mushaf-changes/3-66.png)'],
     '29:63': nusha('29:63', 'W.554 ve Topkapı H.S. 44/32 dişi yazıyor; elifin eklendiğini elhamdülillah tablosu gösteriyor', 'W.554 and Topkapı H.S. 44/32 write the tooth; the Alhamdulillah table shows an added alif'),
     '29:10': LEIN, '29:61': LEIN, '2:145': LEIN, '3:157': LEIN, '3:158': LEIN, '7:90': LEIN, '7:134': LEIN, '7:149': LEIN,
