@@ -21,9 +21,9 @@ Every correction that rests on manuscripts goes the same way, and every step can
 2. **The manuscript.** We open that verse in the oldest manuscripts at [Corpus Coranicum](https://corpuscoranicum.org/en) and look at the letters, not at the signs added later.
 3. **The picture.** The word is framed, cropped and kept in [`src/assets/evidence`](src/assets/evidence), with the library, the shelfmark, the folio, the date and a link to the source.
 4. **The text.** Only that word is written with the letters the manuscripts show.
-5. **The counts and the reading.** All 7,740 printed numbers are checked again, and every word but three, which were typed by hand, is compared with its source, sound by sound. If a single one fails, no file is written.
+5. **The counts and the reading.** All 7,740 printed numbers are checked again, and every word but five, which were typed by hand, is compared with its source, sound by sound. If a single one fails, no file is written.
 
-Of the 81 verses that had to be settled one by one, 77 can be shown in an old manuscript with the letters of this mushaf, eight of them in another verse with the same word. Here are a few of them, together with the word written with a Sin (7:69); [the complete table and all the pictures are on the evidence page](docs/evidence.md). A verse opens its pictures, a manuscript opens its page at Corpus Coranicum:
+Of the 81 verses that had to be settled one by one, 77 can be shown in an old manuscript with the letters of this mushaf, eight of them in another verse with the same word. Here are a few of them, together with the four places of "qul" and "qāla" and the word written with a Sin (7:69); [the complete table and all the pictures are on the evidence page](docs/evidence.md). A verse opens its pictures, a manuscript opens its page at Corpus Coranicum:
 
 <!-- zincir -->
 | Verse | Source text | This mushaf | Manuscripts, folio, date |
@@ -41,19 +41,40 @@ Of the 81 verses that had to be settled one by one, 77 can be shown in an old ma
 | [7:196](docs/evidence.md#r7-196) | وَلِـِّۧىَ | وَلِيِّىَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/39v) 39v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/64v) 64v, 660–710 ✓ |
 | [11:9](docs/evidence.md#r11-9) | لَيَـُٔوسٌ | لَيَـُوسٌ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/83r) 83r, 660–710 ✓ |
 | [12:101](docs/evidence.md#r12-101) | وَلِىِّۦ | وَلِيِّى | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/49v) 49v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/93v) 93v, 660–710 |
+| [21:112](docs/evidence.md#r21-112) | قَٰلَ | قُل | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/24r) 24r, 650–700 ✓<br>[Cairo, large codex](https://corpuscoranicum.org/en/manuscripts/170/page/569r) 569r, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/151r) 151r, 700–800<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/27v) 27v, 700–900 ✓ |
+| [23:112, 23:114](docs/evidence.md#r23-112) | قَٰلَ | قَالَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/32v) 32v, 650–700 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/132v) 132v, 660–710<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/36r) 36r, 700–900 ✓<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/160r) 160r, 700–800<br>[Paris, Arabe 399](https://corpuscoranicum.org/en/manuscripts/337/page/206r) 206r, 750–900 |
 | [29:10](docs/evidence.md#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
 | [30:58](docs/evidence.md#r30-58) | وَلَئِن | وَلَاِين | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/6r) 6r, 640–700 ✓<br>[Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/61v) 61v, 650–700 ✓ |
+| [43:24](docs/evidence.md#r43-24) | قَٰلَ | قَٰلَ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/169r) 169r, 660–710<br>[Cairo, large codex](https://corpuscoranicum.org/en/manuscripts/170/page/869v) 869v, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/229r) 229r, 700–800 |
 <!-- /zincir -->
 
 ✓ Corpus Coranicum has also published a letter-by-letter transcription of that folio, and the word stands there with the same letters. Where a manuscript differs in a letter, the caption of its picture says so.
 
-One correction shows how it works. In وَلَئِن ("and if") today's printings put the hamza on the ya, where it has no letter of its own, but in ten verses the printed number asks for it. Three manuscripts dated to the seventh century write the word with an alif and a ya, ولاين, and so does this mushaf in all ten ([more](docs/MUSHAF.md#the-letter-of-the-counted-hamza)):
+Two corrections show how it works.
+
+**A hamza that is counted.** In وَلَئِن ("and if") today's printings put the hamza on the ya, where it has no letter of its own, but in ten verses the printed number asks for it. Three manuscripts dated to the seventh century write the word with an alif and a ya, ولاين, and so does this mushaf in all ten ([more](docs/MUSHAF.md#the-letter-of-the-counted-hamza)):
 
 <!-- r29-10 -->
 ![29:10](src/assets/evidence/29-10-ma-vi-165.jpg)
 
 *29:10. Both the alif and the ya are written: ولاين. Corpus Coranicum transcribes the letters as ولاٮں. Tübingen University Library, Ma VI 165, folio 55r, 650–700. Picture: Universitätsbibliothek Tübingen. [Source](https://corpuscoranicum.org/en/manuscripts/107/page/55r)*
 <!-- /r29-10 -->
+
+**A word the counts never reach.** Without diacritics "say" (قل) and "he said" (قال) differ by one alif, and the source text had the same قَٰلَ in 21:112 and in 23:112. Arabe 6140 (g) in Paris (700–900) tells them apart: it has no alif in 21:112 and writes one in 23:112 and 23:114:
+
+<!-- r21-112 -->
+![21:112](src/assets/evidence/21-112-arabe-6140g.jpg)
+
+*21:112. No alif. The same manuscript writes “qāla” with an alif in 23:112 and 23:114. Corpus Coranicum transcribes the letters as قل. Bibliothèque nationale de France, Paris, Arabe 6140 (g), folio 27v, 700–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/780/page/27v)*
+<!-- /r21-112 -->
+
+<!-- r23-112 -->
+![23:112 and 23:114](src/assets/evidence/23-112-arabe-6140g.jpg)
+
+*23:112 and 23:114. “Qāla” (he said) with its alif in both verses. Corpus Coranicum transcribes the letters as قال. Bibliothèque nationale de France, Paris, Arabe 6140 (g), folio 36r, 700–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/780/page/36r)*
+<!-- /r23-112 -->
+
+So 21:112 now reads قُل, and 23:112 and 23:114 are written قَالَ. "Say" then occurs 332 times in the Quran, as often as "they said" (قالوا). [All the pictures of these verses](docs/evidence.md#qul-and-qāla).
 
 # IN SEARCH OF THE CORRECT MUSHAF
 By seeking refuge in GOD, we are striving to obtain a verifiable and accessible mushaf by examining all the mushafs on earth that we can access, using all the counts and evidence of GOD's Messenger of the Covenant. This effort is being advanced by updating verses with the unvowelled Arabic text obtained from an uthmani mushaf, utilizing the counting methodology hints found in the footnote of Quran The Final Testament 41:53 and in the Y.S. (YASEEN) paragraph in Appendix 1. May GOD be our helper; if GOD wills, our sole purpose is to serve GOD.

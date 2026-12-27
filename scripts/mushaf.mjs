@@ -111,7 +111,7 @@ if (process.argv.includes('--renkli')) pdfYaz('quran-colored.pdf', { yazi: boya,
 
 const farklar = [['sura', 'verse', 'word', 'source', 'ours', 'ours_with_diacritics', 'alif_source', 'alif_ours', 'change']];
 for (const [s, v, t] of ayetler(METIN.plain)) for (const f of esle(`${s}:${v}`, kaynak[s][v], t).satirlar) {
-    if (harfleri(f.kaynak) !== f.bizim || f.islem.includes('elle')) farklar.push([s, v, f.no, f.kaynak, f.bizim, f.yazi, countOf(f.kaynak, 'ا'), countOf(f.bizim, 'ا'), f.islem.join(' ')]);
+    if (harfleri(f.kaynak) !== f.bizim || f.islem.some((i) => i === 'okunus' || i === 'elle')) farklar.push([s, v, f.no, f.kaynak, f.bizim, f.yazi, countOf(f.kaynak, 'ا'), countOf(f.bizim, 'ا'), f.islem.join(' ')]);
 }
 yaz('differences.csv', csv(farklar));
 

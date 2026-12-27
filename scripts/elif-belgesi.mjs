@@ -238,7 +238,7 @@ const zincir = (kanit, secilen) => (d) => {
     return [d ? '| Verse | Source text | This mushaf | Manuscripts, folio, date |' : '| Ayet | Kaynak metin | Bu mushaf | Nüshalar, yaprak, tarih |', '|---|---|---|---|', ...satir].join('\n');
 };
 /** README'de ve MUSHAF belgesinde duran kısa zincir; tamamı kanıt belgesinin başındadır */
-const SECILEN = ['2:31', '2:108', '3:49', '3:66', '3:87', '3:157', '6:38', '7:69', '7:95', '7:101', '7:196', '11:9', '12:101', '29:10', '30:58'];
+const SECILEN = ['2:31', '2:108', '3:49', '3:66', '3:87', '3:157', '6:38', '7:69', '7:95', '7:101', '7:196', '11:9', '12:101', '21:112', '23:112', '29:10', '30:58', '43:24'];
 /** Kanıt klasörünün kendi listesi: dosya, ayet, nereden, kaynağı */
 const liste = () => ['| File | Verse | From | Source |', '|---|---|---|---|', ...KANIT.map((x) => {
     if (!x.kaynak && !x.sayfa) throw new Error(`${x.dosya} kaynaksız`);
@@ -246,6 +246,7 @@ const liste = () => ['| File | Verse | From | Source |', '|---|---|---|---|', ..
 })].join('\n');
 /** Belgelerdeki resim yolu docs/ içindendir; README projenin kökündedir */
 const kokten = (f) => (d) => f(d).replaceAll('](../src/', '](src/');
+const kaleler = [...ayetler(bizim)].reduce((n, [, , t]) => n + t.split(' ').filter((k) => /^[وف]?قال$/.test(k)).length, 0);
 
 const sayim = {};
 for (const r of satirlar) for (const i of new Set(r.e.flatMap((x) => x.islem))) sayim[i] = (sayim[i] || 0) + 1;
@@ -317,7 +318,8 @@ const CUMLE = [[
     `ئ geçen ${ye.harf[1]} ayetin ${ye.harf[0]}'unda da`, `hemze geçen ${ye.yuzen[1]} ayetin ${ye.yuzen[0]}'sinde de`, `Böylece ${duzSay} kelimede ye ya da vav düz yazıldı. Basılı ${basili} sayımın`,
     `kalksaydı ${karisan.length} kelime, ${karisanYer} yerde`, `Kaynakta ${eksikHarf} kelimede küçük bir harf`, `kuralın ${yuzenli.length} ayetin ${tutan}'inde birden`,
     `13 surede ${lein.length} yerde geçiyor. Basılı sayı istediği için ${sayilan} yerde hemzesi sayılıyor (لاين), ${lein.length - sayilan} yerde sayılmıyor (لين). ${kalan} ayetin ${ikiTurlu}'`,
-    `${ayet} ayette ${kelimeSay} kelimenin harfleri farklı.`, `${duzSay} kelimede ye ya da vav düz yazıldı, yüzen ${yuzenSay} hemze`,
+    `"Kale" böylece ${kaleler} yerde elifle yazılıdır`,
+    `${ayet} ayette ${kelimeSay} kelimenin harfleri farklı;`, `${duzSay} kelimede ye ya da vav düz yazıldı, yüzen ${yuzenSay} hemze`,
 ], [
     `alifs in ${bin(T.ayet)} verses, across 13 suras. In this mushaf **all ${bin(T.ayet)} verses`, `- ${bin(T.oldugu)} verses (${yuzde(T.oldugu, 1)}) already matched`, `counted as a letter, ${bin(T.kural)} verses (${yuzde(T.kural, 1)}) match`, `- The remaining ${kalan} verses`, `In ${gorulen.length} of these ${kalan} verses we can show the word with these letters in an old manuscript: in ${kendi.length} of them in the verse itself, in ${baskada.length} in another verse with the same word`, `Only in the ${tekElif} words where a hamza and a long a become one alif`, `in ${bin(zamir)} places the small waw or ya of a pronoun`, `In ${halka.length} places, however, the letter under it`, [...new Set(halka)].join(', '), `In the other ${kucukHarf} words the small letter only marks length`,
     `## One rule explains ${yuzde(T.kural, 1)} of the verses`, `A floating hamza occurs in ${yuzenli.length} verses. The rule makes ${tutan} of them match. In ${bozulan} others`, `among the ${kalan} below`, `## The remaining ${kalan} verses fall into four kinds`, `adds up to ${turToplam}`,
@@ -326,7 +328,8 @@ const CUMLE = [[
     `In all ${ye.harf[1]} verses there that contain ئ`, `In all ${ye.yuzen[1]} verses of the same suras`, `became plain in ${bin(duzSay)} words. None of the ${bin(basili)} printed counts`,
     `Without it ${karisan.length} words, in ${karisanYer} places`, `In ${eksikHarf} words of the source a small letter`, `fits ${tutan} of ${yuzenli.length} verses at once`,
     `occurs ${lein.length} times in these 13 suras. Its hamza is counted in ${sayilan} places (لاين), because the printed number asks for it, and not in the other ${lein.length - sayilan} (لين). This is so in ${ikiTurlu} of the ${kalan} verses`,
-    `${bin(kelimeSay)} words in ${bin(ayet)} verses have different letters.`, `In ${bin(duzSay)} words the ya or the waw became plain, ${yuzenSay} floating hamzas`,
+    `"Qāla" is then written with an alif in ${kaleler} places`,
+    `${bin(kelimeSay)} words in ${bin(ayet)} verses have different letters;`, `In ${bin(duzSay)} words the ya or the waw became plain, ${yuzenSay} floating hamzas`,
 ]];
 if (process.argv.includes('--ozet')) console.log({ ayet, kelimeSay, yuzenSay, duzSay, ikiTurlu, ye, karisan: karisan.length, karisanYer, eksikHarf, lein: [lein.length, lein.filter(Boolean).length], yuzenli: yuzenli.length });
 
@@ -339,11 +342,11 @@ const sirali = (t) => t.replaceAll(LRM, '').split('\n').map((s) => s
     .replace(/([\u0621-\u06DF])(?=[.,;:]\*{0,2} [\u0600-\u06FF])/g, `$1${LRM}`)
     // Arapça bir kelimeyle başlayan satırı GitHub sağdan sola dizer; baştaki işaret satırı soldan başlatır. Tablo satırlarının yönü bellidir
     .replace(/^((?:[-*] |\d+\. |#+ )?\*{0,2})(?=[^\p{L}|<]*[\u0621-\u06DF])/u, (a) => (a.startsWith('#') || /[A-Za-z]/.test(s) ? `${a}${LRM}` : a))).join('\n');
-const ANA = (kanit) => ({ zincir: zincir(kanit, SECILEN), sure: tabloSure, tur: tabloTur, hemze: tabloHemze, grup: tabloGrup, es: tabloEs, okunus: tabloOkunus, hamd: tabloHamd, ...Object.fromEntries([['r29-10', '29-10-ma-vi-165'], ['r3-66', '3-66-arabe-5122'], ['r29-61', '29-61-e-20'], ['r41-49', '41-49-is-1615'], ['r7-196', '7-196-we-ii-1913']].map(([ad, dosya]) => [ad, tekResim(dosya)])) });
+const ANA = (kanit) => ({ zincir: zincir(kanit, SECILEN), sure: tabloSure, tur: tabloTur, hemze: tabloHemze, grup: tabloGrup, es: tabloEs, okunus: tabloOkunus, hamd: tabloHamd, ...Object.fromEntries([['r29-10', '29-10-ma-vi-165'], ['r3-66', '3-66-arabe-5122'], ['r29-61', '29-61-e-20'], ['r41-49', '41-49-is-1615'], ['r7-196', '7-196-we-ii-1913'], ['r21-112', '21-112-arabe-6140g'], ['r23-112', '23-112-arabe-6140g']].map(([ad, dosya]) => [ad, tekResim(dosya)])) });
 // Kanıt belgesinin bölümleri: işaretin adı, resimlerin konusu
-const BOLUM = Object.fromEntries([['hemze-elif', 'hemze-elif'], ['uzun-elif', 'uzun-elif'], ['kucuk-ye', 'kucuk-ye'], ['hemzesiz', 'hemzesiz'], ['elifsiz', 'elifsiz'], ['cekim', 'cekim'], ['sin', 'sin'], ['nun', 'nun']].map(([ad, konu, baslik]) => [ad, bolum(konu, baslik)]));
+const BOLUM = Object.fromEntries([['r21-112', 'kul', false], ['r23-112', 'kale', false], ['r43-24', 'zuhruf', false], ['hemze-elif', 'hemze-elif'], ['uzun-elif', 'uzun-elif'], ['kucuk-ye', 'kucuk-ye'], ['hemzesiz', 'hemzesiz'], ['elifsiz', 'elifsiz'], ['cekim', 'cekim'], ['sin', 'sin'], ['nun', 'nun']].map(([ad, konu, baslik]) => [ad, bolum(konu, baslik)]));
 if (new Set(KANIT.map((x) => x.konu)).size !== Object.keys(BOLUM).length) throw new Error('belgede bölümü olmayan resim var');
-for (const [dosya, d, parcalar] of [['docs/MUSHAF.tr.md', 0, ANA('kanitlar.tr.md')], ['docs/MUSHAF.md', 1, ANA('evidence.md')], ['docs/elif-81.tr.md', 0, { 81: tablo81 }], ['docs/alif-81.md', 1, { 81: tablo81 }], ['docs/kanitlar.tr.md', 0, { zincir: zincir(''), ...BOLUM }], ['docs/evidence.md', 1, { zincir: zincir(''), ...BOLUM }], ['README.md', 1, { zincir: zincir('docs/evidence.md', SECILEN), 'r29-10': kokten(tekResim('29-10-ma-vi-165')) }], ['src/assets/evidence/README.md', 1, { liste }], ['docs/STEPS-v2.md', 1, {}], ['mushaf/README.md', 1, {}]]) {
+for (const [dosya, d, parcalar] of [['docs/MUSHAF.tr.md', 0, ANA('kanitlar.tr.md')], ['docs/MUSHAF.md', 1, ANA('evidence.md')], ['docs/elif-81.tr.md', 0, { 81: tablo81 }], ['docs/alif-81.md', 1, { 81: tablo81 }], ['docs/kanitlar.tr.md', 0, { zincir: zincir(''), ...BOLUM }], ['docs/evidence.md', 1, { zincir: zincir(''), ...BOLUM }], ['README.md', 1, { zincir: zincir('docs/evidence.md', SECILEN), 'r29-10': kokten(tekResim('29-10-ma-vi-165')), 'r21-112': kokten(tekResim('21-112-arabe-6140g')), 'r23-112': kokten(tekResim('23-112-arabe-6140g')) }], ['src/assets/evidence/README.md', 1, { liste }], ['docs/STEPS-v2.md', 1, {}], ['mushaf/README.md', 1, {}]]) {
     const eski = fs.readFileSync(yol(dosya), 'utf8');
     let t = eski;
     for (const [ad, uret] of Object.entries(parcalar)) {

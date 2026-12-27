@@ -2,7 +2,7 @@
 
 [Türkçe](kanitlar.tr.md) · [How we reached this mushaf](MUSHAF.md) · [The 81 verses settled one by one](alif-81.md)
 
-These are the places in this mushaf whose spelling rests on old manuscripts. A word may be spelled differently in one place, but it is always read the same ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). The blue frame marks the word in question. An orange frame, where there is one, marks another word in the same picture for comparison. Under every picture stand the manuscript, the folio, the date and the source.
+These are the places in this mushaf whose spelling rests on old manuscripts. A word may be spelled differently in one place, but it is always read the same ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). In 21:112 the reading differs from the source; its support is given below. The blue frame marks the word in question. An orange frame, where there is one, marks another word in the same picture for comparison. Under every picture stand the manuscript, the folio, the date and the source.
 
 The pictures and the dates of the manuscripts come from [Corpus Coranicum](https://corpuscoranicum.org/en). The pictures were cropped for quotation, the rights stay with the institutions named. For manuscripts whose photographs are not there we show the letter-by-letter transcription published by the site. Its colours are the site's: green, a letter today's print does not have; pink, a letter of the first hand that was erased later; blue, a letter that was corrected later; pale blue, a letter that differs from today's print; yellow, a place where today's print adds a letter; beige, a place that is hard to read; grey, a place missing from the page, which the site fills with the letters of today's print. The pictures and their captions are in [`src/assets/evidence`](../src/assets/evidence).
 
@@ -73,7 +73,9 @@ Three manuscripts need a word. The pictures of the Samarkand codex are from the 
 | [15:19](#r15-19) | شَىْءٍ | شَيْـٍ | [Paris, Arabe 331](https://corpuscoranicum.org/en/manuscripts/32/page/24v) 24v, 660–700 ✓ |
 | [15:68](#r15-68) | هَٰٓؤُلَآءِ | هَاوُلَاءِ | [Dublin, Is 1431](https://corpuscoranicum.org/en/manuscripts/152/page/127r) 127r, 1000–1001 |
 | [17:83](#r17-83) | يَـُٔوسًا | يَـُوسًا | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/3v) 3v, 650–700 ✓ |
+| [21:112](#r21-112) | قَٰلَ | قُل | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/24r) 24r, 650–700 ✓<br>[Cairo, large codex](https://corpuscoranicum.org/en/manuscripts/170/page/569r) 569r, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/151r) 151r, 700–800<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/27v) 27v, 700–900 ✓ |
 | [22:17](#r22-17) | وَٱلصَّٰبِـِٔينَ | وَالصَّٰبِـِينَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/25r) 25r, 650–700 ✓ |
+| [23:112, 23:114](#r23-112) | قَٰلَ | قَالَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/32v) 32v, 650–700 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/132v) 132v, 660–710<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/36r) 36r, 700–900 ✓<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/160r) 160r, 700–800<br>[Paris, Arabe 399](https://corpuscoranicum.org/en/manuscripts/337/page/206r) 206r, 750–900 |
 | [25:49](#r25-49) | لِّنُحْـِۧىَ | لِّنُحْيِىَ | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/71v) 71v, 640–680 ✓<br>[St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/34v) 34v, 660–800 ✓ |
 | [27:36](#r27-36) | ءَاتَىٰنِۦَ | ءَاتَٰنِىَ | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/78v) 78v, 640–680 ✓ |
 | [29:10](#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
@@ -96,6 +98,7 @@ Three manuscripts need a word. The pictures of the Samarkand codex are from the 
 | [36:19](#r36-19) | طَٰٓئِرُكُم | طَايِرُكُم | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/104r) 104r, 640–680 ✓ |
 | [41:38](#r41-38) | يَسْـَٔمُونَ | يَسْـَمُونَ | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/23v) 23v, 640–700 ✓ |
 | [41:49](#r41-49) | فَيَـُٔوسٌ | فَيَـُوسٌ | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/24r) 24r, 640–700 ✓ |
+| [43:24](#r43-24) | قَٰلَ | قَٰلَ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/169r) 169r, 660–710<br>[Cairo, large codex](https://corpuscoranicum.org/en/manuscripts/170/page/869v) 869v, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/229r) 229r, 700–800 |
 | [46:26](#r46-26) | وَأَفْـِٔدَةً | وَاَفْـِدَةً | [Paris, Arabe 331](https://corpuscoranicum.org/en/manuscripts/32/page/37r) 37r, 660–700 ✓ |
 | [46:33](#r46-33) | يُحْـِۧىَ | يُحْيِىَ | [Paris, Arabe 331](https://corpuscoranicum.org/en/manuscripts/32/page/37v) 37v, 660–700 ✓ |
 | [81:8](#r81-8) | سُئِلَتْ | سُيِلَتْ | [Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/288v) 288v, 700–800 |
@@ -103,7 +106,87 @@ Three manuscripts need a word. The pictures of the Samarkand codex are from the 
 
 ✓ Corpus Coranicum has also published a letter-by-letter transcription of that folio, and the word stands there with the same letters. Where a manuscript differs in a letter, the caption of its picture says so.
 
-Sections: [The counted hamza, written as an alif](#the-counted-hamza-written-as-an-alif) · [The long alif, written as a letter](#the-long-alif-written-as-a-letter) · [The ya that is a small letter in the source](#the-ya-that-is-a-small-letter-in-the-source) · [The hamza that is not written](#the-hamza-that-is-not-written) · [The long alif that is not written](#the-long-alif-that-is-not-written) · [Forms that stay apart](#forms-that-stay-apart) · [Sin](#the-word-written-with-a-sin) · [Nun](#nun)
+Sections: ["Qul" and "qāla"](#qul-and-qāla) · [The counted hamza, written as an alif](#the-counted-hamza-written-as-an-alif) · [The long alif, written as a letter](#the-long-alif-written-as-a-letter) · [The ya that is a small letter in the source](#the-ya-that-is-a-small-letter-in-the-source) · [The hamza that is not written](#the-hamza-that-is-not-written) · [The long alif that is not written](#the-long-alif-that-is-not-written) · [Forms that stay apart](#forms-that-stay-apart) · [Sin](#the-word-written-with-a-sin) · [Nun](#nun)
+
+## "Qul" and "qāla"
+
+"Qāla" (he said) is written with an alif: قال. "Qul" (say) is written without one: قل. In four places the source text shows the alif with a small sign: قَٰلَ.
+
+### ‎21:112, قُل
+
+"Say". It is written without an alif. "Qul" then occurs 332 times, as often as "qālū" (قالوا, they said).
+
+<!-- r21-112 -->
+<a id="r21-112"></a>
+
+![21:112: Tübingen University Library, Ma VI 165, folio 24r, 650–700. Picture: Universitätsbibliothek Tübingen](../src/assets/evidence/21-112-ma-vi-165.jpg)
+
+“Qul” (say), no alif. Corpus Coranicum transcribes the letters as ٯل.<br><sub>Tübingen University Library, Ma VI 165, folio 24r, 650–700. Picture: Universitätsbibliothek Tübingen. [Source](https://corpuscoranicum.org/en/manuscripts/107/page/24r)</sub>
+
+![21:112: Central Library of Islamic Manuscripts, Cairo, large codex, folio 569r, 700–800. Picture: Ministry of Awqaf (Egypt)](../src/assets/evidence/21-112-cairo.jpg)
+
+“Qul” (say), no alif.<br><sub>Central Library of Islamic Manuscripts, Cairo, large codex, folio 569r, 700–800. Picture: Ministry of Awqaf (Egypt). [Source](https://corpuscoranicum.org/en/manuscripts/170/page/569r)</sub>
+
+![21:112: Bibliothèque nationale de France, Paris, Arabe 5122, folio 151r, 700–800. Picture: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/21-112-arabe-5122.jpg)
+
+“Qul” (say), no alif.<br><sub>Bibliothèque nationale de France, Paris, Arabe 5122, folio 151r, 700–800. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/755/page/151r)</sub>
+
+![21:112: Bibliothèque nationale de France, Paris, Arabe 6140 (g), folio 27v, 700–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/21-112-arabe-6140g.jpg)
+
+No alif. The same manuscript writes “qāla” with an alif in 23:112 and 23:114. Corpus Coranicum transcribes the letters as قل.<br><sub>Bibliothèque nationale de France, Paris, Arabe 6140 (g), folio 27v, 700–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/780/page/27v)</sub>
+
+![21:112: ad-Dānī (d. 1053), at-Taysīr, and Ibn al-Jazarī (d. 1429), an-Nashr](../src/assets/evidence/21-112-readings.jpg)
+
+Six of the seven reading masters, and Shuʿba from ʿĀṣim, read “qul”; only Ḥafṣ reads “qāla”. The other three of the ten also read “qul”.<br><sub>ad-Dānī (d. 1053), at-Taysīr, and Ibn al-Jazarī (d. 1429), an-Nashr. [Source](https://corpuscoranicum.org/en/verse-navigator/sura/21/verse/112/variants)</sub>
+<!-- /r21-112 -->
+
+### 23:112 and 23:114, قَالَ
+
+"He said". The alif stands on the line.
+
+<!-- r23-112 -->
+<a id="r23-112"></a><a id="r23-114"></a>
+
+![23:112 and 23:114: Tübingen University Library, Ma VI 165, folio 32v, 650–700. Picture: Universitätsbibliothek Tübingen](../src/assets/evidence/23-112-ma-vi-165.jpg)
+
+“Qāla” (he said) with its alif in both verses. Corpus Coranicum transcribes the letters as ٯال.<br><sub>Tübingen University Library, Ma VI 165, folio 32v, 650–700. Picture: Universitätsbibliothek Tübingen. [Source](https://corpuscoranicum.org/en/manuscripts/107/page/32v)</sub>
+
+![23:112 and 23:114: Berlin State Library, Wetzstein II 1913, folio 132v, 660–710. Picture: Staatsbibliothek zu Berlin](../src/assets/evidence/23-112-we-ii-1913.jpg)
+
+“Qāla” (he said) with its alif in both verses.<br><sub>Berlin State Library, Wetzstein II 1913, folio 132v, 660–710. Picture: Staatsbibliothek zu Berlin. [Source](https://corpuscoranicum.org/en/manuscripts/163/page/132v)</sub>
+
+![23:112 and 23:114: Bibliothèque nationale de France, Paris, Arabe 6140 (g), folio 36r, 700–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/23-112-arabe-6140g.jpg)
+
+“Qāla” (he said) with its alif in both verses. Corpus Coranicum transcribes the letters as قال.<br><sub>Bibliothèque nationale de France, Paris, Arabe 6140 (g), folio 36r, 700–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/780/page/36r)</sub>
+
+![23:112 and 23:114: Bibliothèque nationale de France, Paris, Arabe 5122, folio 160r, 700–800. Picture: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/23-112-arabe-5122.jpg)
+
+“Qāla” (he said) with its alif in both verses.<br><sub>Bibliothèque nationale de France, Paris, Arabe 5122, folio 160r, 700–800. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/755/page/160r)</sub>
+
+![23:112 and 23:114: Bibliothèque nationale de France, Paris, Arabe 399, folio 206r, 750–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/23-112-arabe-399.jpg)
+
+“Qāla” (he said) with its alif in both verses.<br><sub>Bibliothèque nationale de France, Paris, Arabe 399, folio 206r, 750–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/337/page/206r)</sub>
+<!-- /r23-112 -->
+
+### ‎43:24, قَٰلَ
+
+"He would say". Its letters did not change: manuscripts that write "qāla" with an alif on the same page leave the alif out here. The orange frame is the "qāla" of 43:23 or 43:26, with its alif.
+
+<!-- r43-24 -->
+<a id="r43-24"></a>
+
+![43:24: Berlin State Library, Wetzstein II 1913, folio 169r, 660–710. Picture: Staatsbibliothek zu Berlin](../src/assets/evidence/43-24-we-ii-1913.jpg)
+
+No alif in 43:24, while “qāla” one line above, in 43:23, has it.<br><sub>Berlin State Library, Wetzstein II 1913, folio 169r, 660–710. Picture: Staatsbibliothek zu Berlin. [Source](https://corpuscoranicum.org/en/manuscripts/163/page/169r)</sub>
+
+![43:24: Central Library of Islamic Manuscripts, Cairo, large codex, folio 869v, 700–800. Picture: Ministry of Awqaf (Egypt)](../src/assets/evidence/43-24-cairo.jpg)
+
+No alif in 43:24, while “qāla” in 43:26 on the same page has it.<br><sub>Central Library of Islamic Manuscripts, Cairo, large codex, folio 869v, 700–800. Picture: Ministry of Awqaf (Egypt). [Source](https://corpuscoranicum.org/en/manuscripts/170/page/869v)</sub>
+
+![43:24: Bibliothèque nationale de France, Paris, Arabe 5122, folio 229r, 700–800. Picture: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/43-24-arabe-5122.jpg)
+
+No alif in 43:24, while “qāla” in 43:26 on the same page has it.<br><sub>Bibliothèque nationale de France, Paris, Arabe 5122, folio 229r, 700–800. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/755/page/229r)</sub>
+<!-- /r43-24 -->
 
 ## The counted hamza, written as an alif
 

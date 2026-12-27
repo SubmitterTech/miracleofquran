@@ -41,8 +41,8 @@ test('mushaf tamdır: 114 sure, 6234 ayet, boşluklar düzgün', () => {
 test('okunuş hiçbir kelimede değişmez, harf boşuna değişmez, aynı kelime aynı yazılır', () => {
     const { sorun, elle } = denetle(kaynak, harekesiz, counts);
     expect(sorun).toEqual([]);
-    // denetimin dışındaki üç kelime elle yazıldı
-    expect(elle).toEqual(['11:70 فما فَمَا', '30:21 خلقكم خَلَقَكُم', '68:1 نون نُون'].map((x) => x.normalize('NFC')));
+    // denetimin dışındaki beş kelime elle yazıldı
+    expect(elle).toEqual(['11:70 فما فَمَا', '21:112 قل قُل', '21:112 رب رَّبِّ', '30:21 خلقكم خَلَقَكُم', '68:1 نون نُون'].map((x) => x.normalize('NFC')));
 });
 
 test('okunuş denetçisi harekesi eksilen ya da kayan kelimeyi geçirmez', () => {
@@ -134,6 +134,15 @@ test('elhamdülillah geçen 23 ayetin harf sayısı da ebced değeri de 19’un 
     expect(l).toHaveLength(23);
     expect(l.reduce((n, t) => n + t.replace(/ /g, '').length, 0)).toBe(19 * 78);
     expect(l.reduce((n, t) => n + valueOf(t), 0)).toBe(19 * 5251);
+});
+
+test('“Kul” (de ki) ile “Kalu” (dediler) eşit sayıda geçer; “Kale” 43:24 dışında hep elifle yazılır', () => {
+    const kelimeler = (m) => duz(m).flatMap((x) => { const [s, v, t] = x.split('|'); return t.split(' ').map((k) => [`${s}:${v}`, k]); });
+    expect(kelimeler(harekeli).filter(([, k]) => /^(وَ|فَ)?قُل[ْ]?ِ?$/.test(k))).toHaveLength(332);
+    // ما ile bitişik yazılan "dediler" de sayılır: ماقالوا، مماقالوا
+    expect(kelimeler(harekesiz).filter(([, k]) => /^([وفل]?|[وف]?[بكل]?ما|[وف]?(مما|عما|فيما))قالوا$/.test(k))).toHaveLength(332);
+    expect(kelimeler(harekeli).filter(([, k]) => /^(وَ|فَ)?قَٰلَ$/.test(k))).toEqual([['43:24', 'قَٰلَ']]);
+    expect(kelimeler(harekesiz).filter(([, k]) => /^([وف]?|[وف]?[بكل]?ما|[وف]?(مما|عما|فيما))قال$/.test(k))).toHaveLength(526);
 });
 
 test('her kanıt resminin dosyası, künyesi ve kaynağı vardır; gösterdiği harfler mushaftakilerdir', () => {

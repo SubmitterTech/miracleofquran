@@ -1,5 +1,619 @@
 [
  {
+  "dosya": "21-112-ma-vi-165.jpg",
+  "konu": "kul",
+  "tur": "yazma",
+  "yer": [
+   "21:112"
+  ],
+  "yazi": {
+   "21:112": [
+    "قل"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "24r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "“Kul” (de ki), elif yok.",
+   "en": "“Qul” (say), no alif."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/24r",
+  "kelime": {
+   "21:112": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "21:112": [
+    "ٯل"
+   ]
+  },
+  "en": 1200,
+  "boy": 232,
+  "odak": 79
+ },
+ {
+  "dosya": "21-112-cairo.jpg",
+  "konu": "kul",
+  "tur": "yazma",
+  "yer": [
+   "21:112"
+  ],
+  "yazi": {
+   "21:112": [
+    "قل"
+   ]
+  },
+  "kurum": {
+   "tr": "İslam Yazmaları Merkez Kütüphanesi, Kahire",
+   "en": "Central Library of Islamic Manuscripts, Cairo"
+  },
+  "no": {
+   "tr": "büyük nüsha",
+   "en": "large codex"
+  },
+  "kisa": {
+   "tr": "Kahire, büyük nüsha",
+   "en": "Cairo, large codex"
+  },
+  "yaprak": "569r",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "Ministry of Awqaf (Egypt)",
+  "soz": {
+   "tr": "“Kul” (de ki), elif yok.",
+   "en": "“Qul” (say), no alif."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/170/page/569r",
+  "kelime": {
+   "21:112": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 370,
+  "odak": 48
+ },
+ {
+  "dosya": "21-112-arabe-5122.jpg",
+  "konu": "kul",
+  "tur": "yazma",
+  "yer": [
+   "21:112"
+  ],
+  "yazi": {
+   "21:112": [
+    "قل"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 5122",
+   "en": "Arabe 5122"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 5122",
+   "en": "Paris, Arabe 5122"
+  },
+  "yaprak": "151r",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "“Kul” (de ki), elif yok.",
+   "en": "“Qul” (say), no alif."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/755/page/151r",
+  "kelime": {
+   "21:112": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 184,
+  "odak": 22
+ },
+ {
+  "dosya": "21-112-arabe-6140g.jpg",
+  "konu": "kul",
+  "tur": "yazma",
+  "yer": [
+   "21:112"
+  ],
+  "yazi": {
+   "21:112": [
+    "قل"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6140 (g)",
+   "en": "Arabe 6140 (g)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6140 (g)",
+   "en": "Paris, Arabe 6140 (g)"
+  },
+  "yaprak": "27v",
+  "tarih": {
+   "tr": "700–900",
+   "en": "700–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Elif yok. Aynı nüsha 23:112 ve 23:114’te “Kale”yi elifle yazar.",
+   "en": "No alif. The same manuscript writes “qāla” with an alif in 23:112 and 23:114."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/780/page/27v",
+  "kelime": {
+   "21:112": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "21:112": [
+    "قل"
+   ]
+  },
+  "en": 1200,
+  "boy": 187,
+  "odak": 44
+ },
+ {
+  "dosya": "21-112-readings.jpg",
+  "konu": "kul",
+  "tur": "okuyus",
+  "yer": [
+   "21:112"
+  ],
+  "eser": {
+   "tr": "Dânî (ö. 1053), et-Teysîr ve İbnü’l-Cezerî (ö. 1429), en-Neşr",
+   "en": "ad-Dānī (d. 1053), at-Taysīr, and Ibn al-Jazarī (d. 1429), an-Nashr"
+  },
+  "soz": {
+   "tr": "Yedi okuyuş imamının altısı ve Âsım’ın ravisi Şu‘be “Kul” okur; “Kale” okuyan yalnız Hafs’tır. On imamın öteki üçü de “Kul” okur.",
+   "en": "Six of the seven reading masters, and Shuʿba from ʿĀṣim, read “qul”; only Ḥafṣ reads “qāla”. The other three of the ten also read “qul”."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/verse-navigator/sura/21/verse/112/variants",
+  "kelime": {
+   "21:112": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 798,
+  "odak": 65
+ },
+ {
+  "dosya": "23-112-ma-vi-165.jpg",
+  "konu": "kale",
+  "tur": "yazma",
+  "yer": [
+   "23:112",
+   "23:114"
+  ],
+  "yazi": {
+   "23:112": [
+    "قال"
+   ],
+   "23:114": [
+    "قال"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "32v",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "“Kale” (dedi) iki ayette de elifle.",
+   "en": "“Qāla” (he said) with its alif in both verses."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/32v",
+  "kelime": {
+   "23:112": [
+    0
+   ],
+   "23:114": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "23:112": [
+    "ٯال"
+   ],
+   "23:114": [
+    "ٯال"
+   ]
+  },
+  "en": 1200,
+  "boy": 314,
+  "odak": 35
+ },
+ {
+  "dosya": "23-112-we-ii-1913.jpg",
+  "konu": "kale",
+  "tur": "yazma",
+  "yer": [
+   "23:112",
+   "23:114"
+  ],
+  "yazi": {
+   "23:112": [
+    "قال"
+   ],
+   "23:114": [
+    "قال"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "132v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "“Kale” (dedi) iki ayette de elifle.",
+   "en": "“Qāla” (he said) with its alif in both verses."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/132v",
+  "kelime": {
+   "23:112": [
+    0
+   ],
+   "23:114": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 287,
+  "odak": 81
+ },
+ {
+  "dosya": "23-112-arabe-6140g.jpg",
+  "konu": "kale",
+  "tur": "yazma",
+  "yer": [
+   "23:112",
+   "23:114"
+  ],
+  "yazi": {
+   "23:112": [
+    "قال"
+   ],
+   "23:114": [
+    "قال"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6140 (g)",
+   "en": "Arabe 6140 (g)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6140 (g)",
+   "en": "Paris, Arabe 6140 (g)"
+  },
+  "yaprak": "36r",
+  "tarih": {
+   "tr": "700–900",
+   "en": "700–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "“Kale” (dedi) iki ayette de elifle.",
+   "en": "“Qāla” (he said) with its alif in both verses."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/780/page/36r",
+  "kelime": {
+   "23:112": [
+    0
+   ],
+   "23:114": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "23:112": [
+    "قال"
+   ],
+   "23:114": [
+    "قال"
+   ]
+  },
+  "en": 1200,
+  "boy": 235,
+  "odak": 30
+ },
+ {
+  "dosya": "23-112-arabe-5122.jpg",
+  "konu": "kale",
+  "tur": "yazma",
+  "yer": [
+   "23:112",
+   "23:114"
+  ],
+  "yazi": {
+   "23:112": [
+    "قال"
+   ],
+   "23:114": [
+    "قال"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 5122",
+   "en": "Arabe 5122"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 5122",
+   "en": "Paris, Arabe 5122"
+  },
+  "yaprak": "160r",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "“Kale” (dedi) iki ayette de elifle.",
+   "en": "“Qāla” (he said) with its alif in both verses."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/755/page/160r",
+  "kelime": {
+   "23:112": [
+    0
+   ],
+   "23:114": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 215,
+  "odak": 84
+ },
+ {
+  "dosya": "23-112-arabe-399.jpg",
+  "konu": "kale",
+  "tur": "yazma",
+  "yer": [
+   "23:112",
+   "23:114"
+  ],
+  "yazi": {
+   "23:112": [
+    "قال"
+   ],
+   "23:114": [
+    "قال"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 399",
+   "en": "Arabe 399"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 399",
+   "en": "Paris, Arabe 399"
+  },
+  "yaprak": "206r",
+  "tarih": {
+   "tr": "750–900",
+   "en": "750–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "“Kale” (dedi) iki ayette de elifle.",
+   "en": "“Qāla” (he said) with its alif in both verses."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/337/page/206r",
+  "kelime": {
+   "23:112": [
+    0
+   ],
+   "23:114": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 235,
+  "odak": 75
+ },
+ {
+  "dosya": "43-24-we-ii-1913.jpg",
+  "konu": "zuhruf",
+  "tur": "yazma",
+  "yer": [
+   "43:24"
+  ],
+  "yazi": {
+   "43:24": [
+    "قل"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "169r",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "43:24’te elif yok, bir satır üstte 43:23’te “Kale” elifle.",
+   "en": "No alif in 43:24, while “qāla” one line above, in 43:23, has it."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/169r",
+  "kelime": {
+   "43:24": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 215,
+  "odak": 12
+ },
+ {
+  "dosya": "43-24-cairo.jpg",
+  "konu": "zuhruf",
+  "tur": "yazma",
+  "yer": [
+   "43:24"
+  ],
+  "yazi": {
+   "43:24": [
+    "قل"
+   ]
+  },
+  "kurum": {
+   "tr": "İslam Yazmaları Merkez Kütüphanesi, Kahire",
+   "en": "Central Library of Islamic Manuscripts, Cairo"
+  },
+  "no": {
+   "tr": "büyük nüsha",
+   "en": "large codex"
+  },
+  "kisa": {
+   "tr": "Kahire, büyük nüsha",
+   "en": "Cairo, large codex"
+  },
+  "yaprak": "869v",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "Ministry of Awqaf (Egypt)",
+  "soz": {
+   "tr": "43:24’te elif yok, aynı sayfada 43:26’da “Kale” elifle.",
+   "en": "No alif in 43:24, while “qāla” in 43:26 on the same page has it."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/170/page/869v",
+  "kelime": {
+   "43:24": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 979,
+  "odak": 87
+ },
+ {
+  "dosya": "43-24-arabe-5122.jpg",
+  "konu": "zuhruf",
+  "tur": "yazma",
+  "yer": [
+   "43:24"
+  ],
+  "yazi": {
+   "43:24": [
+    "قل"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 5122",
+   "en": "Arabe 5122"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 5122",
+   "en": "Paris, Arabe 5122"
+  },
+  "yaprak": "229r",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "43:24’te elif yok, aynı sayfada 43:26’da “Kale” elifle.",
+   "en": "No alif in 43:24, while “qāla” in 43:26 on the same page has it."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/755/page/229r",
+  "kelime": {
+   "43:24": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 253,
+  "odak": 60
+ },
+ {
   "dosya": "2-108-samarkand.jpg",
   "konu": "hemze-elif",
   "tur": "yazma",

@@ -29,7 +29,7 @@ All corrections rest on this and go the same way. The diagram has been in the RE
 3. If there is no example, look at the hamza and write what the number asks for: ا‎, ء or ي.
 4. Write the word so wherever it occurs in the mushaf. With another prefix, case ending or inflection it is still the same word. Where another number shows the other spelling, that place stays apart; in [three places](#the-same-word-the-same-spelling) we left the letters of the source.
 
-The harakat prove the result: whatever happens to a letter, they show that the word is still the same word. A script looks at three rules in every word but the [three typed by hand](#the-reading-does-not-change). If a single one is broken, it writes no mushaf.
+The harakat prove the result: whatever happens to a letter, they show that the word is still the same word. A script looks at three rules in every word but the [five typed by hand](#the-reading-does-not-change). If a single one is broken, it writes no mushaf.
 
 - **The reading does not change.** The vowel signs of the source stay in their places. Only in the 20 words where a hamza and a long a become one alif does the small upper alif stand for both: ءَا‎ → اٰ. An alif is added or left out only where it has no sound of its own: a hamza, a long a or a silent letter.
 - **No letter changes without a reason.** Either a printed number asks for it, or its support is listed by name.
@@ -59,7 +59,7 @@ We checked the file against the book in two ways. We read the numbers of the las
 2. **8 May 2025.** We restarted from the Tanzil text, which keeps the Uthmani spelling ([steps](STEPS-v2.md)). It is the source of today's mushaf. Corrections made by hand brought the number of verses that missed one of the book's letter counts down to 76, and then to 48.
 3. **26 December 2026.** We settled the last 48 verses that did not match. We also replaced six older edits that fitted the count but strained the meaning (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) with spellings that keep the meaning.
 4. **The same day.** Once the counts were settled we simplified the text: the uncounted hamzas went, and only the harakat stayed in the vocalised text. None of the printed counts changed.
-5. **27 December 2026.** We went through the 81 verses again, this time by groups of words, and wrote the words with the letters old manuscripts show. The day before, while the text was simplified, 652 words had lost or misplaced a vowel sign, most of them a sukun: لَيَـُٔوسٌ‎ (11:9) had become لَيُوسٌ. We put all of them back and wrote a [check of the reading](#the-reading-does-not-change) so that it cannot happen again. The pictures are collected [with their sources](evidence.md).
+5. **27 December 2026.** We went through the 81 verses again, this time by groups of words, and wrote the words with the letters old manuscripts show. The day before, while the text was simplified, 652 words had lost or misplaced a vowel sign, most of them a sukun: لَيَـُٔوسٌ‎ (11:9) had become لَيُوسٌ. We put all of them back and wrote a [check of the reading](#the-reading-does-not-change) so that it cannot happen again. We looked up the four places of ["qul" and "qāla"](#qul-or-qāla), and three verses were corrected. The pictures are collected [with their sources](evidence.md).
 
 Every step is in the project's git history.
 
@@ -264,7 +264,7 @@ The small circle that says "this letter is not read" is gone too. In most places
 
 ## The reading does not change
 
-The vocalised mushaf was not typed by hand. A script ([`esle.mjs`](../scripts/esle.mjs)) moves the harakat of the source text onto our letters. A second script ([`okunus.mjs`](../scripts/okunus.mjs)), which takes nothing from the first, compares every word with its source: the same sounds must stand in the same order with the same vowel signs. 77,372 of the 77,375 words pass this check. The other three were typed by hand and are listed in [`differences.csv`](../mushaf/differences.csv).
+The vocalised mushaf was not typed by hand. A script ([`esle.mjs`](../scripts/esle.mjs)) moves the harakat of the source text onto our letters. A second script ([`okunus.mjs`](../scripts/okunus.mjs)), which takes nothing from the first, compares every word with its source: the same sounds must stand in the same order with the same vowel signs. 77,370 of the 77,375 words pass this check. The other five were typed by hand: two are the first words of [21:112](#qul-or-qāla), the other three are listed in [`differences.csv`](../mushaf/differences.csv). One of these three is 68:1: the name of the letter is spelled out with three letters, نون, and so the Nuns of the sura come out right ([picture](evidence.md#r68-1)).
 
 These are the words that are spelled differently from the source and read the same:
 
@@ -274,7 +274,7 @@ These are the words that are spelled differently from the source and read the sa
 | A hamza above a ya or a waw loses its sign; the letter and its vowel stay | 1,606 | 2:3 | يُؤْمِنُونَ‎ → يُوْمِنُونَ |
 | A counted hamza stands on the line, as a letter | 723 | 2:4 | وَبِٱلْـَٔاخِرَةِ‎ → وَبِالْءَاخِرَةِ |
 | A hamza without a letter; its vowel stays in its place | 45 | 2:31 | أَنۢبِـُٔونِى‎ → اَنبِـُونِى |
-| A long a written with the letter alif | 28 | 2:81 | وَأَحَٰطَتْ‎ → وَاَحَاطَتْ |
+| A long a written with the letter alif | 30 | 2:81 | وَأَحَٰطَتْ‎ → وَاَحَاطَتْ |
 | A hamza and a long a, one alif | 20 | 7:127 | وَءَالِهَتَكَ‎ → وَاٰلِهَتَكَ |
 | The hamza is an alif, the ya after it is silent | 10 | 2:145 | وَلَئِنْ‎ → وَلَاِينْ |
 | A long a written with the small alif | 7 | 11:29 | بِطَارِدِ‎ → بِطَٰرِدِ |
@@ -354,8 +354,11 @@ Here are a few of the words whose spelling rests on manuscripts; [all of them ar
 | [7:196](evidence.md#r7-196) | وَلِـِّۧىَ | وَلِيِّىَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/39v) 39v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/64v) 64v, 660–710 ✓ |
 | [11:9](evidence.md#r11-9) | لَيَـُٔوسٌ | لَيَـُوسٌ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/83r) 83r, 660–710 ✓ |
 | [12:101](evidence.md#r12-101) | وَلِىِّۦ | وَلِيِّى | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/49v) 49v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/93v) 93v, 660–710 |
+| [21:112](evidence.md#r21-112) | قَٰلَ | قُل | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/24r) 24r, 650–700 ✓<br>[Cairo, large codex](https://corpuscoranicum.org/en/manuscripts/170/page/569r) 569r, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/151r) 151r, 700–800<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/27v) 27v, 700–900 ✓ |
+| [23:112, 23:114](evidence.md#r23-112) | قَٰلَ | قَالَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/32v) 32v, 650–700 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/132v) 132v, 660–710<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/36r) 36r, 700–900 ✓<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/160r) 160r, 700–800<br>[Paris, Arabe 399](https://corpuscoranicum.org/en/manuscripts/337/page/206r) 206r, 750–900 |
 | [29:10](evidence.md#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
 | [30:58](evidence.md#r30-58) | وَلَئِن | وَلَاِين | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/6r) 6r, 640–700 ✓<br>[Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/61v) 61v, 650–700 ✓ |
+| [43:24](evidence.md#r43-24) | قَٰلَ | قَٰلَ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/169r) 169r, 660–710<br>[Cairo, large codex](https://corpuscoranicum.org/en/manuscripts/170/page/869v) 869v, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/229r) 229r, 700–800 |
 <!-- /zincir -->
 
 ✓ Corpus Coranicum has also published a letter-by-letter transcription of that folio, and the word stands there with the same letters. Where a manuscript differs in a letter, the caption of its picture says so.
@@ -368,6 +371,32 @@ Old manuscripts write the long alif less often than today's print, and they can 
 - **"And of the angels".** The Samarkand codex (700–800) writes the same phrase with an alif in [3:87](evidence.md#r3-87) and without one in 2:161.
 
 They show that both spellings were in use. Which one stands in which verse is said by the printed number, not by the manuscript.
+
+## "Qul" or "qāla"?
+
+"Qāla" (he said) is written with an alif: قال. "Qul" (say) is written without one: قل. In four places the source text shows the alif with a small sign: قَٰلَ. The book does not count the alif in the suras of these four verses, so the counts never reach them, and our first published text kept the spelling of the source. We looked up all four in old manuscripts:
+
+| Verse | In the source | In this mushaf | Support |
+|---|---|---|---|
+| 21:112 | قَٰلَ | قُل, say | Four old manuscripts write it without an alif. One of them, Arabe 6140 (g) (700–900), tells the two words apart in writing: "qāla" has its alif in 17 of the 18 places we can check, "qul" has none in any of 23. The oldest, Ma VI 165 (650–700), mostly leaves out the alif of "qāla" as well, so it does not decide by itself. Nine of the ten reading masters read "qul". "Qul" then occurs 332 times, as often as "qālū" (they said). |
+| 23:112, 23:114 | قَٰلَ | قَالَ, he said | Five old manuscripts write it with an alif, the oldest dated 650–700. |
+| 43:24 | قَٰلَ | قَٰلَ, he would say | Three old manuscripts write it without an alif, while on the same page they write "qāla" with one in 43:23 or 43:26. Its letters did not change. If it were counted as "qul", the balance would be 333 to 332. |
+
+"Qāla" is then written with an alif in 526 places.
+
+<!-- r21-112 -->
+![21:112](../src/assets/evidence/21-112-arabe-6140g.jpg)
+
+*21:112. No alif. The same manuscript writes “qāla” with an alif in 23:112 and 23:114. Corpus Coranicum transcribes the letters as قل. Bibliothèque nationale de France, Paris, Arabe 6140 (g), folio 27v, 700–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/780/page/27v)*
+<!-- /r21-112 -->
+
+<!-- r23-112 -->
+![23:112 and 23:114](../src/assets/evidence/23-112-arabe-6140g.jpg)
+
+*23:112 and 23:114. “Qāla” (he said) with its alif in both verses. Corpus Coranicum transcribes the letters as قال. Bibliothèque nationale de France, Paris, Arabe 6140 (g), folio 36r, 700–900. Picture: gallica.bnf.fr / Bibliothèque nationale de France. [Source](https://corpuscoranicum.org/en/manuscripts/780/page/36r)*
+<!-- /r23-112 -->
+
+[All pictures of the four places](evidence.md#qul-and-qāla)
 
 ## Sura 9 has 127 verses
 
@@ -393,7 +422,7 @@ They show that both spellings were in use. Which one stands in which verse is sa
 - **A manuscript without a hamza does not prove that the hamza is not counted.** The oldest manuscripts do not write it, not even in verses where it is counted. The pictures of those verses show that the remaining letters are the old spelling. That the hamza is not counted there is what the number says.
 - **Manuscripts were corrected too.** Where a letter was erased, added or corrected later, we say so under the picture.
 - **We read the manuscript photographs ourselves.** Where the chain has a ✓ our reading agrees with the published transcription; no specialist has looked at the others. If you see a mistake, please write to us.
-- **This is not the Tanzil text.** 2,390 words in 1,765 verses have different letters. In 1,599 words the ya or the waw became plain, 720 floating hamzas moved onto the line, and the rest are words settled one by one. The full list: [`differences.csv`](../mushaf/differences.csv). The vocalised text also lacks the signs named above.
+- **This is not the Tanzil text.** 2,392 words in 1,767 verses have different letters; in the first word of 21:112 only the reading differs. In 1,599 words the ya or the waw became plain, 720 floating hamzas moved onto the line, and the rest are words settled one by one. The full list: [`differences.csv`](../mushaf/differences.csv). The vocalised text also lacks the signs named above.
 
 ## Check it yourself
 

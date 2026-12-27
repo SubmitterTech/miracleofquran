@@ -2,7 +2,7 @@
 
 [English](evidence.md) · [Bu mushafa nasıl ulaştık](MUSHAF.tr.md) · [Tek tek çözülen 81 ayet](elif-81.tr.md)
 
-Bu mushafta yazımı eski nüshalara dayanan yerlerin resimleri. Bir kelime bir yerde farklı yazılabilir, ama hep aynı okunur ([yöntem](MUSHAF.tr.md#yöntem-yazım-farklı-olabilir-okunuş-ve-anlam-asla)). Mavi çerçeve sözü edilen kelimeyi gösterir. Turuncu çerçeve, varsa, karşılaştırma için aynı resimdeki başka bir kelimedir. Her resmin altında nüshası, yaprağı, tarihi ve kaynağı yazar.
+Bu mushafta yazımı eski nüshalara dayanan yerlerin resimleri. Bir kelime bir yerde farklı yazılabilir, ama hep aynı okunur ([yöntem](MUSHAF.tr.md#yöntem-yazım-farklı-olabilir-okunuş-ve-anlam-asla)). 21:112'nin okunuşu kaynaktakinden ayrıdır; dayanağı aşağıdadır. Mavi çerçeve sözü edilen kelimeyi gösterir. Turuncu çerçeve, varsa, karşılaştırma için aynı resimdeki başka bir kelimedir. Her resmin altında nüshası, yaprağı, tarihi ve kaynağı yazar.
 
 Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscoranicum.org/en)'dan alındı; resimler alıntı için kırpıldı, hakları adı geçen kurumlarındır. Fotoğrafı orada bulunmayan nüshalarda sitenin yayımladığı harf harf çevriyazıyı gösteriyoruz. Oradaki renkler sitenindir: yeşil, bugünkü baskıda olmayan harf; pembe, ilk yazımda olup sonradan silinen harf; mavi, sonradan düzeltilmiş harf; açık mavi, bugünkü baskıdakinden farklı bir harf; sarı, bugünkü baskının ardına bir harf eklediği yer; bej, zor okunan yer; gri, sayfada bulunmayan ve sitenin bugünkü baskının harfleriyle doldurduğu yer. Resimler ve künyeleri [`src/assets/evidence`](../src/assets/evidence) klasöründedir.
 
@@ -73,7 +73,9 @@ Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscorani
 | [15:19](#r15-19) | شَىْءٍ | شَيْـٍ | [Paris, Arabe 331](https://corpuscoranicum.org/en/manuscripts/32/page/24v) 24v, 660–700 ✓ |
 | [15:68](#r15-68) | هَٰٓؤُلَآءِ | هَاوُلَاءِ | [Dublin, Is 1431](https://corpuscoranicum.org/en/manuscripts/152/page/127r) 127r, 1000–1001 |
 | [17:83](#r17-83) | يَـُٔوسًا | يَـُوسًا | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/3v) 3v, 650–700 ✓ |
+| [21:112](#r21-112) | قَٰلَ | قُل | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/24r) 24r, 650–700 ✓<br>[Kahire, büyük nüsha](https://corpuscoranicum.org/en/manuscripts/170/page/569r) 569r, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/151r) 151r, 700–800<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/27v) 27v, 700–900 ✓ |
 | [22:17](#r22-17) | وَٱلصَّٰبِـِٔينَ | وَالصَّٰبِـِينَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/25r) 25r, 650–700 ✓ |
+| [23:112, 23:114](#r23-112) | قَٰلَ | قَالَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/32v) 32v, 650–700 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/132v) 132v, 660–710<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/36r) 36r, 700–900 ✓<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/160r) 160r, 700–800<br>[Paris, Arabe 399](https://corpuscoranicum.org/en/manuscripts/337/page/206r) 206r, 750–900 |
 | [25:49](#r25-49) | لِّنُحْـِۧىَ | لِّنُحْيِىَ | [Londra, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/71v) 71v, 640–680 ✓<br>[St. Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/34v) 34v, 660–800 ✓ |
 | [27:36](#r27-36) | ءَاتَىٰنِۦَ | ءَاتَٰنِىَ | [Londra, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/78v) 78v, 640–680 ✓ |
 | [29:10](#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St. Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
@@ -96,6 +98,7 @@ Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscorani
 | [36:19](#r36-19) | طَٰٓئِرُكُم | طَايِرُكُم | [Londra, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/104r) 104r, 640–680 ✓ |
 | [41:38](#r41-38) | يَسْـَٔمُونَ | يَسْـَمُونَ | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/23v) 23v, 640–700 ✓ |
 | [41:49](#r41-49) | فَيَـُٔوسٌ | فَيَـُوسٌ | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/24r) 24r, 640–700 ✓ |
+| [43:24](#r43-24) | قَٰلَ | قَٰلَ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/169r) 169r, 660–710<br>[Kahire, büyük nüsha](https://corpuscoranicum.org/en/manuscripts/170/page/869v) 869v, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/229r) 229r, 700–800 |
 | [46:26](#r46-26) | وَأَفْـِٔدَةً | وَاَفْـِدَةً | [Paris, Arabe 331](https://corpuscoranicum.org/en/manuscripts/32/page/37r) 37r, 660–700 ✓ |
 | [46:33](#r46-33) | يُحْـِۧىَ | يُحْيِىَ | [Paris, Arabe 331](https://corpuscoranicum.org/en/manuscripts/32/page/37v) 37v, 660–700 ✓ |
 | [81:8](#r81-8) | سُئِلَتْ | سُيِلَتْ | [Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/288v) 288v, 700–800 |
@@ -103,7 +106,87 @@ Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscorani
 
 ✓ Corpus Coranicum o yaprağın harf harf çevriyazısını da yayımlamıştır; kelime orada da bu harflerle durur. Bir harfi ayrı olan nüshanın farkı resminin altında yazılıdır.
 
-Bölümler: [Sayılan hemze, elif olarak yazılı](#sayılan-hemze-elif-olarak-yazılı) · [Uzun elif, harf olarak yazılı](#uzun-elif-harf-olarak-yazılı) · [Kaynakta küçük harf olan ye](#kaynakta-küçük-harf-olan-ye) · [Yazılmayan hemze](#yazılmayan-hemze) · [Yazılmayan uzun elif](#yazılmayan-uzun-elif) · [Ayrı kalan çekimler](#ayrı-kalan-çekimler) · [Sin](#sin-ile-yazılan-kelime) · [Nun](#nun)
+Bölümler: ["Kul" ve "Kale"](#kul-ve-kale) · [Sayılan hemze, elif olarak yazılı](#sayılan-hemze-elif-olarak-yazılı) · [Uzun elif, harf olarak yazılı](#uzun-elif-harf-olarak-yazılı) · [Kaynakta küçük harf olan ye](#kaynakta-küçük-harf-olan-ye) · [Yazılmayan hemze](#yazılmayan-hemze) · [Yazılmayan uzun elif](#yazılmayan-uzun-elif) · [Ayrı kalan çekimler](#ayrı-kalan-çekimler) · [Sin](#sin-ile-yazılan-kelime) · [Nun](#nun)
+
+## "Kul" ve "Kale"
+
+"Kale" (dedi) elifle yazılır: قال. "Kul" (de ki) elifsiz yazılır: قل. Kaynak metin dört yerde elifi küçük işaretle gösterir: قَٰلَ.
+
+### ‎21:112, قُل
+
+"De ki". Elifsiz yazılır. "Kul" böylece 332 kez geçer, "Kalu" (قالوا, dediler) kadar.
+
+<!-- r21-112 -->
+<a id="r21-112"></a>
+
+![21:112: Tübingen Üniversite Kütüphanesi, Ma VI 165, yaprak 24r, 650–700. Görüntü: Universitätsbibliothek Tübingen](../src/assets/evidence/21-112-ma-vi-165.jpg)
+
+“Kul” (de ki), elif yok. Corpus Coranicum’un çevriyazısı: ٯل.<br><sub>Tübingen Üniversite Kütüphanesi, Ma VI 165, yaprak 24r, 650–700. Görüntü: Universitätsbibliothek Tübingen. [Kaynak](https://corpuscoranicum.org/en/manuscripts/107/page/24r)</sub>
+
+![21:112: İslam Yazmaları Merkez Kütüphanesi, Kahire, büyük nüsha, yaprak 569r, 700–800. Görüntü: Ministry of Awqaf (Egypt)](../src/assets/evidence/21-112-cairo.jpg)
+
+“Kul” (de ki), elif yok.<br><sub>İslam Yazmaları Merkez Kütüphanesi, Kahire, büyük nüsha, yaprak 569r, 700–800. Görüntü: Ministry of Awqaf (Egypt). [Kaynak](https://corpuscoranicum.org/en/manuscripts/170/page/569r)</sub>
+
+![21:112: Fransa Millî Kütüphanesi, Paris, Arabe 5122, yaprak 151r, 700–800. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/21-112-arabe-5122.jpg)
+
+“Kul” (de ki), elif yok.<br><sub>Fransa Millî Kütüphanesi, Paris, Arabe 5122, yaprak 151r, 700–800. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/755/page/151r)</sub>
+
+![21:112: Fransa Millî Kütüphanesi, Paris, Arabe 6140 (g), yaprak 27v, 700–900. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/21-112-arabe-6140g.jpg)
+
+Elif yok. Aynı nüsha 23:112 ve 23:114’te “Kale”yi elifle yazar. Corpus Coranicum’un çevriyazısı: قل.<br><sub>Fransa Millî Kütüphanesi, Paris, Arabe 6140 (g), yaprak 27v, 700–900. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/780/page/27v)</sub>
+
+![21:112: Dânî (ö. 1053), et-Teysîr ve İbnü’l-Cezerî (ö. 1429), en-Neşr](../src/assets/evidence/21-112-readings.jpg)
+
+Yedi okuyuş imamının altısı ve Âsım’ın ravisi Şu‘be “Kul” okur; “Kale” okuyan yalnız Hafs’tır. On imamın öteki üçü de “Kul” okur.<br><sub>Dânî (ö. 1053), et-Teysîr ve İbnü’l-Cezerî (ö. 1429), en-Neşr. [Kaynak](https://corpuscoranicum.org/en/verse-navigator/sura/21/verse/112/variants)</sub>
+<!-- /r21-112 -->
+
+### 23:112 ve 23:114, قَالَ
+
+"Dedi". Elif satırdadır.
+
+<!-- r23-112 -->
+<a id="r23-112"></a><a id="r23-114"></a>
+
+![23:112 ve 23:114: Tübingen Üniversite Kütüphanesi, Ma VI 165, yaprak 32v, 650–700. Görüntü: Universitätsbibliothek Tübingen](../src/assets/evidence/23-112-ma-vi-165.jpg)
+
+“Kale” (dedi) iki ayette de elifle. Corpus Coranicum’un çevriyazısı: ٯال.<br><sub>Tübingen Üniversite Kütüphanesi, Ma VI 165, yaprak 32v, 650–700. Görüntü: Universitätsbibliothek Tübingen. [Kaynak](https://corpuscoranicum.org/en/manuscripts/107/page/32v)</sub>
+
+![23:112 ve 23:114: Berlin Devlet Kütüphanesi, Wetzstein II 1913, yaprak 132v, 660–710. Görüntü: Staatsbibliothek zu Berlin](../src/assets/evidence/23-112-we-ii-1913.jpg)
+
+“Kale” (dedi) iki ayette de elifle.<br><sub>Berlin Devlet Kütüphanesi, Wetzstein II 1913, yaprak 132v, 660–710. Görüntü: Staatsbibliothek zu Berlin. [Kaynak](https://corpuscoranicum.org/en/manuscripts/163/page/132v)</sub>
+
+![23:112 ve 23:114: Fransa Millî Kütüphanesi, Paris, Arabe 6140 (g), yaprak 36r, 700–900. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/23-112-arabe-6140g.jpg)
+
+“Kale” (dedi) iki ayette de elifle. Corpus Coranicum’un çevriyazısı: قال.<br><sub>Fransa Millî Kütüphanesi, Paris, Arabe 6140 (g), yaprak 36r, 700–900. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/780/page/36r)</sub>
+
+![23:112 ve 23:114: Fransa Millî Kütüphanesi, Paris, Arabe 5122, yaprak 160r, 700–800. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/23-112-arabe-5122.jpg)
+
+“Kale” (dedi) iki ayette de elifle.<br><sub>Fransa Millî Kütüphanesi, Paris, Arabe 5122, yaprak 160r, 700–800. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/755/page/160r)</sub>
+
+![23:112 ve 23:114: Fransa Millî Kütüphanesi, Paris, Arabe 399, yaprak 206r, 750–900. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/23-112-arabe-399.jpg)
+
+“Kale” (dedi) iki ayette de elifle.<br><sub>Fransa Millî Kütüphanesi, Paris, Arabe 399, yaprak 206r, 750–900. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/337/page/206r)</sub>
+<!-- /r23-112 -->
+
+### ‎43:24, قَٰلَ
+
+"Derdi". Harfleri değişmedi: aynı sayfada "Kale"yi elifle yazan nüshalar burada elifi yazmaz. Turuncu çerçeve, 43:23 ya da 43:26'daki elifli "Kale"dir.
+
+<!-- r43-24 -->
+<a id="r43-24"></a>
+
+![43:24: Berlin Devlet Kütüphanesi, Wetzstein II 1913, yaprak 169r, 660–710. Görüntü: Staatsbibliothek zu Berlin](../src/assets/evidence/43-24-we-ii-1913.jpg)
+
+43:24’te elif yok, bir satır üstte 43:23’te “Kale” elifle.<br><sub>Berlin Devlet Kütüphanesi, Wetzstein II 1913, yaprak 169r, 660–710. Görüntü: Staatsbibliothek zu Berlin. [Kaynak](https://corpuscoranicum.org/en/manuscripts/163/page/169r)</sub>
+
+![43:24: İslam Yazmaları Merkez Kütüphanesi, Kahire, büyük nüsha, yaprak 869v, 700–800. Görüntü: Ministry of Awqaf (Egypt)](../src/assets/evidence/43-24-cairo.jpg)
+
+43:24’te elif yok, aynı sayfada 43:26’da “Kale” elifle.<br><sub>İslam Yazmaları Merkez Kütüphanesi, Kahire, büyük nüsha, yaprak 869v, 700–800. Görüntü: Ministry of Awqaf (Egypt). [Kaynak](https://corpuscoranicum.org/en/manuscripts/170/page/869v)</sub>
+
+![43:24: Fransa Millî Kütüphanesi, Paris, Arabe 5122, yaprak 229r, 700–800. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/43-24-arabe-5122.jpg)
+
+43:24’te elif yok, aynı sayfada 43:26’da “Kale” elifle.<br><sub>Fransa Millî Kütüphanesi, Paris, Arabe 5122, yaprak 229r, 700–800. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/755/page/229r)</sub>
+<!-- /r43-24 -->
 
 ## Sayılan hemze, elif olarak yazılı
 

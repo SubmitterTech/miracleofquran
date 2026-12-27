@@ -34,6 +34,8 @@ export const SAYIMSIZ = {
     '18:110 واحد': 'uzun elif harf olarak yazılı, okunuşu aynı',
     '22:30 الاوثان': 'uzun elif harf olarak yazılı, okunuşu aynı',
     '22:34 واحد': 'uzun elif harf olarak yazılı, okunuşu aynı',
+    '23:112 قال': 'nüshalarda elifle, okunuşu aynı',
+    '23:114 قال': 'nüshalarda elifle, okunuşu aynı',
     '25:25 بالغمام': 'kaynağın kendisi 2:57 ile 2:210’da elifle yazar, okunuşu aynı',
     '25:49 لنحيى': 'kaynakta küçük harf olan ye, nüshalarda harf',
     '27:36 ءاتنى': 'kaynakta küçük harf olan ye, nüshada harf',

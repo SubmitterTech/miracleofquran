@@ -166,7 +166,7 @@
 ---
 ---
 
-After step 12, 76 verses still missed a printed count. Corrections by hand brought them down to 48, and the last 48 were settled on 26 December 2026. The 81 verses that had to be settled one by one are in [alif-81.md](alif-81.md), with their evidence. Parts of steps 8, 9 and 12 were taken back since: 33:14 and 81:8 have a plain ya, 2:145 has اتيت and 3:121 has تبوى, as in the source. How the hamza is written since then is in [MUSHAF.md](MUSHAF.md#what-is-counted-is-written-what-is-not-counted-is-not). The steps below follow them. In every step but 13 only the spelling changes; the word is read as before ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). All pictures and their sources are in [evidence.md](evidence.md).
+After step 12, 76 verses still missed a printed count. Corrections by hand brought them down to 48, and the last 48 were settled on 26 December 2026. The 81 verses that had to be settled one by one are in [alif-81.md](alif-81.md), with their evidence. Parts of steps 8, 9 and 12 were taken back since: 33:14 and 81:8 have a plain ya, 2:145 has اتيت and 3:121 has تبوى, as in the source. How the hamza is written since then is in [MUSHAF.md](MUSHAF.md#what-is-counted-is-written-what-is-not-counted-is-not). The steps below follow them. In every step but 13 and 27 only the spelling changes; the word is read as before ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). All pictures and their sources are in [evidence.md](evidence.md).
 
 ---
 ---
@@ -186,7 +186,7 @@ After step 12, 76 verses still missed a printed count. Corrections by hand broug
 <>
 * 652 words in all
 
-The letter of a hamza that is not counted is not written, but its vowel stays: on the connecting line, or on the long alif before it. The sukun of a ya or a waw that lost its hamza sign stays too. [`okunus.mjs`](../scripts/okunus.mjs) compares every word but three, typed by hand, with its source and stops the whole build if a single sound is missing.
+The letter of a hamza that is not counted is not written, but its vowel stays: on the connecting line, or on the long alif before it. The sukun of a ya or a waw that lost its hamza sign stays too. [`okunus.mjs`](../scripts/okunus.mjs) compares every word but five, typed by hand, with its source and stops the whole build if a single sound is missing.
 
 ---
 ---
@@ -445,6 +445,32 @@ No printed number asks for this hamza, so it is not written.
 The source shows this ya with a small letter. Without it the word is cut short, and old manuscripts can write it as a letter.
 
 [Paris, Arabe 328 (a), folio 39v, 640–680](https://corpuscoranicum.org/en/manuscripts/13/page/39v) and [49v](https://corpuscoranicum.org/en/manuscripts/13/page/49v), [Berlin, Wetzstein II 1913, folio 64v, 660–710](https://corpuscoranicum.org/en/manuscripts/163/page/64v), [Paris, Arabe 331, folio 37v, 660–700](https://corpuscoranicum.org/en/manuscripts/32/page/37v), [St Petersburg, E-20, folio 34v, 660–800](https://corpuscoranicum.org/en/manuscripts/165/page/34v), [London, Or. 2165, folio 78v, 640–680](https://corpuscoranicum.org/en/manuscripts/12/page/78v)
+
+---
+---
+
+![21:112](../src/assets/evidence/21-112-arabe-6140g.jpg)
+
+27. KUL
+```
+قَٰلَ رَبِّ -> قُل رَّبِّ
+```
+* 21:112
+
+[Paris, Arabe 6140 (g), folio 27v, 700–900](https://corpuscoranicum.org/en/manuscripts/780/page/27v), which writes KALE with its alif in 23:112 and 23:114, and [Tübingen, Ma VI 165, folio 24r, 650–700](https://corpuscoranicum.org/en/manuscripts/107/page/24r)
+
+---
+---
+
+![23:112, 23:114](../src/assets/evidence/23-112-ma-vi-165.jpg)
+
+28. KALE
+```
+قل -> قال
+```
+* 23:112, 23:114
+
+[Tübingen, Ma VI 165, folio 32v, 650–700](https://corpuscoranicum.org/en/manuscripts/107/page/32v)
 
 ---
 ---

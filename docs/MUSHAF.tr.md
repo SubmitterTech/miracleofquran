@@ -29,7 +29,7 @@ Düzeltmelerin hepsi buna dayanır ve aynı yoldan geçer. Yolun şeması Aralı
 3. Örneği yoksa hemzeye bakılır ve sayı ne istiyorsa o yazılır: ا‎, ء ya da ي.
 4. Kelime, bütün mushafta geçtiği her yerde böyle yazılır. Ön eki, hâl eki ya da çekimi değişse de kelime aynı kelimedir. Başka bir sayı öteki yazımı gösteriyorsa orası ayrı kalır; [üç yerde](#aynı-kelime-aynı-yazım) kaynağın harflerini bıraktık.
 
-Harekeler bunun sağlamasıdır: harf değişse de kelimenin aynı kelime olduğunu onlar gösterir. Bir betik, elle yazılan [üç kelime](#okunuş-değişmez) dışında, her kelimede üç kurala bakar. Biri bile bozulursa mushafı yazmaz.
+Harekeler bunun sağlamasıdır: harf değişse de kelimenin aynı kelime olduğunu onlar gösterir. Bir betik, elle yazılan [beş kelime](#okunuş-değişmez) dışında, her kelimede üç kurala bakar. Biri bile bozulursa mushafı yazmaz.
 
 - **Okunuş değişmez.** Kaynağın harekeleri yerinde durur. Yalnız hemze ile uzun a'nın tek elif olduğu 20 kelimede ikisini birden çeker gösterir: ءَا‎ → اٰ. Elif yalnız kendi sesi olmayan yere eklenir ya da oradan çıkar: hemze, uzun a ya da okunmayan bir harf.
 - **Harf boşuna değişmez.** Değişen harfi ya basılı bir sayı ister ya da dayanağı adıyla yazılıdır.
@@ -59,7 +59,7 @@ Dosyanın kitapla aynı olduğunu iki yoldan denetledik. Son çözülen 48 ayeti
 2. **8 Mayıs 2025.** Uthmani yazımını koruyan Tanzil metniyle baştan başladık ([adımlar](STEPS-v2.md)). Bugünkü mushafın kaynağı budur. Elle yapılan düzeltmelerle, kitabın harf sayımlarından en az birini tutmayan ayet sayısı önce 76'ya, sonra 48'e indi.
 3. **26 Aralık 2026.** Tutmayan son 48 ayeti tamamladık. Sayımı tutan ama anlamı zorlayan altı eski düzeltmeyi (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) anlamı koruyan yazıma çevirdik.
 4. **Aynı gün.** Sayımlar oturunca metni sadeleştirdik: sayılmayan hemzeler kalktı, harekeli metinde yalnız harekeler kaldı. Basılı sayımların hiçbiri değişmedi.
-5. **27 Aralık 2026.** 81 ayeti kelime gruplarıyla yeniden taradık, kelimeleri eski nüshaların gösterdiği harflerle yazdık. Bir gün önceki sadeleştirmede 652 kelimenin harekesi eksilmiş ya da kaymıştı, çoğunda cezm düşmüştü: 11:9'daki لَيَـُٔوسٌ‎, لَيُوسٌ olmuştu. Hepsini yerine koyduk ve bir daha olmasın diye [okunuş denetimini](#okunuş-değişmez) yazdık. Resimleri [kaynaklarıyla topladık](kanitlar.tr.md).
+5. **27 Aralık 2026.** 81 ayeti kelime gruplarıyla yeniden taradık, kelimeleri eski nüshaların gösterdiği harflerle yazdık. Bir gün önceki sadeleştirmede 652 kelimenin harekesi eksilmiş ya da kaymıştı, çoğunda cezm düşmüştü: 11:9'daki لَيَـُٔوسٌ‎, لَيُوسٌ olmuştu. Hepsini yerine koyduk ve bir daha olmasın diye [okunuş denetimini](#okunuş-değişmez) yazdık. ["Kul" ile "Kale"nin](#kul-mu-kale-mi) dört yerine baktık, üç ayet düzeldi. Resimleri [kaynaklarıyla topladık](kanitlar.tr.md).
 
 Her adım projenin git geçmişinde duruyor.
 
@@ -264,7 +264,7 @@ Sadeliğin bir bedeli var. Kaynakta 90 kelimede küçük bir harf, yazıda olmay
 
 ## Okunuş değişmez
 
-Harekeli mushafı elle yazmadık. Bir betik ([`esle.mjs`](../scripts/esle.mjs)) kaynaktaki harekeleri bizim harflerimize taşır. İkinci bir betik ([`okunus.mjs`](../scripts/okunus.mjs)), birinciden hiçbir şey almadan, her kelimeyi kaynağıyla karşılaştırır: aynı sesler, aynı sırada, aynı harekelerle durmalıdır. 77375 kelimenin 77372 tanesi bu denetimden geçiyor. Kalan üçü elle yazıldı, [`differences.csv`](../mushaf/differences.csv) listesindedir.
+Harekeli mushafı elle yazmadık. Bir betik ([`esle.mjs`](../scripts/esle.mjs)) kaynaktaki harekeleri bizim harflerimize taşır. İkinci bir betik ([`okunus.mjs`](../scripts/okunus.mjs)), birinciden hiçbir şey almadan, her kelimeyi kaynağıyla karşılaştırır: aynı sesler, aynı sırada, aynı harekelerle durmalıdır. 77375 kelimenin 77370 tanesi bu denetimden geçiyor. Kalan beşi elle yazıldı: ikisi [21:112'nin](#kul-mu-kale-mi) ilk kelimeleri, öteki üçü [`differences.csv`](../mushaf/differences.csv) listesinde. Bu üçünden biri 68:1'dir: harfin adı üç harfle yazılır, نون, ve suredeki Nun sayısı böyle tutar ([resmi](kanitlar.tr.md#r68-1)).
 
 Kaynaktan farklı yazılıp aynı okunan kelimeler şunlar:
 
@@ -274,7 +274,7 @@ Kaynaktan farklı yazılıp aynı okunan kelimeler şunlar:
 | Ye ya da vav üstündeki hemzenin işareti yok, harfi ve harekesi duruyor | 1606 | 2:3 | يُؤْمِنُونَ‎ → يُوْمِنُونَ |
 | Sayılan hemze satırda, harf olarak | 723 | 2:4 | وَبِٱلْـَٔاخِرَةِ‎ → وَبِالْءَاخِرَةِ |
 | Harfi yazılmayan hemze, harekesi yerinde | 45 | 2:31 | أَنۢبِـُٔونِى‎ → اَنبِـُونِى |
-| Uzun a, harf olarak elif | 28 | 2:81 | وَأَحَٰطَتْ‎ → وَاَحَاطَتْ |
+| Uzun a, harf olarak elif | 30 | 2:81 | وَأَحَٰطَتْ‎ → وَاَحَاطَتْ |
 | Hemze ile uzun a, tek elif | 20 | 7:127 | وَءَالِهَتَكَ‎ → وَاٰلِهَتَكَ |
 | Hemze elif, ardındaki ye okunmaz | 10 | 2:145 | وَلَئِنْ‎ → وَلَاِينْ |
 | Uzun a, küçük elif | 7 | 11:29 | بِطَارِدِ‎ → بِطَٰرِدِ |
@@ -354,8 +354,11 @@ Yazımı nüshalara dayanan kelimelerden birkaçı aşağıda, [tamamı kanıt b
 | [7:196](kanitlar.tr.md#r7-196) | وَلِـِّۧىَ | وَلِيِّىَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/39v) 39v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/64v) 64v, 660–710 ✓ |
 | [11:9](kanitlar.tr.md#r11-9) | لَيَـُٔوسٌ | لَيَـُوسٌ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/83r) 83r, 660–710 ✓ |
 | [12:101](kanitlar.tr.md#r12-101) | وَلِىِّۦ | وَلِيِّى | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/49v) 49v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/93v) 93v, 660–710 |
+| [21:112](kanitlar.tr.md#r21-112) | قَٰلَ | قُل | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/24r) 24r, 650–700 ✓<br>[Kahire, büyük nüsha](https://corpuscoranicum.org/en/manuscripts/170/page/569r) 569r, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/151r) 151r, 700–800<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/27v) 27v, 700–900 ✓ |
+| [23:112, 23:114](kanitlar.tr.md#r23-112) | قَٰلَ | قَالَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/32v) 32v, 650–700 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/132v) 132v, 660–710<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/36r) 36r, 700–900 ✓<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/160r) 160r, 700–800<br>[Paris, Arabe 399](https://corpuscoranicum.org/en/manuscripts/337/page/206r) 206r, 750–900 |
 | [29:10](kanitlar.tr.md#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St. Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
 | [30:58](kanitlar.tr.md#r30-58) | وَلَئِن | وَلَاِين | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/6r) 6r, 640–700 ✓<br>[Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/61v) 61v, 650–700 ✓ |
+| [43:24](kanitlar.tr.md#r43-24) | قَٰلَ | قَٰلَ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/169r) 169r, 660–710<br>[Kahire, büyük nüsha](https://corpuscoranicum.org/en/manuscripts/170/page/869v) 869v, 700–800<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/229r) 229r, 700–800 |
 <!-- /zincir -->
 
 ✓ Corpus Coranicum o yaprağın harf harf çevriyazısını da yayımlamıştır; kelime orada da bu harflerle durur. Bir harfi ayrı olan nüshanın farkı resminin altında yazılıdır.
@@ -368,6 +371,32 @@ Eski nüshalar uzun elifi bugünkü baskıdan seyrek yazar, bir kelimeyi iki tü
 - **"Ve meleklerin".** Semerkant nüshası (700–800) aynı sözü [3:87'de](kanitlar.tr.md#r3-87) elifle, 2:161'de elifsiz yazar.
 
 Bunlar iki yazımın da kullanıldığını gösterir. Hangisinin hangi ayette durduğunu nüsha değil, basılı sayı söyler.
+
+## "Kul" mu, "Kale" mi?
+
+"Kale" (dedi) elifle yazılır: قال. "Kul" (de ki) elifsiz yazılır: قل. Kaynak metin dört yerde elifi küçük işaretle gösterir: قَٰلَ. Kitap bu dört ayetin surelerinde elif saymaz, bu yüzden sayımlar oraya hiç uğramaz; ilk yayımladığımız metinde kaynağın yazımı kalmıştı. Dördüne de eski nüshalarda baktık:
+
+| Ayet | Kaynakta | Bu mushafta | Dayanağı |
+|---|---|---|---|
+| 21:112 | قَٰلَ | قُل, de ki | Dört eski nüsha elifsiz yazar. Bunlardan Arabe 6140 (g) (700–900) iki kelimeyi yazımıyla ayırır: "Kale"yi bakabildiğimiz 18 yerin 17'sinde elifle, "Kul"u 23 yerin hepsinde elifsiz yazar. En eskisi, Ma VI 165 (650–700), "Kale"nin elifini de çoğu yerde yazmaz, o yüzden tek başına belirleyici değildir. On okuyuş imamının dokuzu "Kul" okur. "Kul" böylece 332 kez geçer, "Kalu" (dediler) kadar. |
+| 23:112, 23:114 | قَٰلَ | قَالَ, dedi | Beş eski nüsha elifle yazar, en eskisi 650–700 tarihli. |
+| 43:24 | قَٰلَ | قَٰلَ, derdi | Üç eski nüsha elifsiz yazar, oysa aynı sayfadaki 43:23 ya da 43:26'da "Kale"yi elifle yazar. Harfleri değişmedi. Burası "Kul" sayılsaydı eşitlik 333'e 332 olurdu. |
+
+"Kale" böylece 526 yerde elifle yazılıdır.
+
+<!-- r21-112 -->
+![21:112](../src/assets/evidence/21-112-arabe-6140g.jpg)
+
+*21:112. Elif yok. Aynı nüsha 23:112 ve 23:114’te “Kale”yi elifle yazar. Corpus Coranicum’un çevriyazısı: قل. Fransa Millî Kütüphanesi, Paris, Arabe 6140 (g), yaprak 27v, 700–900. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/780/page/27v)*
+<!-- /r21-112 -->
+
+<!-- r23-112 -->
+![23:112 ve 23:114](../src/assets/evidence/23-112-arabe-6140g.jpg)
+
+*23:112 ve 23:114. “Kale” (dedi) iki ayette de elifle. Corpus Coranicum’un çevriyazısı: قال. Fransa Millî Kütüphanesi, Paris, Arabe 6140 (g), yaprak 36r, 700–900. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/780/page/36r)*
+<!-- /r23-112 -->
+
+[Dört yerin bütün resimleri](kanitlar.tr.md#kul-ve-kale)
 
 ## 9. sure 127 ayettir
 
@@ -393,7 +422,7 @@ Yaygın baskıdaki 9:128 ve 9:129 ayet değildir, 9. surenin sonuna sonradan ekl
 - **Hemzesiz bir nüsha, hemzenin sayılmadığını kanıtlamaz.** En eski nüshalar hemzeyi yazmaz, sayıldığı ayetlerde de. O ayetlerin resimleri kalan harflerin eski yazım olduğunu gösterir. Hemzenin orada sayılmadığını sayı söyler.
 - **Nüshalarda düzeltmeler var.** Bir harf sonradan silinmiş, eklenmiş ya da düzeltilmişse resmin altında yazıyoruz.
 - **Nüsha fotoğraflarını biz okuduk.** Zincirde ✓ olan yerlerde okuyuşumuz yayımlanmış çevriyazıyla aynıdır, ötekilere bir uzman bakmadı. Bir yanlış görürseniz bize yazın.
-- **Bu metin Tanzil'in metni değildir.** 1765 ayette 2390 kelimenin harfleri farklı. 1599 kelimede ye ya da vav düz yazıldı, yüzen 720 hemze satıra indi, gerisi tek tek çözülen kelimeler. Tam liste: [`differences.csv`](../mushaf/differences.csv). Harekeli metinde ayrıca yukarıda saydığımız işaretler yok.
+- **Bu metin Tanzil'in metni değildir.** 1767 ayette 2392 kelimenin harfleri farklı; 21:112'nin ilk kelimesinde yalnız okunuş farklı. 1599 kelimede ye ya da vav düz yazıldı, yüzen 720 hemze satıra indi, gerisi tek tek çözülen kelimeler. Tam liste: [`differences.csv`](../mushaf/differences.csv). Harekeli metinde ayrıca yukarıda saydığımız işaretler yok.
 
 ## Kendiniz denetleyin
 
