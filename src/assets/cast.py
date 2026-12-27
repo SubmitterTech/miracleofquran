@@ -11,6 +11,8 @@ def parse_quran(xml_path: str) -> dict:
         verses = {}
         for aya in sura.findall('aya'):
             ai   = aya.get('index')
+            if si == '9' and int(ai) > 127:  # 9:128 and 9:129 are not verses, they were added later
+                continue
             txt  = aya.get('text', '')
             verses[ai] = txt
         quran[si] = verses

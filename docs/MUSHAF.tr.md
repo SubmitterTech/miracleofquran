@@ -161,6 +161,21 @@ Harekeli mushafı, dört kelime dışında, elle yazmadık. Bir betik, kaynak me
 
 Elif düzeltmelerinde hiçbir kelimenin yerine başka bir kelime gelmedi, yalnız hemzenin ya da uzun elifin yazımı değişti. Sayılmayan hemze yazılmayınca kelime hemzesiz okunur: يُومِنُونَ, "yûminûn". Hemzesiz okuyuş yeni değildir. Yaklaşık bin yıllık kıraat kitaplarına göre Nâfi' 2:62'de وَالصَّٰبِينَ ([kaynak](https://corpuscoranicum.org/en/verse-navigator/sura/2/verse/62/variants)), 7:165'te بِيسٍ ([kaynak](https://corpuscoranicum.org/en/verse-navigator/sura/7/verse/165/variants)) diye okur; İbn Kesir ve Kisâî 12:82'de وَسَلِ ([kaynak](https://corpuscoranicum.org/en/verse-navigator/sura/12/verse/82/variants)) diye okur. Bu mushafın yazımı bu üç yerde onlarla harfi harfine aynıdır.
 
+## 9. sure 127 ayettir
+
+Yaygın baskıdaki 9:128 ve 9:129 ayet değildir, 9. surenin sonuna sonradan eklenmiştir. Kitabın 24. ekindeki sayımlar ikisini de dışarıda bırakır. Hepsini bu metinde yeniden saydık:
+
+| Sayım | Bu mushafta | İkisi de katılsa |
+|---|--:|--:|
+| "Tanrı" (Allah) kelimesi | 2698 = 19 x 142 | 2699 |
+| "Tanrı", 9. surenin sonuna kadar | 1273 = 19 x 67 | 1274 |
+| "İlah" kelimesi | 95 = 19 x 5 | 96 |
+| "Rahim" kelimesi | 114 = 19 x 6 | 115 |
+| Ayetler, 112 numarasız Besmele ile | 6346 = 19 x 334 | 6348 |
+| Sure, ayet sayısı ve ayet numaraları toplamı | 346199 = 19 x 19 x 959 | 346458 |
+
+Sağdaki sayıların hiçbiri 19'un katı değildir. İki cümle Tanzil'in dosyasında durur, çünkü o dosya yalnız değiştirilmeden dağıtılabilir; biz okurken atarız.
+
 ## Neyi iddia etmiyoruz
 
 - **Hedefimiz kitabın sayılarıydı.** Metnin bu sayılarla tutması bu yüzden tek başına bağımsız bir kanıt değildir. Bir ayet, kelimesi seçilerek tutturulabilir. Tek bir kuralın 238 ayetin 198'inde birden tutması ise kelime seçerek olmaz.
@@ -169,7 +184,6 @@ Elif düzeltmelerinde hiçbir kelimenin yerine başka bir kelime gelmedi, yalnı
 - **En zayıf yer 13:41.** Ayette sayılabilecek ayrı bir hemze yok, baktığımız nüshalarda da fazladan elif görmedik.
 - **Nüsha fotoğraflarını bir uzman okumadı.** Bir yanlış görürseniz bize yazın.
 - **Bu metin Tanzil'in metni değildir.** 1775 ayette 2395 kelimenin harfleri farklı. 1582 kelimede ye ya da vav düz yazıldı, yüzen 738 hemze satıra indi, gerisi tek tek çözülen kelimeler. Tam liste: [`differences.csv`](../mushaf/differences.csv). Harekeli metinde ayrıca yukarıda saydığımız işaretler yok.
-- **9. sure bu mushafta 127 ayettir.** Reşad Halife'nin çevirisinde de böyledir. Tanzil'de bulunan 9:128 ve 9:129 bizim metnimizde yok.
 
 ## Kendiniz denetleyin
 

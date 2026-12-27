@@ -161,6 +161,21 @@ Except for four words, the vocalised mushaf was not typed by hand. A script move
 
 In the alif corrections no word was replaced by another word; only the spelling of a hamza or a long alif changed. Where an uncounted hamza is not written, the word is read without it: يُومِنُونَ, "yūminūn". Reading without the hamza is not new. According to reading manuals about a thousand years old, Nāfiʿ reads وَالصَّٰبِينَ in 2:62 ([source](https://corpuscoranicum.org/en/verse-navigator/sura/2/verse/62/variants)) and بِيسٍ in 7:165 ([source](https://corpuscoranicum.org/en/verse-navigator/sura/7/verse/165/variants)), and Ibn Kathīr and al-Kisāʾī read وَسَلِ in 12:82 ([source](https://corpuscoranicum.org/en/verse-navigator/sura/12/verse/82/variants)). In these three places the spelling of this mushaf is the same as theirs, letter for letter.
 
+## Sura 9 has 127 verses
+
+9:128 and 9:129 of the common printing are not verses. They were added to the end of sura 9 later. The counts in Appendix 24 of the book leave both of them out. We counted all of these again in this text:
+
+| Count | In this mushaf | With the two added |
+|---|--:|--:|
+| The word "God" (Allah) | 2698 = 19 x 142 | 2699 |
+| "God", up to the end of sura 9 | 1273 = 19 x 67 | 1274 |
+| The word "god" (ilāh) | 95 = 19 x 5 | 96 |
+| The word "Raheem" | 114 = 19 x 6 | 115 |
+| Verses, with the 112 unnumbered Basmalahs | 6346 = 19 x 334 | 6348 |
+| Sum of sura numbers, verse counts and verse numbers | 346199 = 19 x 19 x 959 | 346458 |
+
+None of the numbers on the right is a multiple of 19. The two sentences stand in the Tanzil file, because that file may only be passed on unchanged; we leave them out when we read it.
+
 ## What we do not claim
 
 - **The book's numbers were our target.** So the fact that the text matches them is not independent proof by itself. One verse can be made to match by choosing a word. A single rule that fits 198 of 238 verses at once cannot be had by choosing words.
@@ -169,7 +184,6 @@ In the alif corrections no word was replaced by another word; only the spelling 
 - **The weakest case is 13:41.** The verse has no separate hamza to count, and we saw no extra alif in the manuscripts we checked.
 - **No specialist has read the manuscript photographs.** If you see a mistake, please write to us.
 - **This is not the Tanzil text.** 2,395 words in 1,775 verses have different letters. In 1,582 words the ya or the waw became plain, 738 floating hamzas moved onto the line, and the rest are words settled one by one. The full list: [`differences.csv`](../mushaf/differences.csv). The vocalised text also lacks the signs named above.
-- **Sura 9 has 127 verses in this mushaf,** as in Rashad Khalifa's translation. Tanzil also has 9:128 and 9:129; our text does not.
 
 ## Check it yourself
 

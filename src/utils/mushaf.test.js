@@ -17,6 +17,16 @@ const kaynak = {};
 let sure = 0;
 for (const m of fs.readFileSync(yol('src', 'assets', 'quran-uthmani.xml'), 'utf8').matchAll(/<sura index="(\d+)"|<aya index="(\d+)" text="([^"]*)"/g)) if (m[1]) { sure = m[1]; kaynak[sure] = {}; } else kaynak[sure][m[2]] = m[3];
 
+test('Tanzil dosyası yayınlandığı gibi durur; 9:128 ve 9:129 ayet değildir, mushafta yoktur', () => {
+    const xml = fs.readFileSync(yol('src', 'assets', 'quran-uthmani.xml'));
+    expect(crypto.createHash('sha256').update(xml).digest('hex')).toBe('44d5b8e272680ed29444fae1f3387a6ccaebc490c35d43147cf98b94a788059a'); // Uthmani, sürüm 1.1; telif bloğuyla
+    expect(Object.keys(kaynak[9]).slice(-2)).toEqual(['128', '129']);
+    [harekesiz, harekeli].forEach((m) => {
+        const fazla = Object.keys(kaynak).flatMap((s) => Object.keys(kaynak[s]).filter((v) => !m[s][v]).map((v) => `${s}:${v}`));
+        expect(fazla).toEqual(['9:128', '9:129']);
+    });
+});
+
 test('mushaf tamdır: 114 sure, 6234 ayet, boşluklar düzgün', () => {
     [harekesiz, harekeli].forEach((m) => {
         const l = duz(m);

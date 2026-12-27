@@ -18,9 +18,9 @@
 | [differences.csv](differences.csv) | Every word that differs from the source text · Kaynak metinden farklı bütün kelimeler |
 | [SHA256SUMS](SHA256SUMS) | To check that a download is intact · İnen dosya bozulmamış mı diye bakmak için |
 
-All files hold the same 114 suras and 6,234 verses. Both texts have the same letters and the same words. Sura 9 has 127 verses, as in Rashad Khalifa's translation; 9:128 and 9:129, which stand in the Tanzil text, are not here.
+All files hold the same 114 suras and 6,234 verses. Both texts have the same letters and the same words. Sura 9 has 127 verses: 9:128 and 9:129, which stand in the Tanzil text, are not verses and are not here ([why](../docs/MUSHAF.md#sura-9-has-127-verses)).
 
-Bütün dosyalarda aynı 114 sure ve 6234 ayet var. İki metin aynı harfleri ve aynı kelimeleri taşır. 9. sure, Reşad Halife'nin çevirisinde olduğu gibi 127 ayettir; Tanzil metninde bulunan 9:128 ve 9:129 burada yok.
+Bütün dosyalarda aynı 114 sure ve 6234 ayet var. İki metin aynı harfleri ve aynı kelimeleri taşır. 9. sure 127 ayettir: Tanzil metninde duran 9:128 ve 9:129 ayet değildir, burada yoktur ([neden](../docs/MUSHAF.tr.md#9-sure-127-ayettir)).
 
 ## Counting letters · Harfleri saymak
 

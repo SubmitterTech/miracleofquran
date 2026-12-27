@@ -9,12 +9,18 @@ export const yol = (...p) => path.join(KOK, ...p);
 export const oku = (p) => fs.readFileSync(yol(p), 'utf8');
 export const okuJson = (p) => JSON.parse(oku(p));
 
-/** Çıkış metni: Tanzil Uthmani. Döner: { metin: {sure: {ayet: metin}}, adlar: {sure: ad} } */
+/**
+ * 9:128 ve 9:129 ayet değildir, metne sonradan eklenmiştir. Tanzil'in dosyası yalnız olduğu gibi dağıtılabildiği için
+ * orada dururlar; burada okunurken atılırlar.
+ */
+export const EKLEME = ['9:128', '9:129'];
+
+/** Çıkış metni: Tanzil Uthmani, iki ekleme olmadan. Döner: { metin: {sure: {ayet: metin}}, adlar: {sure: ad} } */
 export function kaynakMetin() {
     const metin = {}, adlar = {};
     let s = 0;
     for (const m of oku('src/assets/quran-uthmani.xml').matchAll(/<sura index="(\d+)" name="([^"]*)"|<aya index="(\d+)" text="([^"]*)"/g)) {
-        if (m[1]) { s = m[1]; adlar[s] = m[2]; metin[s] = {}; } else metin[s][m[3]] = m[4];
+        if (m[1]) { s = m[1]; adlar[s] = m[2]; metin[s] = {}; } else if (!EKLEME.includes(`${s}:${m[3]}`)) metin[s][m[3]] = m[4];
     }
     return { metin, adlar };
 }
