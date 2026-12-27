@@ -2396,6 +2396,399 @@
   "odak": 70
  },
  {
+  "dosya": "7-196-arabe-328.jpg",
+  "konu": "kucuk-ye",
+  "tur": "yazma",
+  "yer": [
+   "7:196"
+  ],
+  "yazi": {
+   "7:196": [
+    "وليى"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "39v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Ye harf olarak yazılı: وليى.",
+   "en": "The ya is written as a letter: وليى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/39v",
+  "kelime": {
+   "7:196": [
+    1
+   ]
+  },
+  "ceviriyazi": {
+   "7:196": [
+    "ولىے"
+   ]
+  },
+  "en": 1200,
+  "boy": 427,
+  "odak": 77
+ },
+ {
+  "dosya": "7-196-we-ii-1913.jpg",
+  "konu": "kucuk-ye",
+  "tur": "yazma",
+  "yer": [
+   "7:196"
+  ],
+  "yazi": {
+   "7:196": [
+    "وليى"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "64v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Ye harf olarak yazılı: وليى.",
+   "en": "The ya is written as a letter: وليى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/64v",
+  "kelime": {
+   "7:196": [
+    1
+   ]
+  },
+  "ceviriyazi": {
+   "7:196": [
+    "ولٮے"
+   ]
+  },
+  "en": 1200,
+  "boy": 367,
+  "odak": 61
+ },
+ {
+  "dosya": "12-101-arabe-328.jpg",
+  "konu": "kucuk-ye",
+  "tur": "yazma",
+  "yer": [
+   "12:101"
+  ],
+  "yazi": {
+   "12:101": [
+    "وليى"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "49v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Ye harf olarak yazılı: وليى.",
+   "en": "The ya is written as a letter: وليى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/49v",
+  "kelime": {
+   "12:101": [
+    13
+   ]
+  },
+  "ceviriyazi": {
+   "12:101": [
+    "ولىى"
+   ]
+  },
+  "en": 1200,
+  "boy": 389,
+  "odak": 42
+ },
+ {
+  "dosya": "12-101-we-ii-1913.jpg",
+  "konu": "kucuk-ye",
+  "tur": "yazma",
+  "yer": [
+   "12:101"
+  ],
+  "yazi": {
+   "12:101": [
+    "وليى"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "93v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Ye harf olarak yazılı: وليى.",
+   "en": "The ya is written as a letter: وليى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/93v",
+  "kelime": {
+   "12:101": [
+    13
+   ]
+  },
+  "ceviriyazi": {
+   "12:101": [
+    "ولٮے"
+   ]
+  },
+  "en": 1200,
+  "boy": 374,
+  "odak": 67,
+  "eksik": true
+ },
+ {
+  "dosya": "25-49-e-20.jpg",
+  "konu": "kucuk-ye",
+  "tur": "ceviri",
+  "yer": [
+   "25:49"
+  ],
+  "yazi": {
+   "25:49": [
+    "لنحيى"
+   ]
+  },
+  "kurum": {
+   "tr": "Doğu Yazmaları Enstitüsü, St. Petersburg",
+   "en": "Institute of Oriental Manuscripts, St Petersburg"
+  },
+  "no": {
+   "tr": "E-20",
+   "en": "E-20"
+  },
+  "kisa": {
+   "tr": "St. Petersburg, E-20",
+   "en": "St Petersburg, E-20"
+  },
+  "yaprak": "34v",
+  "tarih": {
+   "tr": "660–800",
+   "en": "660–800"
+  },
+  "soz": {
+   "tr": "Ye harf olarak yazılı: لنحيى. Yeşil, bugünkü baskıda olmayan harftir.",
+   "en": "The ya is written as a letter: لنحيى. Green marks a letter today’s print does not have."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/165/page/34v",
+  "kelime": {
+   "25:49": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "25:49": [
+    "لنحٮے"
+   ]
+  },
+  "en": 1200,
+  "boy": 274,
+  "odak": 86
+ },
+ {
+  "dosya": "25-49-or-2165.jpg",
+  "konu": "kucuk-ye",
+  "tur": "ceviri",
+  "yer": [
+   "25:49"
+  ],
+  "yazi": {
+   "25:49": [
+    "لنحيى"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "71v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "Ye harf olarak yazılı: لنحيى.",
+   "en": "The ya is written as a letter: لنحيى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/71v",
+  "kelime": {
+   "25:49": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "25:49": [
+    "لٮحٮى"
+   ]
+  },
+  "en": 1200,
+  "boy": 183,
+  "odak": 53
+ },
+ {
+  "dosya": "27-36-or-2165.jpg",
+  "konu": "kucuk-ye",
+  "tur": "ceviri",
+  "yer": [
+   "27:36"
+  ],
+  "yazi": {
+   "27:36": [
+    "اتنى"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "78v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "Sondaki ye harf olarak yazılı, kaynağın ortadaki ye’si yok: اتنى.",
+   "en": "The ya at the end is written as a letter, and the ya the source has in the middle is absent: اتنى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/78v",
+  "kelime": {
+   "27:36": [
+    7
+   ]
+  },
+  "ceviriyazi": {
+   "27:36": [
+    "اٮٮى"
+   ]
+  },
+  "en": 1200,
+  "boy": 274,
+  "odak": 51
+ },
+ {
+  "dosya": "46-33-arabe-331.jpg",
+  "konu": "kucuk-ye",
+  "tur": "yazma",
+  "yer": [
+   "46:33"
+  ],
+  "yazi": {
+   "46:33": [
+    "يحيى"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 331",
+   "en": "Arabe 331"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 331",
+   "en": "Paris, Arabe 331"
+  },
+  "yaprak": "37v",
+  "tarih": {
+   "tr": "660–700",
+   "en": "660–700"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Ye harf olarak yazılı: يحيى.",
+   "en": "The ya is written as a letter: يحيى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/32/page/37v",
+  "kelime": {
+   "46:33": [
+    14
+   ]
+  },
+  "ceviriyazi": {
+   "46:33": [
+    "ٮحٮے"
+   ]
+  },
+  "ayrica": [
+   "75:40"
+  ],
+  "en": 1200,
+  "boy": 447,
+  "odak": 50
+ },
+ {
   "dosya": "2-31-samarkand.jpg",
   "konu": "hemzesiz",
   "tur": "yazma",

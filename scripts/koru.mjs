@@ -28,12 +28,18 @@ export const CEKIMLER = {
 export const SAYIMSIZ = {
     '2:245 ويبسط': 'kaynak sad harfinin üstüne küçük bir sin koyar, okunuşu sin',
     '4:171 واحد': 'uzun elif harf olarak yazılı, okunuşu aynı',
+    '7:196 وليى': 'kaynakta küçük harf olan ye, nüshalarda harf',
+    '12:101 وليى': 'kaynakta küçük harf olan ye, nüshalarda harf',
     '17:6 وامددناكم': 'uzun elif harf olarak yazılı, okunuşu aynı',
     '18:110 واحد': 'uzun elif harf olarak yazılı, okunuşu aynı',
     '22:30 الاوثان': 'uzun elif harf olarak yazılı, okunuşu aynı',
     '22:34 واحد': 'uzun elif harf olarak yazılı, okunuşu aynı',
     '25:25 بالغمام': 'kaynağın kendisi 2:57 ile 2:210’da elifle yazar, okunuşu aynı',
+    '25:49 لنحيى': 'kaynakta küçük harf olan ye, nüshalarda harf',
+    '27:36 ءاتنى': 'kaynakta küçük harf olan ye, nüshada harf',
     '45:8 ءايات': 'uzun elif harf olarak yazılı, okunuşu aynı',
+    '46:33 يحيى': 'kaynakta küçük harf olan ye, nüshalarda harf',
+    '75:40 يحيى': 'kaynakta küçük harf olan ye, 46:33 ile aynı kelime',
 };
 /** Sayının gösterdiği kelimenin çekimi olduğu hâlde kaynağın harfleriyle bırakılan üç yer; baktığımız eski nüshalar da böyle yazar */
 export const AYRI = {

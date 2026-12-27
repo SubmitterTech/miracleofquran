@@ -174,6 +174,7 @@ const FARK = {
     'hemzeden sonra okunmayan elif': ['Hemzenin elifi yanında okunmayan bir elif', 'A silent alif beside the alif of the hamza'],
     'hemze ye değil, elif': ['Hemze ye değil, elif', 'The hamza is an alif, not a ya'],
     'hemze ye': ['Hemze ye olarak', 'The hamza is written as a ya'],
+    'küçük ye, harf olarak': ['Kaynakta küçük harf olan ye, harf olarak', 'A ya that is a small letter in the source, written as a letter'],
     'sin ile': ['Sad değil, sin; kaynağın küçük harfi de sin der', 'Written with a Sin, not a Saad; the small letter of the source says Sin too'],
 };
 /** Kaynaktan farklı yazılıp aynı okunan kelimeler, yazım farkına göre */
@@ -237,7 +238,7 @@ const zincir = (kanit, secilen) => (d) => {
     return [d ? '| Verse | Source text | This mushaf | Manuscripts, folio, date |' : '| Ayet | Kaynak metin | Bu mushaf | Nüshalar, yaprak, tarih |', '|---|---|---|---|', ...satir].join('\n');
 };
 /** README'de ve MUSHAF belgesinde duran kısa zincir; tamamı kanıt belgesinin başındadır */
-const SECILEN = ['2:31', '2:108', '3:49', '3:66', '3:87', '3:157', '6:38', '7:69', '7:95', '7:101', '11:9', '29:10', '30:58'];
+const SECILEN = ['2:31', '2:108', '3:49', '3:66', '3:87', '3:157', '6:38', '7:69', '7:95', '7:101', '7:196', '11:9', '12:101', '29:10', '30:58'];
 /** Kanıt klasörünün kendi listesi: dosya, ayet, nereden, kaynağı */
 const liste = () => ['| File | Verse | From | Source |', '|---|---|---|---|', ...KANIT.map((x) => {
     if (!x.kaynak && !x.sayfa) throw new Error(`${x.dosya} kaynaksız`);
@@ -305,11 +306,11 @@ const bin = (n) => n.toLocaleString('en-US');
 const sayi = (n) => ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][n] ?? bin(n);
 /** Sayıya gelen "-inde" eki: 77'sinde, 69'unda */
 const inde = (n) => `${n}'${n % 10 ? ['', 'inde', 'sinde', 'ünde', 'ünde', 'inde', 'sında', 'sinde', 'inde', 'unda'][n % 10] : ['', 'unda', 'sinde', 'unda', 'ında', 'sinde', 'ında', 'inde', 'inde', 'ında'][n / 10 % 10]}`;
-const tekElif = DENETIM.farklar['hemze ile uzun a tek elif'].length; // 21:88'inki nun
+const tekElif = DENETIM.farklar['hemze ile uzun a tek elif'].length, kucukHarf = eksikHarf - DENETIM.farklar['küçük ye, harf olarak'].length - 1; // 21:88'inki nun
 const SAYISI = ['', 'biri', 'ikisi', 'üçü', 'dördü', 'beşi', 'altısı', 'yedisi', 'sekizi', 'dokuzu', 'onu'];
 // Sayı geçen her cümle parçası belgede aynen bulunmalı
 const CUMLE = [[
-    `13 surede ${T.ayet} ayet var. Bu mushafta **${T.ayet} ayetin hepsi`, `- ${T.oldugu} ayet (${yuzde(T.oldugu, 0)}) kaynak metinde`, `tutan ayet sayısı ${T.kural}'e (${yuzde(T.kural, 0)}) çıkıyor`, `- Kalan ${kalan} ayet tek tek`, `Bu ${kalan} ayetin ${inde(gorulen.length)} kelimeyi eski bir nüshada bu harflerle gösterebiliyoruz: ${inde(kendi.length)} ayetin kendisinde, ${inde(baskada.length)} aynı kelimenin geçtiği başka bir ayette`, `Yalnız hemze ile uzun a'nın tek elif olduğu ${tekElif} kelimede`, `${zamir} yerde zamirin küçük vavı ya da ye'si de kalktı`, `${halka.length} yerde ise altındaki harf`, [...new Set(halka)].join(', '),
+    `13 surede ${T.ayet} ayet var. Bu mushafta **${T.ayet} ayetin hepsi`, `- ${T.oldugu} ayet (${yuzde(T.oldugu, 0)}) kaynak metinde`, `tutan ayet sayısı ${T.kural}'e (${yuzde(T.kural, 0)}) çıkıyor`, `- Kalan ${kalan} ayet tek tek`, `Bu ${kalan} ayetin ${inde(gorulen.length)} kelimeyi eski bir nüshada bu harflerle gösterebiliyoruz: ${inde(kendi.length)} ayetin kendisinde, ${inde(baskada.length)} aynı kelimenin geçtiği başka bir ayette`, `Yalnız hemze ile uzun a'nın tek elif olduğu ${tekElif} kelimede`, `${zamir} yerde zamirin küçük vavı ya da ye'si de kalktı`, `${halka.length} yerde ise altındaki harf`, [...new Set(halka)].join(', '), `Kalan ${kucukHarf} kelimede küçük harf yalnız uzunluk gösterir`,
     `## Tek kural ayetlerin ${yuzde(T.kural, 0)}'ünü`, `Yüzen hemze ${yuzenli.length} ayette geçiyor. Kural bunların ${tutan}'inde sayıyı tutturuyor. ${bozulan}'unda ise`, `aşağıdaki ${kalan}'in içinde`, `## Kalan ${kalan} ayet dört türde`, `toplam ${turToplam} çıkıyor`,
     `${gorulen.length} ayette kelimenin bu yazımını`, `${gec.length} ayette gösterebildiğimiz en eski tarihli nüsha 900–1001`, `${kalan} ayetin ${grupta}'si şu grupların`,
     `${kelimeSayisi} kelimenin ${kelimeSayisi - DENETIM.elle.length} tanesi bu denetimden geçiyor. Kalan ${SAYISI[DENETIM.elle.length]} elle yazıldı`,
@@ -318,7 +319,7 @@ const CUMLE = [[
     `13 surede ${lein.length} yerde geçiyor. Basılı sayı istediği için ${sayilan} yerde hemzesi sayılıyor (لاين), ${lein.length - sayilan} yerde sayılmıyor (لين). ${kalan} ayetin ${ikiTurlu}'`,
     `${ayet} ayette ${kelimeSay} kelimenin harfleri farklı.`, `${duzSay} kelimede ye ya da vav düz yazıldı, yüzen ${yuzenSay} hemze`,
 ], [
-    `alifs in ${bin(T.ayet)} verses, across 13 suras. In this mushaf **all ${bin(T.ayet)} verses`, `- ${bin(T.oldugu)} verses (${yuzde(T.oldugu, 1)}) already matched`, `counted as a letter, ${bin(T.kural)} verses (${yuzde(T.kural, 1)}) match`, `- The remaining ${kalan} verses`, `In ${gorulen.length} of these ${kalan} verses we can show the word with these letters in an old manuscript: in ${kendi.length} of them in the verse itself, in ${baskada.length} in another verse with the same word`, `Only in the ${tekElif} words where a hamza and a long a become one alif`, `in ${bin(zamir)} places the small waw or ya of a pronoun`, `In ${halka.length} places, however, the letter under it`, [...new Set(halka)].join(', '),
+    `alifs in ${bin(T.ayet)} verses, across 13 suras. In this mushaf **all ${bin(T.ayet)} verses`, `- ${bin(T.oldugu)} verses (${yuzde(T.oldugu, 1)}) already matched`, `counted as a letter, ${bin(T.kural)} verses (${yuzde(T.kural, 1)}) match`, `- The remaining ${kalan} verses`, `In ${gorulen.length} of these ${kalan} verses we can show the word with these letters in an old manuscript: in ${kendi.length} of them in the verse itself, in ${baskada.length} in another verse with the same word`, `Only in the ${tekElif} words where a hamza and a long a become one alif`, `in ${bin(zamir)} places the small waw or ya of a pronoun`, `In ${halka.length} places, however, the letter under it`, [...new Set(halka)].join(', '), `In the other ${kucukHarf} words the small letter only marks length`,
     `## One rule explains ${yuzde(T.kural, 1)} of the verses`, `A floating hamza occurs in ${yuzenli.length} verses. The rule makes ${tutan} of them match. In ${bozulan} others`, `among the ${kalan} below`, `## The remaining ${kalan} verses fall into four kinds`, `adds up to ${turToplam}`,
     `In ${gorulen.length} verses we have seen the word`, `In ${gec.length} verses the oldest dated manuscript we can show is from 900–1001`, `${grupta} of the ${kalan} verses belong to one of these groups`,
     `${bin(kelimeSayisi - DENETIM.elle.length)} of the ${bin(kelimeSayisi)} words pass this check. The other ${sayi(DENETIM.elle.length)} were typed by hand`,
@@ -338,9 +339,9 @@ const sirali = (t) => t.replaceAll(LRM, '').split('\n').map((s) => s
     .replace(/([\u0621-\u06DF])(?=[.,;:]\*{0,2} [\u0600-\u06FF])/g, `$1${LRM}`)
     // Arapça bir kelimeyle başlayan satırı GitHub sağdan sola dizer; baştaki işaret satırı soldan başlatır. Tablo satırlarının yönü bellidir
     .replace(/^((?:[-*] |\d+\. |#+ )?\*{0,2})(?=[^\p{L}|<]*[\u0621-\u06DF])/u, (a) => (a.startsWith('#') || /[A-Za-z]/.test(s) ? `${a}${LRM}` : a))).join('\n');
-const ANA = (kanit) => ({ zincir: zincir(kanit, SECILEN), sure: tabloSure, tur: tabloTur, hemze: tabloHemze, grup: tabloGrup, es: tabloEs, okunus: tabloOkunus, hamd: tabloHamd, ...Object.fromEntries([['r29-10', '29-10-ma-vi-165'], ['r3-66', '3-66-arabe-5122'], ['r29-61', '29-61-e-20'], ['r41-49', '41-49-is-1615']].map(([ad, dosya]) => [ad, tekResim(dosya)])) });
+const ANA = (kanit) => ({ zincir: zincir(kanit, SECILEN), sure: tabloSure, tur: tabloTur, hemze: tabloHemze, grup: tabloGrup, es: tabloEs, okunus: tabloOkunus, hamd: tabloHamd, ...Object.fromEntries([['r29-10', '29-10-ma-vi-165'], ['r3-66', '3-66-arabe-5122'], ['r29-61', '29-61-e-20'], ['r41-49', '41-49-is-1615'], ['r7-196', '7-196-we-ii-1913']].map(([ad, dosya]) => [ad, tekResim(dosya)])) });
 // Kanıt belgesinin bölümleri: işaretin adı, resimlerin konusu
-const BOLUM = Object.fromEntries([['hemze-elif', 'hemze-elif'], ['uzun-elif', 'uzun-elif'], ['hemzesiz', 'hemzesiz'], ['elifsiz', 'elifsiz'], ['cekim', 'cekim'], ['sin', 'sin'], ['nun', 'nun']].map(([ad, konu, baslik]) => [ad, bolum(konu, baslik)]));
+const BOLUM = Object.fromEntries([['hemze-elif', 'hemze-elif'], ['uzun-elif', 'uzun-elif'], ['kucuk-ye', 'kucuk-ye'], ['hemzesiz', 'hemzesiz'], ['elifsiz', 'elifsiz'], ['cekim', 'cekim'], ['sin', 'sin'], ['nun', 'nun']].map(([ad, konu, baslik]) => [ad, bolum(konu, baslik)]));
 if (new Set(KANIT.map((x) => x.konu)).size !== Object.keys(BOLUM).length) throw new Error('belgede bölümü olmayan resim var');
 for (const [dosya, d, parcalar] of [['docs/MUSHAF.tr.md', 0, ANA('kanitlar.tr.md')], ['docs/MUSHAF.md', 1, ANA('evidence.md')], ['docs/elif-81.tr.md', 0, { 81: tablo81 }], ['docs/alif-81.md', 1, { 81: tablo81 }], ['docs/kanitlar.tr.md', 0, { zincir: zincir(''), ...BOLUM }], ['docs/evidence.md', 1, { zincir: zincir(''), ...BOLUM }], ['README.md', 1, { zincir: zincir('docs/evidence.md', SECILEN), 'r29-10': kokten(tekResim('29-10-ma-vi-165')) }], ['src/assets/evidence/README.md', 1, { liste }], ['docs/STEPS-v2.md', 1, {}], ['mushaf/README.md', 1, {}]]) {
     const eski = fs.readFileSync(yol(dosya), 'utf8');

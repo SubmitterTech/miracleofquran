@@ -37,6 +37,7 @@ Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscorani
 | [7:129](#r7-129) | جِئْتَنَا | جِايْتَنَا | [Sana, DAM 01-25.1](https://corpuscoranicum.org/en/manuscripts/116/page/6r) 6r, 700 dolayı ✓ |
 | [7:131](#r7-131) | طَٰٓئِرُهُمْ | طَايِرُهُمْ | [Paris, Arabe 6430](https://corpuscoranicum.org/en/manuscripts/783/page/71v) 71v, 900–1000 |
 | [7:165](#r7-165) | بَـِٔيسٍۭ | بَـِيسٍ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/63r) 63r, 660–710 ✓ |
+| [7:196](#r7-196) | وَلِـِّۧىَ | وَلِيِّىَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/39v) 39v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/64v) 64v, 660–710 ✓ |
 | [10:18](#r10-18) | أَتُنَبِّـُٔونَ | اَتُنَبِّـُونَ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/78r) 78r, 660–710 ✓ |
 | [10:27](#r10-27) | ٱلسَّيِّـَٔاتِ | السَّيِّاٰتِ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/78v) 78v, 660–710 ✓ |
 | [10:28](#r10-28) | وَشُرَكَآؤُكُمْ | وَشُرَكَاءُكُمْ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/78v) 78v, 660–710<br>[St. Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/25r) 25r, 660–800 |
@@ -56,6 +57,7 @@ Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscorani
 | [12:87](#r12-87) | تَا۟يْـَٔسُوا۟<br>يَا۟يْـَٔسُ | تَايْـَسُوا<br>يَايْـَسُ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/92v) 92v, 660–710 ✓ |
 | [12:91](#r12-91) | لَخَٰطِـِٔينَ | لَخَٰطِـِينَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/49r) 49r, 640–680 ✓ |
 | [12:97](#r12-97) | خَٰطِـِٔينَ | خَٰطِـِينَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/49r) 49r, 640–680 ✓ |
+| [12:101](#r12-101) | وَلِىِّۦ | وَلِيِّى | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/49v) 49v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/93v) 93v, 660–710 |
 | [12:105](#r12-105) | ءَايَةٍ | اٰيَةٍ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/93v) 93v, 660–710 ✓ |
 | [12:109](#r12-109) | ٱلْـَٔاخِرَةِ | الْاٰخِرَةِ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/49v) 49v, 640–680 ✓ |
 | [13:14](#r13-14) | دُعَآءُ | دُعَٰاُ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/94v) 94v, 660–710 ✓ |
@@ -72,6 +74,8 @@ Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscorani
 | [15:68](#r15-68) | هَٰٓؤُلَآءِ | هَاوُلَاءِ | [Dublin, Is 1431](https://corpuscoranicum.org/en/manuscripts/152/page/127r) 127r, 1000–1001 |
 | [17:83](#r17-83) | يَـُٔوسًا | يَـُوسًا | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/3v) 3v, 650–700 ✓ |
 | [22:17](#r22-17) | وَٱلصَّٰبِـِٔينَ | وَالصَّٰبِـِينَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/25r) 25r, 650–700 ✓ |
+| [25:49](#r25-49) | لِّنُحْـِۧىَ | لِّنُحْيِىَ | [Londra, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/71v) 71v, 640–680 ✓<br>[St. Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/34v) 34v, 660–800 ✓ |
+| [27:36](#r27-36) | ءَاتَىٰنِۦَ | ءَاتَٰنِىَ | [Londra, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/78v) 78v, 640–680 ✓ |
 | [29:10](#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St. Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
 | [29:20](#r29-20) | شَىْءٍ | شَيْـٍ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55v) 55v, 650–700 ✓ |
 | [29:23](#r29-23) | بِـَٔايَٰتِ<br>يَئِسُوا۟ | بِءَايَاتِ<br>يَيِسُوا | بءايات: [St. Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/43r) 43r, 660–800 ✓<br>[Paris, Arabe 6430](https://corpuscoranicum.org/en/manuscripts/783/page/178v) 178v, 900–1000 |
@@ -93,12 +97,13 @@ Nüshaların görüntüleri ve tarihleri [Corpus Coranicum](https://corpuscorani
 | [41:38](#r41-38) | يَسْـَٔمُونَ | يَسْـَمُونَ | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/23v) 23v, 640–700 ✓ |
 | [41:49](#r41-49) | فَيَـُٔوسٌ | فَيَـُوسٌ | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/24r) 24r, 640–700 ✓ |
 | [46:26](#r46-26) | وَأَفْـِٔدَةً | وَاَفْـِدَةً | [Paris, Arabe 331](https://corpuscoranicum.org/en/manuscripts/32/page/37r) 37r, 660–700 ✓ |
+| [46:33](#r46-33) | يُحْـِۧىَ | يُحْيِىَ | [Paris, Arabe 331](https://corpuscoranicum.org/en/manuscripts/32/page/37v) 37v, 660–700 ✓ |
 | [81:8](#r81-8) | سُئِلَتْ | سُيِلَتْ | [Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/288v) 288v, 700–800 |
 <!-- /zincir -->
 
 ✓ Corpus Coranicum o yaprağın harf harf çevriyazısını da yayımlamıştır; kelime orada da bu harflerle durur. Bir harfi ayrı olan nüshanın farkı resminin altında yazılıdır.
 
-Bölümler: [Sayılan hemze, elif olarak yazılı](#sayılan-hemze-elif-olarak-yazılı) · [Uzun elif, harf olarak yazılı](#uzun-elif-harf-olarak-yazılı) · [Yazılmayan hemze](#yazılmayan-hemze) · [Yazılmayan uzun elif](#yazılmayan-uzun-elif) · [Ayrı kalan çekimler](#ayrı-kalan-çekimler) · [Sin](#sin-ile-yazılan-kelime) · [Nun](#nun)
+Bölümler: [Sayılan hemze, elif olarak yazılı](#sayılan-hemze-elif-olarak-yazılı) · [Uzun elif, harf olarak yazılı](#uzun-elif-harf-olarak-yazılı) · [Kaynakta küçük harf olan ye](#kaynakta-küçük-harf-olan-ye) · [Yazılmayan hemze](#yazılmayan-hemze) · [Yazılmayan uzun elif](#yazılmayan-uzun-elif) · [Ayrı kalan çekimler](#ayrı-kalan-çekimler) · [Sin](#sin-ile-yazılan-kelime) · [Nun](#nun)
 
 ## Sayılan hemze, elif olarak yazılı
 
@@ -433,6 +438,64 @@ Uzun elif harf olarak yazılı: ضلالتهم.<br><sub>Fransa Millî Kütüphan
 
 Uzun elif harf olarak yazılı: طايركم. Yeşil, bugünkü baskıda olmayan harftir.<br><sub>Britanya Kütüphanesi, Londra, Or. 2165, yaprak 104r, 640–680. Çevriyazı: Corpus Coranicum. [Kaynak](https://corpuscoranicum.org/en/manuscripts/12/page/104r)</sub>
 <!-- /uzun-elif -->
+
+## Kaynakta küçük harf olan ye
+
+Kaynak metin bu kelimelerdeki bir ye'yi küçük bir harfle gösterir, çünkü örnek aldığı yazımda o ye yoktur. Aşağıdaki nüshalar onu harf olarak yazar. Ye yazılınca kelime harekeyle tam okunur: وَلِيِّىَ, "veliyyiye".
+
+<!-- kucuk-ye -->
+<a id="r7-196"></a>
+
+### ‎7:196, وَلِيِّىَ
+
+![7:196: Fransa Millî Kütüphanesi, Paris, Arabe 328 (a), yaprak 39v, 640–680. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/7-196-arabe-328.jpg)
+
+Ye harf olarak yazılı: وليى. Corpus Coranicum’un çevriyazısı: ولىے.<br><sub>Fransa Millî Kütüphanesi, Paris, Arabe 328 (a), yaprak 39v, 640–680. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/13/page/39v)</sub>
+
+![7:196: Berlin Devlet Kütüphanesi, Wetzstein II 1913, yaprak 64v, 660–710. Görüntü: Staatsbibliothek zu Berlin](../src/assets/evidence/7-196-we-ii-1913.jpg)
+
+Ye harf olarak yazılı: وليى. Corpus Coranicum’un çevriyazısı: ولٮے.<br><sub>Berlin Devlet Kütüphanesi, Wetzstein II 1913, yaprak 64v, 660–710. Görüntü: Staatsbibliothek zu Berlin. [Kaynak](https://corpuscoranicum.org/en/manuscripts/163/page/64v)</sub>
+
+<a id="r12-101"></a>
+
+### ‎12:101, وَلِيِّى
+
+![12:101: Fransa Millî Kütüphanesi, Paris, Arabe 328 (a), yaprak 49v, 640–680. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/12-101-arabe-328.jpg)
+
+Ye harf olarak yazılı: وليى. Corpus Coranicum’un çevriyazısı: ولىى.<br><sub>Fransa Millî Kütüphanesi, Paris, Arabe 328 (a), yaprak 49v, 640–680. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/13/page/49v)</sub>
+
+![12:101: Berlin Devlet Kütüphanesi, Wetzstein II 1913, yaprak 93v, 660–710. Görüntü: Staatsbibliothek zu Berlin](../src/assets/evidence/12-101-we-ii-1913.jpg)
+
+Ye harf olarak yazılı: وليى.<br><sub>Berlin Devlet Kütüphanesi, Wetzstein II 1913, yaprak 93v, 660–710. Görüntü: Staatsbibliothek zu Berlin. [Kaynak](https://corpuscoranicum.org/en/manuscripts/163/page/93v)</sub>
+
+<a id="r25-49"></a>
+
+### ‎25:49, لِّنُحْيِىَ
+
+![25:49: Doğu Yazmaları Enstitüsü, St. Petersburg, E-20, yaprak 34v, 660–800. Çevriyazı: Corpus Coranicum](../src/assets/evidence/25-49-e-20.jpg)
+
+Ye harf olarak yazılı: لنحيى. Yeşil, bugünkü baskıda olmayan harftir.<br><sub>Doğu Yazmaları Enstitüsü, St. Petersburg, E-20, yaprak 34v, 660–800. Çevriyazı: Corpus Coranicum. [Kaynak](https://corpuscoranicum.org/en/manuscripts/165/page/34v)</sub>
+
+![25:49: Britanya Kütüphanesi, Londra, Or. 2165, yaprak 71v, 640–680. Çevriyazı: Corpus Coranicum](../src/assets/evidence/25-49-or-2165.jpg)
+
+Ye harf olarak yazılı: لنحيى.<br><sub>Britanya Kütüphanesi, Londra, Or. 2165, yaprak 71v, 640–680. Çevriyazı: Corpus Coranicum. [Kaynak](https://corpuscoranicum.org/en/manuscripts/12/page/71v)</sub>
+
+<a id="r27-36"></a>
+
+### ‎27:36, ءَاتَٰنِىَ
+
+![27:36: Britanya Kütüphanesi, Londra, Or. 2165, yaprak 78v, 640–680. Çevriyazı: Corpus Coranicum](../src/assets/evidence/27-36-or-2165.jpg)
+
+Sondaki ye harf olarak yazılı, kaynağın ortadaki ye’si yok: اتنى.<br><sub>Britanya Kütüphanesi, Londra, Or. 2165, yaprak 78v, 640–680. Çevriyazı: Corpus Coranicum. [Kaynak](https://corpuscoranicum.org/en/manuscripts/12/page/78v)</sub>
+
+<a id="r46-33"></a>
+
+### ‎46:33, يُحْيِىَ
+
+![46:33: Fransa Millî Kütüphanesi, Paris, Arabe 331, yaprak 37v, 660–700. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France](../src/assets/evidence/46-33-arabe-331.jpg)
+
+Ye harf olarak yazılı: يحيى. Corpus Coranicum’un çevriyazısı: ٮحٮے.<br><sub>Fransa Millî Kütüphanesi, Paris, Arabe 331, yaprak 37v, 660–700. Görüntü: gallica.bnf.fr / Bibliothèque nationale de France. [Kaynak](https://corpuscoranicum.org/en/manuscripts/32/page/37v)</sub>
+<!-- /kucuk-ye -->
 
 ## Yazılmayan hemze
 

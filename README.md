@@ -21,7 +21,7 @@ Every correction that rests on manuscripts goes the same way, and every step can
 2. **The manuscript.** We open that verse in the oldest manuscripts at [Corpus Coranicum](https://corpuscoranicum.org/en) and look at the letters, not at the signs added later.
 3. **The picture.** The word is framed, cropped and kept in [`src/assets/evidence`](src/assets/evidence), with the library, the shelfmark, the folio, the date and a link to the source.
 4. **The text.** Only that word is written with the letters the manuscripts show.
-5. **The counts and the reading.** All 7,740 printed numbers are checked again, and every word but eight, which were typed by hand, is compared with its source, sound by sound. If a single one fails, no file is written.
+5. **The counts and the reading.** All 7,740 printed numbers are checked again, and every word but three, which were typed by hand, is compared with its source, sound by sound. If a single one fails, no file is written.
 
 Of the 81 verses that had to be settled one by one, 77 can be shown in an old manuscript with the letters of this mushaf, eight of them in another verse with the same word. Here are a few of them, together with the word written with a Sin (7:69); [the complete table and all the pictures are on the evidence page](docs/evidence.md). A verse opens its pictures, a manuscript opens its page at Corpus Coranicum:
 
@@ -38,7 +38,9 @@ Of the 81 verses that had to be settled one by one, 77 can be shown in an old ma
 | [7:69](docs/evidence.md#r7-69) | بَصْۜطَةً | بَسْطَةً | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/181r) 181r, 700–800 |
 | [7:95](docs/evidence.md#r7-95) | ٱلسَّيِّئَةِ | السَّيِّاَةِ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/34v) 34v, 640–680<br>[London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/3r) 3r, 640–680 |
 | [7:101](docs/evidence.md#r7-101) | بِٱلْبَيِّنَٰتِ | بِالْبَيِّنَاتِ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/59v) 59v, 660–710<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/85v) 85v, 700–800 |
+| [7:196](docs/evidence.md#r7-196) | وَلِـِّۧىَ | وَلِيِّىَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/39v) 39v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/64v) 64v, 660–710 ✓ |
 | [11:9](docs/evidence.md#r11-9) | لَيَـُٔوسٌ | لَيَـُوسٌ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/83r) 83r, 660–710 ✓ |
+| [12:101](docs/evidence.md#r12-101) | وَلِىِّۦ | وَلِيِّى | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/49v) 49v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/93v) 93v, 660–710 |
 | [29:10](docs/evidence.md#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
 | [30:58](docs/evidence.md#r30-58) | وَلَئِن | وَلَاِين | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/6r) 6r, 640–700 ✓<br>[Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/61v) 61v, 650–700 ✓ |
 <!-- /zincir -->

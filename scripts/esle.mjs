@@ -6,6 +6,7 @@
 // Okunuş kuralı: kaynağın hiçbir harekesi düşmez, yer değiştirmez, başka bir harekeyle birleşmez.
 //   İşaret olarak yalnız harekeler kalır: üstün, esre, ötre, cezm, şedde, tenvin ve çeker (küçük üst elif).
 //   Harfi yazılmayan hemzenin harekesi, kaynaktaki gibi bağ çizgisinde durur: لَيَـُٔوسٌ → لَيَـُوسٌ, iki yazım da "leyeûsun". Çizgi yalnız bunun içindir.
+//   Kendi başına ses olan küçük ye, eski nüshalardaki gibi harf olarak yazılır: وَلِـِّۧىَ → وَلِيِّىَ.
 //   Bunu koru.mjs, buradan bağımsız olarak, kelime kelime denetler.
 import { CLASS_OF } from '../src/utils/letters.js';
 
@@ -17,11 +18,7 @@ const HEMZE = '\u0654', UZATMA = '\u0640', OKUNMAZ = '\u06DF', KUCUK_HARF = /[\u
 const DUZ = { [HEMZE]: 'ء', 'ئ': 'ي', 'ؤ': 'و', 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا' };
 
 // Kaynağın harflerinden türetilemeyen kelimeler: [yazılışı, kaynaktan aldığı kelime sayısı, ne olduğu]
-// Son beşinin küçük ye'si kendi başına bir sestir; harf olarak yazılmadıkça harekesi yerine konamaz.
-const ELLE = {
-    '68:1 نون': ['نُون', 1], '11:70 فما': ['فَمَا', 1], '30:21 خلقكم': ['خَلَقَكُم', 2],
-    '7:196 ولى': ['وَلِىَّ', 1], '25:49 لنحى': ['لِّنُحِىَ', 1], '27:36 ءاتىن': ['ءَاتَىٰنِ', 1], '46:33 يحى': ['يُحِىَ', 1], '75:40 يحى': ['يُحِىَ', 1],
-};
+const ELLE = { '68:1 نون': ['نُون', 1], '11:70 فما': ['فَمَا', 1], '12:101 وليى': ['وَلِيِّى', 1, 'kucuk-ye-harf'], '27:36 ءاتنى': ['ءَاتَٰنِىَ', 1, 'kucuk-ye-harf'], '30:21 خلقكم': ['خَلَقَكُم', 2] };
 
 const at = (m, x) => m.split(x).join('');
 /**
@@ -66,6 +63,7 @@ function birimler(w) {
 /** Bir birimin olası yazımları: [kaç birim harcar, yazılan birimler, bedeli, yapılan işlem] */
 function yazimlar(us, i) {
     const u = us[i], n = us[i + 1], hemze = u.c === HEMZE || u.c === 'ء', koltuk = u.c === 'ئ' || u.c === 'ؤ';
+    if (!u.c) return [[1, [{ c: 'ي', m: u.m }], 0, 'kucuk-ye-harf']];
     const duz = u.c === 'ئ' && !n ? 'ى' : DUZ[u.c] ?? u.c; // sondaki ye noktasız yazılır, metnin her yerinde olduğu gibi
     const o = [[1, [{ c: duz, m: u.m, koltuk }], 0, u.c === HEMZE ? 'yuzen-sayildi' : koltuk ? 'koltuk-duz' : '']];
     if (hemze) {

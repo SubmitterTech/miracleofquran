@@ -41,8 +41,8 @@ test('mushaf tamdır: 114 sure, 6234 ayet, boşluklar düzgün', () => {
 test('okunuş hiçbir kelimede değişmez, harf boşuna değişmez, aynı kelime aynı yazılır', () => {
     const { sorun, elle } = denetle(kaynak, harekesiz, counts);
     expect(sorun).toEqual([]);
-    // denetimin dışındaki sekiz kelime elle yazıldı
-    expect(elle).toEqual(['7:196 ولى وَلِىَّ', '11:70 فما فَمَا', '25:49 لنحى لِّنُحِىَ', '27:36 ءاتىن ءَاتَىٰنِ', '30:21 خلقكم خَلَقَكُم', '46:33 يحى يُحِىَ', '68:1 نون نُون', '75:40 يحى يُحِىَ'].map((x) => x.normalize('NFC')));
+    // denetimin dışındaki üç kelime elle yazıldı
+    expect(elle).toEqual(['11:70 فما فَمَا', '30:21 خلقكم خَلَقَكُم', '68:1 نون نُون'].map((x) => x.normalize('NFC')));
 });
 
 test('okunuş denetçisi harekesi eksilen ya da kayan kelimeyi geçirmez', () => {

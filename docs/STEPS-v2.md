@@ -186,7 +186,7 @@ After step 12, 76 verses still missed a printed count. Corrections by hand broug
 <>
 * 652 words in all
 
-The letter of a hamza that is not counted is not written, but its vowel stays: on the connecting line, or on the long alif before it. The sukun of a ya or a waw that lost its hamza sign stays too. [`okunus.mjs`](../scripts/okunus.mjs) compares every word but eight, typed by hand, with its source and stops the whole build if a single sound is missing.
+The letter of a hamza that is not counted is not written, but its vowel stays: on the connecting line, or on the long alif before it. The sukun of a ya or a waw that lost its hamza sign stays too. [`okunus.mjs`](../scripts/okunus.mjs) compares every word but three, typed by hand, with its source and stops the whole build if a single sound is missing.
 
 ---
 ---
@@ -422,6 +422,29 @@ Where the numbers show one spelling of a word, the same word is spelled so where
 * 68:19
 
 No printed number asks for this hamza, so it is not written.
+
+---
+---
+
+![7:196](../src/assets/evidence/7-196-we-ii-1913.jpg)
+![12:101](../src/assets/evidence/12-101-arabe-328.jpg)
+![46:33](../src/assets/evidence/46-33-arabe-331.jpg)
+
+26. VELIYYIYE, VELIYYI, LINUHYIYE, YUHYIYE, ATANIYE
+```
+ولى -> وليى
+لنحى -> لنحيى
+يحى -> يحيى
+ءاتىن -> ءاتنى
+```
+* 7:196, 12:101
+* 25:49
+* 46:33, 75:40
+* 27:36
+
+The source shows this ya with a small letter. Without it the word is cut short, and old manuscripts can write it as a letter.
+
+[Paris, Arabe 328 (a), folio 39v, 640–680](https://corpuscoranicum.org/en/manuscripts/13/page/39v) and [49v](https://corpuscoranicum.org/en/manuscripts/13/page/49v), [Berlin, Wetzstein II 1913, folio 64v, 660–710](https://corpuscoranicum.org/en/manuscripts/163/page/64v), [Paris, Arabe 331, folio 37v, 660–700](https://corpuscoranicum.org/en/manuscripts/32/page/37v), [St Petersburg, E-20, folio 34v, 660–800](https://corpuscoranicum.org/en/manuscripts/165/page/34v), [London, Or. 2165, folio 78v, 640–680](https://corpuscoranicum.org/en/manuscripts/12/page/78v)
 
 ---
 ---

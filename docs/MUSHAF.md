@@ -29,7 +29,7 @@ All corrections rest on this and go the same way. The diagram has been in the RE
 3. If there is no example, look at the hamza and write what the number asks for: ا‎, ء or ي.
 4. Write the word so wherever it occurs in the mushaf. With another prefix, case ending or inflection it is still the same word. Where another number shows the other spelling, that place stays apart; in [three places](#the-same-word-the-same-spelling) we left the letters of the source.
 
-The harakat prove the result: whatever happens to a letter, they show that the word is still the same word. A script looks at three rules in every word but the [eight typed by hand](#the-reading-does-not-change). If a single one is broken, it writes no mushaf.
+The harakat prove the result: whatever happens to a letter, they show that the word is still the same word. A script looks at three rules in every word but the [three typed by hand](#the-reading-does-not-change). If a single one is broken, it writes no mushaf.
 
 - **The reading does not change.** The vowel signs of the source stay in their places. Only in the 20 words where a hamza and a long a become one alif does the small upper alif stand for both: ءَا‎ → اٰ. An alif is added or left out only where it has no sound of its own: a hamza, a long a or a silent letter.
 - **No letter changes without a reason.** Either a printed number asks for it, or its support is listed by name.
@@ -252,13 +252,19 @@ One sign stayed next to the harakat: the small upper alif (ٰ). It marks a long 
 | قَٰتَلَ, fought (3:146) | قَتَلَ, killed (4:92) |
 | عَٰلِمَ, Knower (39:46) | عَلِمَ, knew (2:60) |
 
-Simplicity has a price. In 90 words of the source a small letter stood for a letter that is missing from the writing. In most of them this is only length: إِبْرَٰهِـۧمَ‎ (2:124). Ours says اِبْرَٰهِمَ, and the reader supplies the missing sound. In the same way, in 2,163 places the small waw or ya of a pronoun is gone: لَهُۥ‎ → لَهُ. As a rule this pronoun is read long between two vowelled letters.
+Simplicity has a price. In 90 words of the source a small letter stood for a letter that is missing from the writing. In five of them it is a ya with a vowel of its own, in 12:101 it is the ya that means "my". Without it these words would be cut short. Old manuscripts can write it as a letter, and so do we: وَلِـِّۧىَ‎ (7:196) → وَلِيِّىَ. It is the same in 12:101, 25:49, 27:36 and 46:33 ([pictures](evidence.md#the-ya-that-is-a-small-letter-in-the-source)); the word in 75:40 is the word of 46:33. In one, 21:88, it is a nun, explained [below](#the-reading-does-not-change). In the other 83 words the small letter only marks length: إِبْرَٰهِـۧمَ‎ (2:124), يُحْىِۦ‎ (2:258). Ours says اِبْرَٰهِمَ and يُحْىِ, and the reader supplies the length. In the same way, in 2,163 places the small waw or ya of a pronoun is gone: لَهُۥ‎ → لَهُ. As a rule this pronoun is read long between two vowelled letters.
+
+<!-- r7-196 -->
+![7:196](../src/assets/evidence/7-196-we-ii-1913.jpg)
+
+*7:196. The ya is written as a letter: وليى. Corpus Coranicum transcribes the letters as ولٮے. Berlin State Library, Wetzstein II 1913, folio 64v, 660–710. Picture: Staatsbibliothek zu Berlin. [Source](https://corpuscoranicum.org/en/manuscripts/163/page/64v)*
+<!-- /r7-196 -->
 
 The small circle that says "this letter is not read" is gone too. In most places the reading is still clear: the last alif of قَالُوا and the waw of اُولَٰيِكَ are silent. In 28 places, however, the letter under it now looks like a long vowel: ثَمُودَا in 11:68 is read "thamūda", its last alif is silent. These are the verses, with two such words in 12:87: 2:237, 3:144, 6:34, 7:103, 10:75, 10:83, 11:68, 11:97, 12:87, 13:30, 13:31, 18:14, 18:23, 21:34, 23:46, 25:38, 27:21, 27:92, 28:32, 29:38, 30:39, 43:46, 47:4, 47:31, 53:51, 76:4, 76:16. The ya of the ten وَلَاِين is of the same kind. And when a ya or a waw that lost its hamza sign has a vowel of its own, no separate sign shows the hamza: مُوَذِّنٌ‎ (7:44) is read "muʾadhdhin". In 66 more places, 61 of them اَنَا, a small oval (۠) marked an alif that is read only when one stops at the word; it is gone too. These words are read as before, but the harakat alone do not show it.
 
 ## The reading does not change
 
-The vocalised mushaf was not typed by hand. A script ([`esle.mjs`](../scripts/esle.mjs)) moves the harakat of the source text onto our letters. A second script ([`okunus.mjs`](../scripts/okunus.mjs)), which takes nothing from the first, compares every word with its source: the same sounds must stand in the same order with the same vowel signs. 77,367 of the 77,375 words pass this check. The other eight were typed by hand; in five of them (7:196, 25:49, 27:36, 46:33, 75:40) a ya that the source shows with a small letter is still missing.
+The vocalised mushaf was not typed by hand. A script ([`esle.mjs`](../scripts/esle.mjs)) moves the harakat of the source text onto our letters. A second script ([`okunus.mjs`](../scripts/okunus.mjs)), which takes nothing from the first, compares every word with its source: the same sounds must stand in the same order with the same vowel signs. 77,372 of the 77,375 words pass this check. The other three were typed by hand and are listed in [`differences.csv`](../mushaf/differences.csv).
 
 These are the words that are spelled differently from the source and read the same:
 
@@ -271,7 +277,8 @@ These are the words that are spelled differently from the source and read the sa
 | A long a written with the letter alif | 28 | 2:81 | وَأَحَٰطَتْ‎ → وَاَحَاطَتْ |
 | A hamza and a long a, one alif | 20 | 7:127 | وَءَالِهَتَكَ‎ → وَاٰلِهَتَكَ |
 | The hamza is an alif, the ya after it is silent | 10 | 2:145 | وَلَئِنْ‎ → وَلَاِينْ |
-| A long a written with the small alif | 6 | 11:29 | بِطَارِدِ‎ → بِطَٰرِدِ |
+| A long a written with the small alif | 7 | 11:29 | بِطَارِدِ‎ → بِطَٰرِدِ |
+| A ya that is a small letter in the source, written as a letter | 6 | 7:196 | وَلِـِّۧىَ‎ → وَلِيِّىَ |
 | A silent alif before the ya of the hamza | 4 | 2:108 | سُئِلَ‎ → سُايِلَ |
 | The hamza is an alif, not a ya | 3 | 3:120 | سَيِّئَةٌ‎ → سَيِّاَةٌ |
 | Written with a Sin, not a Saad; the small letter of the source says Sin too | 2 | 2:245 | وَيَبْصُۜطُ‎ → وَيَبْسُطُ |
@@ -344,7 +351,9 @@ Here are a few of the words whose spelling rests on manuscripts; [all of them ar
 | [7:69](evidence.md#r7-69) | بَصْۜطَةً | بَسْطَةً | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/181r) 181r, 700–800 |
 | [7:95](evidence.md#r7-95) | ٱلسَّيِّئَةِ | السَّيِّاَةِ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/34v) 34v, 640–680<br>[London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/3r) 3r, 640–680 |
 | [7:101](evidence.md#r7-101) | بِٱلْبَيِّنَٰتِ | بِالْبَيِّنَاتِ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/59v) 59v, 660–710<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/85v) 85v, 700–800 |
+| [7:196](evidence.md#r7-196) | وَلِـِّۧىَ | وَلِيِّىَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/39v) 39v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/64v) 64v, 660–710 ✓ |
 | [11:9](evidence.md#r11-9) | لَيَـُٔوسٌ | لَيَـُوسٌ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/83r) 83r, 660–710 ✓ |
+| [12:101](evidence.md#r12-101) | وَلِىِّۦ | وَلِيِّى | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/49v) 49v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/93v) 93v, 660–710 |
 | [29:10](evidence.md#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
 | [30:58](evidence.md#r30-58) | وَلَئِن | وَلَاِين | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/6r) 6r, 640–700 ✓<br>[Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/61v) 61v, 650–700 ✓ |
 <!-- /zincir -->
@@ -384,7 +393,7 @@ They show that both spellings were in use. Which one stands in which verse is sa
 - **A manuscript without a hamza does not prove that the hamza is not counted.** The oldest manuscripts do not write it, not even in verses where it is counted. The pictures of those verses show that the remaining letters are the old spelling. That the hamza is not counted there is what the number says.
 - **Manuscripts were corrected too.** Where a letter was erased, added or corrected later, we say so under the picture.
 - **We read the manuscript photographs ourselves.** Where the chain has a ✓ our reading agrees with the published transcription; no specialist has looked at the others. If you see a mistake, please write to us.
-- **This is not the Tanzil text.** 2,384 words in 1,760 verses have different letters. In 1,599 words the ya or the waw became plain, 720 floating hamzas moved onto the line, and the rest are words settled one by one. The full list: [`differences.csv`](../mushaf/differences.csv). The vocalised text also lacks the signs named above.
+- **This is not the Tanzil text.** 2,390 words in 1,765 verses have different letters. In 1,599 words the ya or the waw became plain, 720 floating hamzas moved onto the line, and the rest are words settled one by one. The full list: [`differences.csv`](../mushaf/differences.csv). The vocalised text also lacks the signs named above.
 
 ## Check it yourself
 
