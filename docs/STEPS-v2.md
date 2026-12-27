@@ -166,7 +166,7 @@
 ---
 ---
 
-After step 12, 76 verses still missed a printed count. Corrections by hand brought them down to 48, and the last 48 were settled on 26 December 2026. The 81 verses that had to be settled one by one are in [alif-81.md](alif-81.md), with their evidence. Parts of steps 8, 9 and 12 were taken back since: 33:14 and 81:8 have a plain ya, 2:145 has اتيت and 3:121 has تبوى, as in the source. How the hamza is written since then is in [MUSHAF.md](MUSHAF.md#what-is-counted-is-written-what-is-not-counted-is-not). The steps below follow them. In every step but 13, 27, 30 and 31 only the spelling changes; the word is read as before ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). All pictures and their sources are in [evidence.md](evidence.md).
+After step 12, 76 verses still missed a printed count. Corrections by hand brought them down to 48, and the last 48 were settled on 26 December 2026. The 81 verses that had to be settled one by one are in [alif-81.md](alif-81.md), with their evidence. Parts of steps 8, 9 and 12 were taken back since: 33:14 and 81:8 have a plain ya, 2:145 has اتيت and 3:121 has تبوى, as in the source. The YE that steps 6, 7 and 10 gave to a floating hamza is gone too (steps 24 and 34). How the hamza is written since then is in [MUSHAF.md](MUSHAF.md#what-is-counted-is-written-what-is-not-counted-is-not). The steps below follow them. Their left side is the spelling of 26 December, not always that of the source: on that day the hamza had first been written beside its YE or VAV (لئن‎ → لىءن‎, سئل‎ → سىءل‎, سيئة‎ → سيىءة‎, شركاؤكم‎ → شركاوءكم‎, هؤلاء‎ → هوءلاء), and a few words had been corrected in another way (ناتى‎ → ناءتى‎, دعاء‎ → دعوا‎, شاء‎ → شا‎, تامنا‎ → تمنا‎, ختار‎ → ختر‎, تايءسوا‎ → تيءسوا). In every step but 13, 27, 30 and 31 only the spelling changes; the word is read as before ([the method](MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)). All pictures and their sources are in [evidence.md](evidence.md).
 
 ---
 ---
@@ -519,3 +519,278 @@ In these two steps the word itself changes, and we found no old manuscript that 
 
 ---
 ---
+
+The steps below had been taken by 26 December 2026, before step 13, but were not written down until 27 December. Step 32 came first of all, when the source was read in on 8 May 2025; steps 6, 7 and 10 start from it. With them every word whose letters differ from the source has its step, and so does every hamza that has no letter. [A test](../src/utils/mushaf.test.js) checks this, so that no word is left out.
+
+---
+---
+
+32. HEMZE on the line, where the source lets it float
+```
+وبالاخرة -> وبالءاخرة
+يسلونك -> يسءلونك
+شيا -> شيءا
+```
+* 2:4
+* 2:189
+* 2:48
+
+<>
+* 720 words in all, in [differences.csv](../mushaf/differences.csv) under `yuzen-sayildi`
+
+This hamza is a small sign in the source. It is counted as an alif, so it stands on the line as a letter. With this one rule 1,341 of the 1,422 verses match the printed number of alifs ([the rule](MUSHAF.md#one-rule-explains-943-of-the-verses)).
+
+---
+---
+
+33. HEMZE on a YE or a VAV
+```
+يؤمنون -> يومنون
+الملئكة -> المليكة
+```
+* 2:3
+* 2:31
+
+<>
+* 1,599 words in all, in [differences.csv](../mushaf/differences.csv) under `koltuk-duz`; 20 of them only on 27 December (steps 15, 21 and 25)
+
+This hamza is not counted, so it is not written. The YE or the VAV stays, with its vowel ([why](MUSHAF.md#what-is-counted-is-written-what-is-not-counted-is-not)).
+
+---
+---
+
+![2:65](../src/assets/evidence/2-65-doha-3154.jpg)
+![2:123](../src/assets/evidence/2-123-samarkand.jpg)
+![7:165](../src/assets/evidence/7-165-we-ii-1913.jpg)
+![10:49](../src/assets/evidence/10-49-arabe-328.jpg)
+
+34. HEMZE that floats and is not counted: VELSABIYYN, HgASI-IYN, SHEY-A, TES'EMU', BEIYS, TUNEBBIUN, BERIY-UN, YESTE'HgIRUN, LEYEUS, HgATI-IYN, ISTEY-ESU, VEL-EF-IDEH
+```
+والصبءين، والصبءون -> والصبين، والصبون
+خسءين -> خسين
+شيءا -> شيا
+تسءموا -> تسموا
+بءيس -> بيس
+اتنبءون، تنبءونه -> اتنبون، تنبونه
+بريءون -> بريون
+يستءخرون -> يستخرون
+ليءوس، يءوسا، فيءوس -> ليوس، يوسا، فيوس
+الخاطءين، لخطءين، خطءين -> الخاطين، لخطين، خطين
+استيءسوا -> استيسوا
+والافءدة -> والافدة
+```
+* 2:62 <> 5:69, 22:17
+* 2:65
+* 2:123, 31:33
+* 2:282
+* 7:165
+* 10:18, 13:33
+* 10:41
+* 10:49
+* 11:9 <> 17:83, 41:49
+* 12:29, 12:91, 12:97 <> 28:8
+* 12:80
+* 32:9 <> 16:78, 23:78, 67:23
+
+With step 32 each of these hamzas before the `<>` would be one alif more than the printed number allows. So it has no letter here; its vowel stays on the connecting line. The other words of this kind are in steps 22 and 24.
+
+[Doha, HC.MS.03154, folio 4v](https://corpuscoranicum.org/en/manuscripts/1454/page/4v), [Samarkand codex, folio 21r, 700–800](https://corpuscoranicum.org/en/manuscripts/141/page/21r), [Berlin, Wetzstein II 1913, folio 63r, 660–710](https://corpuscoranicum.org/en/manuscripts/163/page/63r), [Paris, Arabe 328 (a), folio 47v, 640–680](https://corpuscoranicum.org/en/manuscripts/13/page/47v)
+
+---
+---
+
+![14:21](../src/assets/evidence/14-21-arabe-331.jpg)
+![29:20](../src/assets/evidence/29-20-ma-vi-165.jpg)
+![11:35](../src/assets/evidence/11-35-we-ii-1913.jpg)
+![11:74](../src/assets/evidence/11-74-we-ii-1913.jpg)
+
+35. SHEY, BERIY, VECAETHU
+```
+شىء -> شى
+برىء -> برى
+وجاءته -> وجاته
+```
+* 14:21, 14:38, 15:19, 29:20, 32:7
+* 10:41, 11:35
+* 11:74
+
+The number does not count the hamza of these words. In the source it stands on the line, not above it.
+
+[Paris, Arabe 331, folio 22v, 660–700](https://corpuscoranicum.org/en/manuscripts/32/page/22v), [Tübingen, Ma VI 165, folio 55v, 650–700](https://corpuscoranicum.org/en/manuscripts/107/page/55v), [Berlin, Wetzstein II 1913, folio 84v, 660–710](https://corpuscoranicum.org/en/manuscripts/163/page/84v), [Berlin, Wetzstein II 1913, folio 86v, 660–710](https://corpuscoranicum.org/en/manuscripts/163/page/86v)
+
+---
+---
+
+![7:127](../src/assets/evidence/7-127-arabe-328.jpg)
+![10:27](../src/assets/evidence/10-27-we-ii-1913.jpg)
+![31:12](../src/assets/evidence/31-12-ma-vi-165.jpg)
+
+36. VEALIHETEK, EL-SEYYIAT, AYEH, EL-AHgIREH, ATEYNA, A-BA-ENA, AYATIH, LE-AYAT, LE-ATEYNA, BI-AYATINA, BI-AYAT
+```
+وءالهتك -> والهتك
+السيءات -> السيات
+ءاية -> اية
+الءاخرة -> الاخرة
+ءاتينا -> اتينا
+ءاباءنا -> اباءنا
+ءايته، لءايت -> ايته، لايت
+لءاتينا -> لاتينا
+بءايتنا -> بايتنا
+بءايت -> بايت
+```
+* 7:127
+* 10:27
+* 12:105
+* 12:109
+* 31:12
+* 31:21
+* 31:31
+* 32:13
+* 32:15
+* 32:22
+
+The hamza and the long alif after it are one letter here, اٰ, because the number asks for one alif less for each of these words.
+
+[Paris, Arabe 328 (a), folio 35r, 640–680](https://corpuscoranicum.org/en/manuscripts/13/page/35r), [Berlin, Wetzstein II 1913, folio 78v, 660–710](https://corpuscoranicum.org/en/manuscripts/163/page/78v), [Tübingen, Ma VI 165, folio 62r, 650–700](https://corpuscoranicum.org/en/manuscripts/107/page/62r)
+
+---
+---
+
+![12:39](../src/assets/evidence/12-39-arabe-343.jpg)
+
+37. VAHID
+```
+الوحد -> الواحد
+وحد -> واحد
+```
+* 12:39 <> 4:171, 18:110, 22:34
+
+[Paris, Arabe 343, folio 94r, 750–900](https://corpuscoranicum.org/en/manuscripts/599/page/94r)
+
+---
+---
+
+![7:131](../src/assets/evidence/7-131-arabe-6430.jpg)
+![6:38](../src/assets/evidence/6-38-arabe-328.jpg)
+
+38. TAIR, TAIRUHUM, TAIRUHU, TAIRUKUM
+```
+طئر -> طاير
+```
+* 7:131 <> 6:38, 17:13, 27:47, 36:19
+
+[Paris, Arabe 6430, folio 71v, 900–1000](https://corpuscoranicum.org/en/manuscripts/783/page/71v), [Paris, Arabe 328 (a), folio 23v, 640–680](https://corpuscoranicum.org/en/manuscripts/13/page/23v)
+
+---
+---
+
+![2:81](../src/assets/evidence/2-81-arabe-6430.jpg)
+![3:87](../src/assets/evidence/3-87-samarkand.jpg)
+![11:62](../src/assets/evidence/11-62-is-1431.jpg)
+![30:53](../src/assets/evidence/30-53-arabe-343.jpg)
+![2:210](../src/assets/evidence/2-210-arabe-331.jpg)
+
+39. VE-EHATAT, VELMELAIKEH, ETENHANA, DzALALETIHIM, BILGhAMAM, VE-EMDEDNAKUM, EL-EVSAN, AYAT
+```
+واحطت -> واحاطت
+والملئكة -> والملايكة
+اتنهىنا -> اتنهانا
+ضللتهم -> ضلالتهم
+بالغمم -> بالغمام
+وامددنكم -> وامددناكم
+الاوثن -> الاوثان
+ءايت -> ءايات
+```
+* 2:81
+* 3:87
+* 11:62
+* 30:53 <> 27:81
+* 25:25, as in 2:210
+* 17:6
+* 22:30
+* 45:8
+
+The first four are asked for by the number of their verse. The other verses are in suras whose alifs are not counted; there the long alif is written as a letter with the same reading.
+
+[Paris, Arabe 6430, folio 5v, 900–1000](https://corpuscoranicum.org/en/manuscripts/783/page/5v), [Samarkand codex, folio 57r, 700–800](https://corpuscoranicum.org/en/manuscripts/141/page/57r), [Dublin, Is 1431, folio 111v, 1000–1001](https://corpuscoranicum.org/en/manuscripts/152/page/111v), [Paris, Arabe 343, folio 155r, 750–900](https://corpuscoranicum.org/en/manuscripts/599/page/155r), [Paris, Arabe 331, folio 6r, 660–700](https://corpuscoranicum.org/en/manuscripts/32/page/6r)
+
+---
+---
+
+![11:29](../src/assets/evidence/11-29-arabe-328c.jpg)
+![13:38](../src/assets/evidence/13-38-arabe-328.jpg)
+![14:18](../src/assets/evidence/14-18-arabe-331.jpg)
+
+40. BITARID, KITAB, KEREMAD
+```
+بطارد -> بطرد
+كتاب -> كتب
+كرماد -> كرمد
+```
+* 11:29 <> 26:114, as in step 474 of the [first attempt](STEPS.md)
+* 13:38
+* 14:18
+
+The number asks for one alif less. The small upper alif shows the long a, the reading stays.
+
+[Paris, Arabe 328 (c), folio 74v, 640–680](https://corpuscoranicum.org/en/manuscripts/158/page/74v), [Paris, Arabe 328 (a), folio 51v, 640–680](https://corpuscoranicum.org/en/manuscripts/13/page/51v), [Paris, Arabe 331, folio 22v, 660–700](https://corpuscoranicum.org/en/manuscripts/32/page/22v)
+
+---
+---
+
+41. E-IZA, E-INNA
+```
+اءذا -> ايذا
+اءنا -> اينا
+```
+* 32:10
+
+The number does not count the hamza of these two words. The source itself writes E-IZA with a YE in 56:47, and E-INNA in 27:67 and 37:36.
+
+---
+---
+
+42. VEYEBSUT
+```
+ويبصط -> ويبسط
+```
+* 2:245
+
+The same root as BASTAT in step 5. The source has a small Sin above the letter, so it is read with a Sin there, too.
+
+---
+---
+
+43. HAREKEH only, in the text with diacritics
+```
+ٱلْمَلَٰٓئِكَةِ -> الْمَلَٰيِكَةِ
+قَالُوا۟ -> قَالُوا
+بِهِۦ -> بِهِ
+أَنَا۠ -> اَنَا
+```
+* 2:31
+* 2:25
+* 2:22
+* 2:258
+
+<>
+* the whole text
+
+The small letters, the madda signs, the small circles over silent letters, the hamza above and below the alif and the wasla sign are gone. The harakat and the small upper alif stay, so that the text can be read. No letter changes ([what stays and why](MUSHAF.md#the-vocalised-text-has-harakat-only)).
+
+---
+---
+
+44. BERAEH
+* 9:128, 9:129
+
+These two are not verses. They stand in the source file and are left out; sura 9 has 127 verses ([why](MUSHAF.md#sura-9-has-127-verses)).
+
+---
+---
+
+Some corrections of the first round were taken back on the same day:
+
+* 7:160, 7:166, 7:193, 14:50: the verse matches its printed number without them
+* 7:127, 12:39, 31:33: another word of the verse gives the number instead (steps 36, 37 and 34)
+* 2:123, 12:80, 12:109, 31:20, 65:9: they strained the meaning ([the path](MUSHAF.md#the-path))

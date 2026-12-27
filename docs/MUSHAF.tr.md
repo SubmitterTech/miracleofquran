@@ -35,6 +35,8 @@ Harekeler bunun sağlamasıdır: harf değişse de kelimenin aynı kelime olduğ
 - **Harf boşuna değişmez.** Değişen harfi ya basılı bir sayı ister ya da dayanağı adıyla yazılıdır.
 - **Aynı kelime aynı yazılır.** Sayının bir ayette gösterdiği yazım, sayının ulaşmadığı ayetlerde ve kelimenin öteki çekimlerinde de kullanılır.
 
+Her değişikliğin, kelimeleri ve ayetleriyle, [STEPS-v2.md](STEPS-v2.md) belgesinde bir adımı vardır. Uzun listeler [`differences.csv`](../mushaf/differences.csv) ve [`joined-words.csv`](../mushaf/joined-words.csv) dosyalarındadır. Kaynaktan farklı yazılan hiçbir kelimenin orada eksik kalmadığını bir test denetler.
+
 ## Elif tartışması çoğunlukla hemze tartışmasıydı
 
 Elif satırda duran uzun bir çizgidir, herkes onu sayar. Hemze (ء) ise yazıya sonradan eklenen bir işarettir, en eski nüshalarda görünmez. Bugünkü mushaflarda üç biçimde yazılır:
@@ -59,7 +61,7 @@ Dosyanın kitapla aynı olduğunu iki yoldan denetledik. Son çözülen 48 ayeti
 2. **8 Mayıs 2025.** Uthmani yazımını koruyan Tanzil metniyle baştan başladık ([adımlar](STEPS-v2.md)). Bugünkü mushafın kaynağı budur. Elle yapılan düzeltmelerle, kitabın harf sayımlarından en az birini tutmayan ayet sayısı önce 76'ya, sonra 48'e indi. [İki lam düzeltmesi](#lam-düzeltmeleri) de bunlardandır.
 3. **26 Aralık 2026.** Tutmayan son 48 ayeti tamamladık. Sayımı tutan ama anlamı zorlayan altı eski düzeltmeyi (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) anlamı koruyan yazıma çevirdik.
 4. **Aynı gün.** Sayımlar oturunca metni sadeleştirdik: sayılmayan hemzeler kalktı, harekeli metinde yalnız harekeler kaldı. Basılı sayımların hiçbiri değişmedi.
-5. **27 Aralık 2026.** 81 ayeti kelime gruplarıyla yeniden taradık, kelimeleri eski nüshaların gösterdiği harflerle yazdık. Bir gün önceki sadeleştirmede 652 kelimenin harekesi eksilmiş ya da kaymıştı, çoğunda cezm düşmüştü: 11:9'daki لَيَـُٔوسٌ‎, لَيُوسٌ olmuştu. Hepsini yerine koyduk ve bir daha olmasın diye [okunuş denetimini](#okunuş-değişmez) yazdık. ["Kul" ile "Kale"nin](#kul-mu-kale-mi) dört yerine baktık, üç ayet düzeldi. [ما ile kurulan sözleri](#bitişik-yazılan-sözler) bitişik yazdık. Resimleri [kaynaklarıyla topladık](kanitlar.tr.md).
+5. **27 Aralık 2026.** 81 ayeti kelime gruplarıyla yeniden taradık, kelimeleri eski nüshaların gösterdiği harflerle yazdık. Bir gün önceki sadeleştirmede 652 kelimenin harekesi eksilmiş ya da kaymıştı, çoğunda cezm düşmüştü: 11:9'daki لَيَـُٔوسٌ‎, لَيُوسٌ olmuştu. Hepsini yerine koyduk ve bir daha olmasın diye [okunuş denetimini](#okunuş-değişmez) yazdık. ["Kul" ile "Kale"nin](#kul-mu-kale-mi) dört yerine baktık, üç ayet düzeldi. [ما ile kurulan sözleri](#bitişik-yazılan-sözler) bitişik yazdık. Resimleri [kaynaklarıyla topladık](kanitlar.tr.md). [İki lam düzeltmesinin](#lam-düzeltmeleri) sebeplerini ve eksik kalmış [adımları](STEPS-v2.md) da yazdık.
 
 Her adım projenin git geçmişinde duruyor.
 

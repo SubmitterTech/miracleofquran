@@ -5,7 +5,7 @@ import path from 'path';
 import harekeli from '../assets/quranwithdiacritics.json';
 import harekesiz from '../assets/quran.json';
 import counts from '../assets/counts.json';
-import { countOf, valueOf } from './letters';
+import { countOf, toPlain, valueOf } from './letters';
 import { esle } from '../../scripts/esle.mjs';
 import { denetle } from '../../scripts/koru.mjs';
 import { okunusAyni } from '../../scripts/okunus.mjs';
@@ -200,6 +200,30 @@ test('lam yalnız 11:70 ve 30:21’de kaynaktan bir eksiktir, ikisini de basıl�
     const kalan = (metin) => metin.split(' ').flatMap((w) => [...w].flatMap((h, i) => (h === 'ل' ? [w.slice(0, i) + w.slice(i + 1)] : []))).filter((w) => var_.has(w));
     expect(kalan(harekesiz[11][70].replace('فمارءا', 'فلما رءا'))).toEqual(['فما', 'ايه', 'اى']);
     expect(kalan(harekesiz[30][21].replace('خلقكم', 'خلق لكم'))).toEqual(['كم', 'ايها', 'ءايت', 'قوم']);
+});
+
+test('kaynaktan farklı yazılan her kelimenin ve harfi yazılmayan her hemzenin docs/STEPS-v2.md’de bir adımı vardır', () => {
+    const adimlar = fs.readFileSync(yol('docs', 'STEPS-v2.md'), 'utf8').replaceAll('\u200E', '').split(/^(?=\d+\. )/m).slice(1).map((p) => p.split(/^---$/m)[0]).map((p) => ({
+        no: Number(p.match(/^\d+/)[0]),
+        yazilan: [...p.matchAll(/-> (.+)/g)].flatMap((m) => m[1].split(/[،\s]+/)).map(toPlain).filter((w) => w.length > 1),
+        yerler: new Set(p.split('\n').filter((l) => l.startsWith('* ')).flatMap((l) => l.match(/\d+:\d+/g) ?? [])),
+        metin: p,
+    }));
+    expect(adimlar.map((a) => a.no)).toEqual(adimlar.map((_, i) => i)); // 0'dan başlar, sıra atlamaz
+    // 13. adım yalnız harekeleri yerine koyar, harf değişikliğinin adımı sayılmaz
+    const adimsiz = (l) => l.filter(([yer, kelime]) => !adimlar.some((a) => a.no !== 13 && a.yerler.has(yer) && a.yazilan.some((w) => toPlain(kelime).includes(w)))).map((x) => x.join(' '));
+    const satirlar = oku('differences.csv').trim().split('\n').slice(1).map((x) => x.split(',')).map(([s, v, , , bizde, , , , ne]) => [`${s}:${v}`, bizde, ne.trim().split(' ')]);
+    // iki genel kuralın dışında kalan her kelime tek tek
+    expect(adimsiz(satirlar.filter(([, , ne]) => ne.some((n) => !['koltuk-duz', 'yuzen-sayildi', 'bitisik'].includes(n))))).toEqual([]);
+    // harfi yazılmayan hemze (harekesi çizginin ya da uzun elifin üstünde) ve uzun elifle tek harf olan hemze
+    const harfsiz = duz(harekeli).map((x) => x.normalize('NFC').split('|')).flatMap(([s, v, t]) => t.split(' ').filter((w) => w.includes('\u0640') || w.includes('\u0627\u0670') || /(?<!^[يه])\u0670\u0627[\u064B-\u0650]/.test(w.replace(/^([يه])\u064E/, '$1'))).map((w) => [`${s}:${v}`, w]));
+    expect(harfsiz.length).toBeGreaterThan(60);
+    expect(adimsiz(harfsiz)).toEqual([]);
+    // genel kuralların ve bitişik sözlerin sayısı
+    const say = (tur) => satirlar.filter(([, , ne]) => ne.includes(tur)).length.toLocaleString('en');
+    expect(adimlar[32].metin).toContain(`* ${say('yuzen-sayildi')} words in all`);
+    expect(adimlar[33].metin).toContain(`* ${say('koltuk-duz')} words in all`);
+    expect(adimlar[29].metin).toContain(`* ${(oku('joined-words.csv').trim().split('\n').length - 1).toLocaleString('en')} places in all`);
 });
 
 test('belgedeki sayılar ve tablolar veriyle aynıdır', () => {

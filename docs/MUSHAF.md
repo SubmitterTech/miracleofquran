@@ -35,6 +35,8 @@ The harakat prove the result: whatever happens to a letter, they show that the w
 - **No letter changes without a reason.** Either a printed number asks for it, or its support is listed by name.
 - **The same word is spelled the same.** A spelling that the number shows in one verse is also used in verses the numbers never reach, and in the other forms of the word.
 
+Every change has its step in [STEPS-v2.md](STEPS-v2.md), with its words and verses; the long lists are in [`differences.csv`](../mushaf/differences.csv) and [`joined-words.csv`](../mushaf/joined-words.csv). A test checks that no word that differs from the source is missing there.
+
 ## The alif dispute was mostly a hamza dispute
 
 An alif is a long stroke standing on the line, and everyone counts it. The hamza (ء) is a sign added to the script later; the oldest manuscripts do not show it. Today's mushafs write it in three ways:
@@ -59,7 +61,7 @@ We checked the file against the book in two ways. We read the numbers of the las
 2. **8 May 2025.** We restarted from the Tanzil text, which keeps the Uthmani spelling ([steps](STEPS-v2.md)). It is the source of today's mushaf. Corrections made by hand brought the number of verses that missed one of the book's letter counts down to 76, and then to 48. [Two corrections of the lam](#two-corrections-of-the-lam) are among them.
 3. **26 December 2026.** We settled the last 48 verses that did not match. We also replaced six older edits that fitted the count but strained the meaning (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) with spellings that keep the meaning.
 4. **The same day.** Once the counts were settled we simplified the text: the uncounted hamzas went, and only the harakat stayed in the vocalised text. None of the printed counts changed.
-5. **27 December 2026.** We went through the 81 verses again, this time by groups of words, and wrote the words with the letters old manuscripts show. The day before, while the text was simplified, 652 words had lost or misplaced a vowel sign, most of them a sukun: لَيَـُٔوسٌ‎ (11:9) had become لَيُوسٌ. We put all of them back and wrote a [check of the reading](#the-reading-does-not-change) so that it cannot happen again. We looked up the four places of ["qul" and "qāla"](#qul-or-qāla), and three verses were corrected. We joined [the phrases with ما](#phrases-written-as-one-word). The pictures are collected [with their sources](evidence.md).
+5. **27 December 2026.** We went through the 81 verses again, this time by groups of words, and wrote the words with the letters old manuscripts show. The day before, while the text was simplified, 652 words had lost or misplaced a vowel sign, most of them a sukun: لَيَـُٔوسٌ‎ (11:9) had become لَيُوسٌ. We put all of them back and wrote a [check of the reading](#the-reading-does-not-change) so that it cannot happen again. We looked up the four places of ["qul" and "qāla"](#qul-or-qāla), and three verses were corrected. We joined [the phrases with ما](#phrases-written-as-one-word). The pictures are collected [with their sources](evidence.md). We also wrote down the reasons for the [two corrections of the lam](#two-corrections-of-the-lam) and the [steps](STEPS-v2.md) that had been missing.
 
 Every step is in the project's git history.
 
