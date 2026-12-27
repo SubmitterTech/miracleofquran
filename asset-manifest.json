@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/miracleofquran/static/css/main.11609625.css",
-    "main.js": "/miracleofquran/static/js/main.bbd3e74a.js",
+    "main.js": "/miracleofquran/static/js/main.1d9b552f.js",
     "static/js/453.7c4ce6d8.chunk.js": "/miracleofquran/static/js/453.7c4ce6d8.chunk.js",
     "static/media/Hafs.ttf": "/miracleofquran/static/media/Hafs.5fda79c6303c2c549904.ttf",
     "index.html": "/miracleofquran/index.html",
     "main.11609625.css.map": "/miracleofquran/static/css/main.11609625.css.map",
-    "main.bbd3e74a.js.map": "/miracleofquran/static/js/main.bbd3e74a.js.map",
+    "main.1d9b552f.js.map": "/miracleofquran/static/js/main.1d9b552f.js.map",
     "453.7c4ce6d8.chunk.js.map": "/miracleofquran/static/js/453.7c4ce6d8.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.11609625.css",
-    "static/js/main.bbd3e74a.js"
+    "static/js/main.1d9b552f.js"
   ]
 }
