@@ -15,12 +15,18 @@ export const okuJson = (p) => JSON.parse(oku(p));
  */
 export const EKLEME = ['9:128', '9:129'];
 
+/**
+ * Kaynak dosya bu iki sureyi التوبة ve الإسراء diye adlandırır. Doğru adları Berâeh ve Benî İsrail'dir (src/utils/sureler.js);
+ * ikisi de surenin kendi sözüdür (9:1, 17:2) ve metindeki gibi yazılır.
+ */
+const DOGRU_AD = { 9: 'براءة', 17: 'بنى اسرءيل' };
+
 /** Çıkış metni: Tanzil Uthmani, iki ekleme olmadan. Döner: { metin: {sure: {ayet: metin}}, adlar: {sure: ad} } */
 export function kaynakMetin() {
     const metin = {}, adlar = {};
     let s = 0;
     for (const m of oku('src/assets/quran-uthmani.xml').matchAll(/<sura index="(\d+)" name="([^"]*)"|<aya index="(\d+)" text="([^"]*)"/g)) {
-        if (m[1]) { s = m[1]; adlar[s] = m[2]; metin[s] = {}; } else if (!EKLEME.includes(`${s}:${m[3]}`)) metin[s][m[3]] = m[4];
+        if (m[1]) { s = m[1]; adlar[s] = DOGRU_AD[s] ?? m[2]; metin[s] = {}; } else if (!EKLEME.includes(`${s}:${m[3]}`)) metin[s][m[3]] = m[4];
     }
     return { metin, adlar };
 }
