@@ -1,5 +1,5 @@
 // Mushafı herkesin kullanabileceği biçimlerde mushaf/ klasörüne yazar.
-//   npm run mushaf          JSON, CSV, TXT, XML, SQLite, Excel, EPUB, fark listesi, özetler
+//   npm run mushaf          JSON, CSV, TXT, XML, SQLite, Excel, EPUB, fark ve bitişik söz listeleri, özetler
 //   npm run mushaf -- --pdf     ayrıca PDF (Chrome gerekir; yolu CHROME değişkeniyle verilebilir)
 //   npm run mushaf -- --renkli  ayrıca her harfi kendi renginde PDF
 import { execFileSync } from 'node:child_process';
@@ -114,6 +114,12 @@ for (const [s, v, t] of ayetler(METIN.plain)) for (const f of esle(`${s}:${v}`, 
     if (harfleri(f.kaynak) !== f.bizim || f.islem.some((i) => i === 'okunus' || i === 'elle')) farklar.push([s, v, f.no, f.kaynak, f.bizim, f.yazi, countOf(f.kaynak, 'ا'), countOf(f.bizim, 'ا'), f.islem.join(' ')]);
 }
 yaz('differences.csv', csv(farklar));
+
+// ---- Kaynakta iki, burada tek kelime olan ma sözleri ----
+
+const bitisik = [['sura', 'verse', 'word', 'source', 'ours', 'ours_with_diacritics']];
+for (const [s, v, t] of ayetler(METIN.plain)) for (const f of esle(`${s}:${v}`, kaynak[s][v], t).satirlar) if (f.islem[0] === 'bitisik') bitisik.push([s, v, f.no, f.kaynak, f.bizim, f.yazi]);
+yaz('joined-words.csv', csv(bitisik));
 
 // ---- Özetler: inen dosyanın bozulmadığını gösterir ----
 

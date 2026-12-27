@@ -42,7 +42,7 @@ test('okunuş hiçbir kelimede değişmez, harf boşuna değişmez, aynı kelime
     const { sorun, elle } = denetle(kaynak, harekesiz, counts);
     expect(sorun).toEqual([]);
     // denetimin dışındaki beş kelime elle yazıldı
-    expect(elle).toEqual(['11:70 فما فَمَا', '21:112 قل قُل', '21:112 رب رَّبِّ', '30:21 خلقكم خَلَقَكُم', '68:1 نون نُون'].map((x) => x.normalize('NFC')));
+    expect(elle).toEqual(['11:70 فمارءا فَمَارَءَا', '21:112 قل قُل', '21:112 رب رَّبِّ', '30:21 خلقكم خَلَقَكُم', '68:1 نون نُون'].map((x) => x.normalize('NFC')));
 });
 
 test('okunuş denetçisi harekesi eksilen ya da kayan kelimeyi geçirmez', () => {
@@ -143,6 +143,27 @@ test('“Kul” (de ki) ile “Kalu” (dediler) eşit sayıda geçer; “Kale�
     expect(kelimeler(harekesiz).filter(([, k]) => /^([وفل]?|[وف]?[بكل]?ما|[وف]?(مما|عما|فيما))قالوا$/.test(k))).toHaveLength(332);
     expect(kelimeler(harekeli).filter(([, k]) => /^(وَ|فَ)?قَٰلَ$/.test(k))).toEqual([['43:24', 'قَٰلَ']]);
     expect(kelimeler(harekesiz).filter(([, k]) => /^([وف]?|[وف]?[بكل]?ما|[وف]?(مما|عما|فيما))قال$/.test(k))).toHaveLength(526);
+});
+
+test('kelimeler yazıldıkları gibi sayılınca basılı kelime sayıları çıkar', () => {
+    const say = (s, bas, son) => Object.keys(harekesiz[s]).filter((v) => v >= bas && v <= son).reduce((n, v) => n + harekesiz[s][v].split(' ').length, 0);
+    // ilk, ikinci, üçüncü ve son vahiy; 27. surenin iki Besmelesi arası
+    expect([say(96, 1, 5), say(68, 1, 9), say(73, 1, 10), say(110, 1, 3), say(27, 1, 29)]).toEqual([19, 38, 57, 19, 19 * 18]);
+});
+
+test('ما fiille, لم ile ve şahıs zamiriyle her yerde bitişiktir; ayrı kaldığı yerde ardından isim ya da edat gelir', () => {
+    const liste = oku('joined-words.csv').trimEnd().split('\n').slice(1).map((x) => x.split(','));
+    expect(liste).toHaveLength(1861);
+    liste.forEach(([s, v, no, eski, bizim, sesli]) => {
+        expect([s, v, harekesiz[s][v].split(' ')[no - 1], harekeli[s][v].split(' ')[no - 1]]).toEqual([s, v, bizim, sesli]);
+        expect(eski.split(' ')).toHaveLength(2);
+    });
+    // harekeli metinde aranır: لَمَّا (olunca) başka bir kelimedir. ONCEKI: ما kendinden önceki söze ait
+    const MA = /^(وَ|فَ|اَفَ)?(مَّ?ا|بِمَا|كَمَا|لِّ?مَا|لَمَا|مِّ?مَّا|عَمَّا|فِيمَا)$/, ONCEKI = /^(اَيْنَ|وَ?حَيْثُ|[وف]?َ?اِذَا|اَءِذَا|كُلَّ|اَيًّا|وَاِن)$/, ayri = {};
+    duz(harekeli).forEach((x) => { const [s, v, t] = x.normalize('NFC').split('|'), w = t.split(' '); w.forEach((k, i) => { if (MA.test(k) && !ONCEKI.test(w[i - 1])) (ayri[harekesiz[s][v].split(' ')[i + 1]] ??= []).push(`${s}:${v}`); }); });
+    const fiil = /^(ي|ت|ن|س)?(كان|كون|قول|قال|جاء|شاء|علم|عمل|فعل|كسب|انزل|اوح|رزق|ترك|خلق|جعل|انفق|ارسل)/, zamir = ['لم', 'انا', 'انت', 'انتم', 'هو', 'هى', 'هيه', 'هم', 'هن', 'نحن', 'ليس'];
+    expect(Object.keys(ayri).filter((k) => zamir.includes(k) || (fiil.test(k) && !['علمى', 'خلقكم'].includes(k)))).toEqual([]);
+    expect(Object.values(ayri).flat()).toHaveLength(467);
 });
 
 test('her kanıt resminin dosyası, künyesi ve kaynağı vardır; gösterdiği harfler mushaftakilerdir', () => {

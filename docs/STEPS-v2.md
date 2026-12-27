@@ -474,3 +474,19 @@ The source shows this ya with a small letter. Without it the word is cut short, 
 
 ---
 ---
+
+29. MA with the verb, the LEM or the personal pronoun after it, with all its prefixes
+```
+ما ... -> ما...
+وما ... -> وما...
+بما ... -> بما...
+```
+* 27:22, 27:25
+
+<>
+* 1,861 places in all, listed in [joined-words.csv](../mushaf/joined-words.csv)
+
+Only the gap closes, no letter changes. The rule and the places where the gap stays are in [MUSHAF.md](MUSHAF.md#phrases-written-as-one-word).
+
+---
+---

@@ -14,7 +14,7 @@ Three manuscripts need a word. The pictures of the Samarkand codex are from the 
 | [2:31](#r2-31) | أَنۢبِـُٔونِى | اَنبِـُونِى | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/4v) 4v, 700–800 ✓ |
 | [2:65](#r2-65) | خَٰسِـِٔينَ | خَٰسِـِينَ | [Doha, HC.MS.03154](https://corpuscoranicum.org/en/manuscripts/1454/page/4v) 4v ✓ |
 | [2:81](#r2-81) | وَأَحَٰطَتْ | وَاَحَاطَتْ | [Paris, Arabe 6430](https://corpuscoranicum.org/en/manuscripts/783/page/5v) 5v, 900–1000<br>[Doha, HC.MS.03154](https://corpuscoranicum.org/en/manuscripts/1454/page/5v) 5v ✓ |
-| [2:108](#r2-108) | سُئِلَ | سُايِلَ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/18r) 18r, 700–800 ✓ |
+| [2:108](#r2-108) | كَمَا سُئِلَ | كَمَاسُايِلَ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/18r) 18r, 700–800 ✓ |
 | [2:123](#r2-123) | شَيْـًٔا | شَيْـًا | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/21r) 21r, 700–800 ✓ |
 | [2:210](#r2-210) | ٱلْغَمَامِ | الْغَمَامِ | [Paris, Arabe 331](https://corpuscoranicum.org/en/manuscripts/32/page/6r) 6r, 660–700 ✓ |
 | [2:282](#r2-282) | تَسْـَٔمُوٓا۟ | تَسْـَمُوا | [Copenhagen, David 86/2003](https://corpuscoranicum.org/en/manuscripts/142/page/1r) 1r ✓ |
@@ -34,7 +34,7 @@ Three manuscripts need a word. The pictures of the Samarkand codex are from the 
 | [7:97](#r7-97) | بَيَٰتًا | بَيَاتًا | [Paris, Arabe 343](https://corpuscoranicum.org/en/manuscripts/599/page/64r) 64r, 750–900<br>[Berlin, Wetzstein II 1956](https://corpuscoranicum.org/en/manuscripts/444/page/20r) 20r, 900–1000<br>[Paris, Arabe 6430](https://corpuscoranicum.org/en/manuscripts/783/page/85r) 85r, 900–1000 |
 | [7:101](#r7-101) | بِٱلْبَيِّنَٰتِ | بِالْبَيِّنَاتِ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/59v) 59v, 660–710<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/85v) 85v, 700–800 |
 | [7:127](#r7-127) | وَءَالِهَتَكَ | وَاٰلِهَتَكَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/35r) 35r, 640–680 ✓ |
-| [7:129](#r7-129) | جِئْتَنَا | جِايْتَنَا | [Sanaa, DAM 01-25.1](https://corpuscoranicum.org/en/manuscripts/116/page/6r) 6r, about 700 ✓ |
+| [7:129](#r7-129) | مَا جِئْتَنَا | مَاجِايْتَنَا | [Sanaa, DAM 01-25.1](https://corpuscoranicum.org/en/manuscripts/116/page/6r) 6r, about 700 ✓ |
 | [7:131](#r7-131) | طَٰٓئِرُهُمْ | طَايِرُهُمْ | [Paris, Arabe 6430](https://corpuscoranicum.org/en/manuscripts/783/page/71v) 71v, 900–1000 |
 | [7:165](#r7-165) | بَـِٔيسٍۭ | بَـِيسٍ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/63r) 63r, 660–710 ✓ |
 | [7:196](#r7-196) | وَلِـِّۧىَ | وَلِيِّىَ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/39v) 39v, 640–680 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/64v) 64v, 660–710 ✓ |
@@ -48,7 +48,7 @@ Three manuscripts need a word. The pictures of the Samarkand codex are from the 
 | [11:35](#r11-35) | بَرِىٓءٌ | بَرِيـٌ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/84v) 84v, 660–710 ✓ |
 | [11:62](#r11-62) | أَتَنْهَىٰنَآ | اَتَنْهَانَا | [Dublin, Is 1431](https://corpuscoranicum.org/en/manuscripts/152/page/111v) 111v, 1000–1001 |
 | [11:74](#r11-74) | وَجَآءَتْهُ | وَجَٰاَتْهُ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/86v) 86v, 660–710 ✓ |
-| [11:107, 11:108](#r11-107) | دَامَتِ | دَٰمَتِ | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/23r) 23r, 640–680 ✓ |
+| [11:107, 11:108](#r11-107) | مَا دَامَتِ | مَادَٰمَتِ | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/23r) 23r, 640–680 ✓ |
 | [12:11](#r12-11) | يَٰٓأَبَانَا | يَٰاَبَٰنَا | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/24r) 24r, 640–680 ✓ |
 | [12:29](#r12-29) | ٱلْخَاطِـِٔينَ | الْخَاطِـِينَ | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/24v) 24v, 640–680 ✓ |
 | [12:39](#r12-39) | ٱلْوَٰحِدُ | الْوَاحِدُ | [Paris, Arabe 343](https://corpuscoranicum.org/en/manuscripts/599/page/94r) 94r, 750–900<br>[Paris, Arabe 6430](https://corpuscoranicum.org/en/manuscripts/783/page/119v) 119v, 900–1000 |
@@ -77,7 +77,7 @@ Three manuscripts need a word. The pictures of the Samarkand codex are from the 
 | [22:17](#r22-17) | وَٱلصَّٰبِـِٔينَ | وَالصَّٰبِـِينَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/25r) 25r, 650–700 ✓ |
 | [23:112, 23:114](#r23-112) | قَٰلَ | قَالَ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/32v) 32v, 650–700 ✓<br>[Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/132v) 132v, 660–710<br>[Paris, Arabe 6140 (g)](https://corpuscoranicum.org/en/manuscripts/780/page/36r) 36r, 700–900 ✓<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/160r) 160r, 700–800<br>[Paris, Arabe 399](https://corpuscoranicum.org/en/manuscripts/337/page/206r) 206r, 750–900 |
 | [25:49](#r25-49) | لِّنُحْـِۧىَ | لِّنُحْيِىَ | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/71v) 71v, 640–680 ✓<br>[St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/34v) 34v, 660–800 ✓ |
-| [27:36](#r27-36) | ءَاتَىٰنِۦَ | ءَاتَٰنِىَ | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/78v) 78v, 640–680 ✓ |
+| [27:36](#r27-36) | فَمَآ ءَاتَىٰنِۦَ | فَمَاءَاتَٰنِىَ | [London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/78v) 78v, 640–680 ✓ |
 | [29:10](#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
 | [29:20](#r29-20) | شَىْءٍ | شَيْـٍ | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55v) 55v, 650–700 ✓ |
 | [29:23](#r29-23) | بِـَٔايَٰتِ<br>يَئِسُوا۟ | بِءَايَاتِ<br>يَيِسُوا | بءايات: [St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/43r) 43r, 660–800 ✓<br>[Paris, Arabe 6430](https://corpuscoranicum.org/en/manuscripts/783/page/178v) 178v, 900–1000 |
@@ -195,7 +195,7 @@ A hamza that today's printings put on a ya or a waw becomes an alif here when th
 <!-- hemze-elif -->
 <a id="r2-108"></a>
 
-### ‎2:108, سُايِلَ
+### ‎2:108, كَمَاسُايِلَ
 
 ![2:108: 1905 facsimile of the Samarkand codex, Berlin State Library, gr.2" Zu 5956, folio 18r, 700–800. Picture: Staatsbibliothek zu Berlin](../src/assets/evidence/2-108-samarkand.jpg)
 
@@ -245,7 +245,7 @@ For comparison: the same manuscript, the same word. In 13:6 this alif is absent:
 
 <a id="r7-129"></a>
 
-### ‎7:129, جِايْتَنَا
+### ‎7:129, مَاجِايْتَنَا
 
 ![7:129: House of Manuscripts, Sanaa, DAM 01-25.1, folio 6r, about 700. Transcription: Corpus Coranicum](../src/assets/evidence/7-129-dam-01-25.jpg)
 
@@ -565,7 +565,7 @@ The ya is written as a letter: لنحيى.<br><sub>British Library, London, Or. 
 
 <a id="r27-36"></a>
 
-### ‎27:36, ءَاتَٰنِىَ
+### ‎27:36, فَمَاءَاتَٰنِىَ
 
 ![27:36: British Library, London, Or. 2165, folio 78v, 640–680. Transcription: Corpus Coranicum](../src/assets/evidence/27-36-or-2165.jpg)
 
@@ -993,7 +993,7 @@ The long alif is not written as a letter: بطرد. Corpus Coranicum transcribes
 
 <a id="r11-107"></a><a id="r11-108"></a>
 
-### 11:107 and 11:108, دَٰمَتِ، دَامَتِ
+### 11:107 and 11:108, مَادَٰمَتِ، مَادَامَتِ
 
 ![11:107 and 11:108: British Library, London, Or. 2165, folio 23r, 640–680. Transcription: Corpus Coranicum](../src/assets/evidence/11-107-or-2165.jpg)
 

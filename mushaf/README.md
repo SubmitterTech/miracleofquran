@@ -16,6 +16,7 @@
 | quran-diacritics [.json](quran-diacritics.json) [.csv](quran-diacritics.csv) [.txt](quran-diacritics.txt) [.xml](quran-diacritics.xml) | With diacritics · Harekeli |
 | quran-plain [.json](quran-plain.json) [.csv](quran-plain.csv) [.txt](quran-plain.txt) [.xml](quran-plain.xml) | Without diacritics · Harekesiz |
 | [differences.csv](differences.csv) | Every word that is written or read differently from the source text · Kaynak metinden farklı yazılan ya da okunan bütün kelimeler |
+| [joined-words.csv](joined-words.csv) | The 1,861 phrases with ما that are written as one word · Bitişik yazılan 1861 ما sözü |
 | [SHA256SUMS](SHA256SUMS) | To check that a download is intact · İnen dosya bozulmamış mı diye bakmak için |
 
 All files hold the same 114 suras and 6,234 verses. Both texts have the same letters and the same words. Sura 9 has 127 verses: 9:128 and 9:129, which stand in the Tanzil text, are not verses and are not here ([why](../docs/MUSHAF.md#sura-9-has-127-verses)).

@@ -29,7 +29,7 @@ Of the 81 verses that had to be settled one by one, 77 can be shown in an old ma
 | Verse | Source text | This mushaf | Manuscripts, folio, date |
 |---|---|---|---|
 | [2:31](docs/evidence.md#r2-31) | أَنۢبِـُٔونِى | اَنبِـُونِى | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/4v) 4v, 700–800 ✓ |
-| [2:108](docs/evidence.md#r2-108) | سُئِلَ | سُايِلَ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/18r) 18r, 700–800 ✓ |
+| [2:108](docs/evidence.md#r2-108) | كَمَا سُئِلَ | كَمَاسُايِلَ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/18r) 18r, 700–800 ✓ |
 | [3:49](docs/evidence.md#r3-49) | إِسْرَٰٓءِيلَ<br>جِئْتُكُم | اِسْرَاءِيلَ<br>جِايْتُكُم | جايتكم: [Tashkent, 11604](https://corpuscoranicum.org/en/manuscripts/547/page/1v) 1v, 660–800 ✓<br>اسراءيل: [Paris, Arabe 337 (b)](https://corpuscoranicum.org/en/manuscripts/559/page/9r) 9r, 700–850<br>اسراءيل: [Paris, Arabe 339](https://corpuscoranicum.org/en/manuscripts/41/page/14v) 14v, 700–900<br>اسراءيل: [Doha, HC.MS.03184](https://corpuscoranicum.org/en/manuscripts/1334/page/1r) 1r, 750–900 ✓ |
 | [3:66](docs/evidence.md#r3-66) | حَٰجَجْتُمْ | حَاجَجْتُمْ | [Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/32v) 32v, 700–800<br>[Dublin, Is 1431](https://corpuscoranicum.org/en/manuscripts/152/page/35r) 35r, 1000–1001 |
 | [3:87](docs/evidence.md#r3-87) | وَٱلْمَلَٰٓئِكَةِ | وَالْمَلَايِكَةِ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/57r) 57r, 700–800 ✓ |

@@ -59,7 +59,7 @@ Dosyanın kitapla aynı olduğunu iki yoldan denetledik. Son çözülen 48 ayeti
 2. **8 Mayıs 2025.** Uthmani yazımını koruyan Tanzil metniyle baştan başladık ([adımlar](STEPS-v2.md)). Bugünkü mushafın kaynağı budur. Elle yapılan düzeltmelerle, kitabın harf sayımlarından en az birini tutmayan ayet sayısı önce 76'ya, sonra 48'e indi.
 3. **26 Aralık 2026.** Tutmayan son 48 ayeti tamamladık. Sayımı tutan ama anlamı zorlayan altı eski düzeltmeyi (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) anlamı koruyan yazıma çevirdik.
 4. **Aynı gün.** Sayımlar oturunca metni sadeleştirdik: sayılmayan hemzeler kalktı, harekeli metinde yalnız harekeler kaldı. Basılı sayımların hiçbiri değişmedi.
-5. **27 Aralık 2026.** 81 ayeti kelime gruplarıyla yeniden taradık, kelimeleri eski nüshaların gösterdiği harflerle yazdık. Bir gün önceki sadeleştirmede 652 kelimenin harekesi eksilmiş ya da kaymıştı, çoğunda cezm düşmüştü: 11:9'daki لَيَـُٔوسٌ‎, لَيُوسٌ olmuştu. Hepsini yerine koyduk ve bir daha olmasın diye [okunuş denetimini](#okunuş-değişmez) yazdık. ["Kul" ile "Kale"nin](#kul-mu-kale-mi) dört yerine baktık, üç ayet düzeldi. Resimleri [kaynaklarıyla topladık](kanitlar.tr.md).
+5. **27 Aralık 2026.** 81 ayeti kelime gruplarıyla yeniden taradık, kelimeleri eski nüshaların gösterdiği harflerle yazdık. Bir gün önceki sadeleştirmede 652 kelimenin harekesi eksilmiş ya da kaymıştı, çoğunda cezm düşmüştü: 11:9'daki لَيَـُٔوسٌ‎, لَيُوسٌ olmuştu. Hepsini yerine koyduk ve bir daha olmasın diye [okunuş denetimini](#okunuş-değişmez) yazdık. ["Kul" ile "Kale"nin](#kul-mu-kale-mi) dört yerine baktık, üç ayet düzeldi. [ما ile kurulan sözleri](#bitişik-yazılan-sözler) bitişik yazdık. Resimleri [kaynaklarıyla topladık](kanitlar.tr.md).
 
 Her adım projenin git geçmişinde duruyor.
 
@@ -122,13 +122,13 @@ Bu ayetleri tek başlarına değil, kelime gruplarıyla çözdük. Aynı kelime 
 | شىء, “şey” | شَيْـًا، شَيْـٍ | 2:123, 14:21, 14:38, 15:19, 29:20, 31:33, 32:7 |
 | ءاية, “âyet, kanıt” | اٰيَةٍ، بِءَايَاتِ، اٰيَٰتِهِ، لَاٰيَٰتٍ، بِاٰيَٰتِنَا، بِاٰيَٰتِ | 12:105, 29:23, 31:31, 31:32, 32:15, 32:22 |
 | يئس, “ümit kesmek” | لَيَـُوسٌ، اسْتَيْـَسُوا، تَايْـَسُوا، يَايْـَسُ، يَايْـَسِ | 11:9, 12:80, 12:87, 13:31 |
-| جاء, “gelmek” | جِايْتُكُم، جِايْتَنَا، وَجَٰاَتْهُ | 3:49, 7:129, 11:53, 11:74 |
+| جاء, “gelmek” | جِايْتُكُم، مَاجِايْتَنَا، وَجَٰاَتْهُ | 3:49, 7:129, 11:53, 11:74 |
 | سيئة, “kötülük” | سَيِّاَةٌ، السَّيِّاَةِ، السَّيِّاٰتِ | 3:120, 7:95, 7:131, 10:27 |
 | خاطئ, “hata eden” | الْخَاطِـِينَ، لَخَٰطِـِينَ، خَٰطِـِينَ | 12:29, 12:91, 12:97 |
 | نبأ, “haber vermek” | اَنبِـُونِى، اَتُنَبِّـُونَ، تُنَبِّـُونَهُ | 2:31, 10:18, 13:33 |
 | أتى, “gelmek, vermek” | نَاْاتِى، اٰتَيْنَا، لَاٰتَيْنَا | 13:41, 31:12, 32:13 |
 | كتاب, “kitap” | الْكِتَابِ، الْكِتَابَ، كِتَٰبٌ | 3:69, 3:187, 13:38 |
-| سأل, “sormak” | سُايِلَ، وَسْـَلِ | 2:108, 12:82 |
+| سأل, “sormak” | كَمَاسُايِلَ، وَسْـَلِ | 2:108, 12:82 |
 | برىء, “uzak” | بَرِيـُونَ، بَرِيـٌ | 10:41, 11:35 |
 | مءاب, “dönülecek yer” | مَاٰبٍ، مَاٰبِ | 13:29, 13:36 |
 | أفئدة, “gönüller” | اَفْـِدَةً، وَالْاَفْـِدَةَ | 14:37, 32:9 |
@@ -244,7 +244,7 @@ Hemzenin harfi yazılmasa da harekesi yerinde durur:
 
 Okunabilsin diye harekeleri bıraktık: üstün, esre, ötre, cezm, şedde ve tenvin. Gerisini kaldırdık: küçük vav, ye, nun, mim ve sinler, med işaretleri, okunmayan harflerin üstündeki küçük halkalar, elifin üstündeki ve altındaki hemze, vasıl işareti. Harekeleri ve bağ çizgisini silince harekesiz metnin harfleri geri gelir.
 
-Harekelerin yanında bir tek çeker kaldı, yani küçük üst elif (ٰ). Uzun a'yı gösterir, harf olarak sayılmaz. O da kalksaydı 16 kelime, 50 yerde Kur'an'daki başka bir kelimeye dönüşürdü:
+Harekelerin yanında bir tek çeker kaldı, yani küçük üst elif (ٰ). Uzun a'yı gösterir, harf olarak sayılmaz. O da kalksaydı 15 kelime, 49 yerde Kur'an'daki başka bir kelimeye dönüşürdü:
 
 | Çekerle | Çekersiz |
 |---|---|
@@ -264,7 +264,7 @@ Sadeliğin bir bedeli var. Kaynakta 90 kelimede küçük bir harf, yazıda olmay
 
 ## Okunuş değişmez
 
-Harekeli mushafı elle yazmadık. Bir betik ([`esle.mjs`](../scripts/esle.mjs)) kaynaktaki harekeleri bizim harflerimize taşır. İkinci bir betik ([`okunus.mjs`](../scripts/okunus.mjs)), birinciden hiçbir şey almadan, her kelimeyi kaynağıyla karşılaştırır: aynı sesler, aynı sırada, aynı harekelerle durmalıdır. 77375 kelimenin 77370 tanesi bu denetimden geçiyor. Kalan beşi elle yazıldı: ikisi [21:112'nin](#kul-mu-kale-mi) ilk kelimeleri, öteki üçü [`differences.csv`](../mushaf/differences.csv) listesinde. Bu üçünden biri 68:1'dir: harfin adı üç harfle yazılır, نون, ve suredeki Nun sayısı böyle tutar ([resmi](kanitlar.tr.md#r68-1)).
+Harekeli mushafı elle yazmadık. Bir betik ([`esle.mjs`](../scripts/esle.mjs)) kaynaktaki harekeleri bizim harflerimize taşır. İkinci bir betik ([`okunus.mjs`](../scripts/okunus.mjs)), birinciden hiçbir şey almadan, her kelimeyi kaynağıyla karşılaştırır: aynı sesler, aynı sırada, aynı harekelerle durmalıdır. 75542 kelimenin 75537 tanesi bu denetimden geçiyor. Kalan beşi elle yazıldı: ikisi [21:112'nin](#kul-mu-kale-mi) ilk kelimeleri, öteki üçü [`differences.csv`](../mushaf/differences.csv) listesinde. Bu üçünden biri 68:1'dir: harfin adı üç harfle yazılır, نون, ve suredeki Nun sayısı böyle tutar ([resmi](kanitlar.tr.md#r68-1)).
 
 Kaynaktan farklı yazılıp aynı okunan kelimeler şunlar:
 
@@ -279,7 +279,7 @@ Kaynaktan farklı yazılıp aynı okunan kelimeler şunlar:
 | Hemze elif, ardındaki ye okunmaz | 10 | 2:145 | وَلَئِنْ‎ → وَلَاِينْ |
 | Uzun a, küçük elif | 7 | 11:29 | بِطَارِدِ‎ → بِطَٰرِدِ |
 | Kaynakta küçük harf olan ye, harf olarak | 6 | 7:196 | وَلِـِّۧىَ‎ → وَلِيِّىَ |
-| Hemzenin ye’si önünde okunmayan bir elif | 4 | 2:108 | سُئِلَ‎ → سُايِلَ |
+| Hemzenin ye’si önünde okunmayan bir elif | 4 | 2:108 | كَمَا سُئِلَ‎ → كَمَاسُايِلَ |
 | Hemze ye değil, elif | 3 | 3:120 | سَيِّئَةٌ‎ → سَيِّاَةٌ |
 | Sad değil, sin; kaynağın küçük harfi de sin der | 2 | 2:245 | وَيَبْصُۜطُ‎ → وَيَبْسُطُ |
 | Harfi yazılmayan hemze, harekesi önündeki uzun elifte | 2 | 11:74 | وَجَآءَتْهُ‎ → وَجَٰاَتْهُ |
@@ -342,7 +342,7 @@ Yazımı nüshalara dayanan kelimelerden birkaçı aşağıda, [tamamı kanıt b
 | Ayet | Kaynak metin | Bu mushaf | Nüshalar, yaprak, tarih |
 |---|---|---|---|
 | [2:31](kanitlar.tr.md#r2-31) | أَنۢبِـُٔونِى | اَنبِـُونِى | [Semerkant nüshası](https://corpuscoranicum.org/en/manuscripts/141/page/4v) 4v, 700–800 ✓ |
-| [2:108](kanitlar.tr.md#r2-108) | سُئِلَ | سُايِلَ | [Semerkant nüshası](https://corpuscoranicum.org/en/manuscripts/141/page/18r) 18r, 700–800 ✓ |
+| [2:108](kanitlar.tr.md#r2-108) | كَمَا سُئِلَ | كَمَاسُايِلَ | [Semerkant nüshası](https://corpuscoranicum.org/en/manuscripts/141/page/18r) 18r, 700–800 ✓ |
 | [3:49](kanitlar.tr.md#r3-49) | إِسْرَٰٓءِيلَ<br>جِئْتُكُم | اِسْرَاءِيلَ<br>جِايْتُكُم | جايتكم: [Taşkent, 11604](https://corpuscoranicum.org/en/manuscripts/547/page/1v) 1v, 660–800 ✓<br>اسراءيل: [Paris, Arabe 337 (b)](https://corpuscoranicum.org/en/manuscripts/559/page/9r) 9r, 700–850<br>اسراءيل: [Paris, Arabe 339](https://corpuscoranicum.org/en/manuscripts/41/page/14v) 14v, 700–900<br>اسراءيل: [Doha, HC.MS.03184](https://corpuscoranicum.org/en/manuscripts/1334/page/1r) 1r, 750–900 ✓ |
 | [3:66](kanitlar.tr.md#r3-66) | حَٰجَجْتُمْ | حَاجَجْتُمْ | [Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/32v) 32v, 700–800<br>[Dublin, Is 1431](https://corpuscoranicum.org/en/manuscripts/152/page/35r) 35r, 1000–1001 |
 | [3:87](kanitlar.tr.md#r3-87) | وَٱلْمَلَٰٓئِكَةِ | وَالْمَلَايِكَةِ | [Semerkant nüshası](https://corpuscoranicum.org/en/manuscripts/141/page/57r) 57r, 700–800 ✓ |
@@ -397,6 +397,38 @@ Bunlar iki yazımın da kullanıldığını gösterir. Hangisinin hangi ayette d
 <!-- /r23-112 -->
 
 [Dört yerin bütün resimleri](kanitlar.tr.md#kul-ve-kale)
+
+## Bitişik yazılan sözler
+
+Kitap kelimeyi anlamıyla sayar. Numaralı kelime listelerinde ما, ardından gelen sözle tek numara alır: مالم‎ (96:5), ومايسطرون‎ (68:1), ماانت‎ (68:2), مايقولون‎ (73:10). 27. surede iki Besmele arasındaki 342 kelime de (kitabın tablolarında 27:1-29) بمالم‎ (27:22), ماتخفون ve وماتعلنون‎ (27:25) tek sayılınca çıkar.
+
+Mushaf da bunu uygular. ما, önekleriyle birlikte, ardından gelen fiile, لم sözüne ya da şahıs zamirine bitişik yazılır; böyle **1861 yerde** tek kelime olur. Burada harf değişmez, yalnız aradaki boşluk kalkar. Bu bir yazım kararıdır, nüshayla kanıtlanacak bir şey değildir.
+
+<!-- ma -->
+| Başı | Yer | Örnek |
+|---|--:|---|
+| ما | 759 | 2:27: مَااَمَرَ |
+| وما | 485 | 2:4: وَمَااُنزِلَ |
+| بما | 280 | 2:4: بِمَااُنزِلَ |
+| مما | 106 | 2:23: مِّمَّانَزَّلْنَا |
+| فما | 59 | 2:16: فَمَارَبِحَت |
+| كما | 58 | 2:13: كَمَاءَامَنَ |
+| عما | 46 | 2:74: عَمَّاتَعْمَلُونَ |
+| لما | 23 | 2:74: لَمَايَتَفَجَّرُ |
+| فيما | 21 | 2:113: فِيمَاكَانُوا |
+| ومما | 10 | 2:3: وَمِمَّارَزَقْنَٰهُمْ |
+| وبما | 6 | 3:79: وَبِمَاكُنتُمْ |
+| اما | 3 | 6:143: اَمَّااشْتَمَلَتْ |
+| فبما | 3 | 7:16: فَبِمَااَغْوَيْتَنِى |
+| ولما | 1 | 21:67: وَلِمَاتَعْبُدُونَ |
+| افما | 1 | 37:58: اَفَمَانَحْنُ |
+| **Toplam** | **1861** | |
+<!-- /ma -->
+
+Hepsi ayetiyle [`joined-words.csv`](../mushaf/joined-words.csv) dosyasındadır. İki durumda ara kalır:
+
+- ‎ما bir ismin, işaret zamirinin ya da edatın önündeyse: ما الله، ما هذا، ما فى، ما لا، ما قد‎. 27:20'deki ما لى de iki kelimedir.
+- ‎ما kendinden önceki söze aitse: اين ما، حيث ما، اذا ما، كل ما، ايا ما، وان ما.
 
 ## 9. sure 127 ayettir
 

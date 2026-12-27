@@ -19,7 +19,7 @@ const DUZ = { [HEMZE]: 'ء', 'ئ': 'ي', 'ؤ': 'و', 'أ': 'ا', 'إ': 'ا', 'آ
 
 // Kaynağın harflerinden türetilemeyen kelimeler: [yazılışı, kaynaktan aldığı kelime sayısı, ne olduğu]
 // 21:112'nin ilk kelimesi "Kul"dur (de ki); kaynak metin aynı harfleri Hafs gibi "Kale" (dedi) diye harekeler. Dayanağı docs/kanitlar.tr.md'de.
-const ELLE = { '68:1 نون': ['نُون', 1], '11:70 فما': ['فَمَا', 1], '12:101 وليى': ['وَلِيِّى', 1, 'kucuk-ye-harf'], '27:36 ءاتنى': ['ءَاتَٰنِىَ', 1, 'kucuk-ye-harf'], '30:21 خلقكم': ['خَلَقَكُم', 2], '21:112 قل': ['قُل', 1, 'okunus'], '21:112 رب': ['رَّبِّ', 1] };
+const ELLE = { '68:1 نون': ['نُون', 1], '11:70 فمارءا': ['فَمَارَءَا', 2, ['bitisik', 'elle']], '12:101 وليى': ['وَلِيِّى', 1, 'kucuk-ye-harf'], '27:36 فماءاتنى': ['فَمَاءَاتَٰنِىَ', 2, ['bitisik', 'kucuk-ye-harf']], '30:21 خلقكم': ['خَلَقَكُم', 2], '21:112 قل': ['قُل', 1, 'okunus'], '21:112 رب': ['رَّبِّ', 1] };
 
 const at = (m, x) => m.split(x).join('');
 /**

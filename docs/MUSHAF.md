@@ -59,7 +59,7 @@ We checked the file against the book in two ways. We read the numbers of the las
 2. **8 May 2025.** We restarted from the Tanzil text, which keeps the Uthmani spelling ([steps](STEPS-v2.md)). It is the source of today's mushaf. Corrections made by hand brought the number of verses that missed one of the book's letter counts down to 76, and then to 48.
 3. **26 December 2026.** We settled the last 48 verses that did not match. We also replaced six older edits that fitted the count but strained the meaning (2:123, 2:145, 12:80, 12:109, 31:20, 65:9) with spellings that keep the meaning.
 4. **The same day.** Once the counts were settled we simplified the text: the uncounted hamzas went, and only the harakat stayed in the vocalised text. None of the printed counts changed.
-5. **27 December 2026.** We went through the 81 verses again, this time by groups of words, and wrote the words with the letters old manuscripts show. The day before, while the text was simplified, 652 words had lost or misplaced a vowel sign, most of them a sukun: لَيَـُٔوسٌ‎ (11:9) had become لَيُوسٌ. We put all of them back and wrote a [check of the reading](#the-reading-does-not-change) so that it cannot happen again. We looked up the four places of ["qul" and "qāla"](#qul-or-qāla), and three verses were corrected. The pictures are collected [with their sources](evidence.md).
+5. **27 December 2026.** We went through the 81 verses again, this time by groups of words, and wrote the words with the letters old manuscripts show. The day before, while the text was simplified, 652 words had lost or misplaced a vowel sign, most of them a sukun: لَيَـُٔوسٌ‎ (11:9) had become لَيُوسٌ. We put all of them back and wrote a [check of the reading](#the-reading-does-not-change) so that it cannot happen again. We looked up the four places of ["qul" and "qāla"](#qul-or-qāla), and three verses were corrected. We joined [the phrases with ما](#phrases-written-as-one-word). The pictures are collected [with their sources](evidence.md).
 
 Every step is in the project's git history.
 
@@ -122,13 +122,13 @@ We did not settle these verses one at a time but by groups of words. When the sa
 | شىء, “thing” | شَيْـًا، شَيْـٍ | 2:123, 14:21, 14:38, 15:19, 29:20, 31:33, 32:7 |
 | ءاية, “sign” | اٰيَةٍ، بِءَايَاتِ، اٰيَٰتِهِ، لَاٰيَٰتٍ، بِاٰيَٰتِنَا، بِاٰيَٰتِ | 12:105, 29:23, 31:31, 31:32, 32:15, 32:22 |
 | يئس, “to despair” | لَيَـُوسٌ، اسْتَيْـَسُوا، تَايْـَسُوا، يَايْـَسُ، يَايْـَسِ | 11:9, 12:80, 12:87, 13:31 |
-| جاء, “to come” | جِايْتُكُم، جِايْتَنَا، وَجَٰاَتْهُ | 3:49, 7:129, 11:53, 11:74 |
+| جاء, “to come” | جِايْتُكُم، مَاجِايْتَنَا، وَجَٰاَتْهُ | 3:49, 7:129, 11:53, 11:74 |
 | سيئة, “evil” | سَيِّاَةٌ، السَّيِّاَةِ، السَّيِّاٰتِ | 3:120, 7:95, 7:131, 10:27 |
 | خاطئ, “one who errs” | الْخَاطِـِينَ، لَخَٰطِـِينَ، خَٰطِـِينَ | 12:29, 12:91, 12:97 |
 | نبأ, “to inform” | اَنبِـُونِى، اَتُنَبِّـُونَ، تُنَبِّـُونَهُ | 2:31, 10:18, 13:33 |
 | أتى, “to come, to give” | نَاْاتِى، اٰتَيْنَا، لَاٰتَيْنَا | 13:41, 31:12, 32:13 |
 | كتاب, “book” | الْكِتَابِ، الْكِتَابَ، كِتَٰبٌ | 3:69, 3:187, 13:38 |
-| سأل, “to ask” | سُايِلَ، وَسْـَلِ | 2:108, 12:82 |
+| سأل, “to ask” | كَمَاسُايِلَ، وَسْـَلِ | 2:108, 12:82 |
 | برىء, “free of” | بَرِيـُونَ، بَرِيـٌ | 10:41, 11:35 |
 | مءاب, “return” | مَاٰبٍ، مَاٰبِ | 13:29, 13:36 |
 | أفئدة, “hearts” | اَفْـِدَةً، وَالْاَفْـِدَةَ | 14:37, 32:9 |
@@ -244,7 +244,7 @@ The letter of a hamza may not be written, but its vowel stays:
 
 We kept the harakat so that the text can be read: fatha, kasra, damma, sukun, shadda and tanwin. The rest went: the small waw, ya, nun, mim and sin, the madda signs, the small circles over silent letters, the hamza above and below the alif, and the wasla sign. If you delete the harakat and the connecting line, the letters of the text without diacritics come back.
 
-One sign stayed next to the harakat: the small upper alif (ٰ). It marks a long a and is not counted as a letter. Without it 16 words, in 50 places, would turn into a different word of the Quran:
+One sign stayed next to the harakat: the small upper alif (ٰ). It marks a long a and is not counted as a letter. Without it 15 words, in 49 places, would turn into a different word of the Quran:
 
 | With the small alif | Without it |
 |---|---|
@@ -264,7 +264,7 @@ The small circle that says "this letter is not read" is gone too. In most places
 
 ## The reading does not change
 
-The vocalised mushaf was not typed by hand. A script ([`esle.mjs`](../scripts/esle.mjs)) moves the harakat of the source text onto our letters. A second script ([`okunus.mjs`](../scripts/okunus.mjs)), which takes nothing from the first, compares every word with its source: the same sounds must stand in the same order with the same vowel signs. 77,370 of the 77,375 words pass this check. The other five were typed by hand: two are the first words of [21:112](#qul-or-qāla), the other three are listed in [`differences.csv`](../mushaf/differences.csv). One of these three is 68:1: the name of the letter is spelled out with three letters, نون, and so the Nuns of the sura come out right ([picture](evidence.md#r68-1)).
+The vocalised mushaf was not typed by hand. A script ([`esle.mjs`](../scripts/esle.mjs)) moves the harakat of the source text onto our letters. A second script ([`okunus.mjs`](../scripts/okunus.mjs)), which takes nothing from the first, compares every word with its source: the same sounds must stand in the same order with the same vowel signs. 75,537 of the 75,542 words pass this check. The other five were typed by hand: two are the first words of [21:112](#qul-or-qāla), the other three are listed in [`differences.csv`](../mushaf/differences.csv). One of these three is 68:1: the name of the letter is spelled out with three letters, نون, and so the Nuns of the sura come out right ([picture](evidence.md#r68-1)).
 
 These are the words that are spelled differently from the source and read the same:
 
@@ -279,7 +279,7 @@ These are the words that are spelled differently from the source and read the sa
 | The hamza is an alif, the ya after it is silent | 10 | 2:145 | وَلَئِنْ‎ → وَلَاِينْ |
 | A long a written with the small alif | 7 | 11:29 | بِطَارِدِ‎ → بِطَٰرِدِ |
 | A ya that is a small letter in the source, written as a letter | 6 | 7:196 | وَلِـِّۧىَ‎ → وَلِيِّىَ |
-| A silent alif before the ya of the hamza | 4 | 2:108 | سُئِلَ‎ → سُايِلَ |
+| A silent alif before the ya of the hamza | 4 | 2:108 | كَمَا سُئِلَ‎ → كَمَاسُايِلَ |
 | The hamza is an alif, not a ya | 3 | 3:120 | سَيِّئَةٌ‎ → سَيِّاَةٌ |
 | Written with a Sin, not a Saad; the small letter of the source says Sin too | 2 | 2:245 | وَيَبْصُۜطُ‎ → وَيَبْسُطُ |
 | A hamza without a letter; its vowel stands on the long alif before it | 2 | 11:74 | وَجَآءَتْهُ‎ → وَجَٰاَتْهُ |
@@ -342,7 +342,7 @@ Here are a few of the words whose spelling rests on manuscripts; [all of them ar
 | Verse | Source text | This mushaf | Manuscripts, folio, date |
 |---|---|---|---|
 | [2:31](evidence.md#r2-31) | أَنۢبِـُٔونِى | اَنبِـُونِى | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/4v) 4v, 700–800 ✓ |
-| [2:108](evidence.md#r2-108) | سُئِلَ | سُايِلَ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/18r) 18r, 700–800 ✓ |
+| [2:108](evidence.md#r2-108) | كَمَا سُئِلَ | كَمَاسُايِلَ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/18r) 18r, 700–800 ✓ |
 | [3:49](evidence.md#r3-49) | إِسْرَٰٓءِيلَ<br>جِئْتُكُم | اِسْرَاءِيلَ<br>جِايْتُكُم | جايتكم: [Tashkent, 11604](https://corpuscoranicum.org/en/manuscripts/547/page/1v) 1v, 660–800 ✓<br>اسراءيل: [Paris, Arabe 337 (b)](https://corpuscoranicum.org/en/manuscripts/559/page/9r) 9r, 700–850<br>اسراءيل: [Paris, Arabe 339](https://corpuscoranicum.org/en/manuscripts/41/page/14v) 14v, 700–900<br>اسراءيل: [Doha, HC.MS.03184](https://corpuscoranicum.org/en/manuscripts/1334/page/1r) 1r, 750–900 ✓ |
 | [3:66](evidence.md#r3-66) | حَٰجَجْتُمْ | حَاجَجْتُمْ | [Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/32v) 32v, 700–800<br>[Dublin, Is 1431](https://corpuscoranicum.org/en/manuscripts/152/page/35r) 35r, 1000–1001 |
 | [3:87](evidence.md#r3-87) | وَٱلْمَلَٰٓئِكَةِ | وَالْمَلَايِكَةِ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/57r) 57r, 700–800 ✓ |
@@ -397,6 +397,38 @@ They show that both spellings were in use. Which one stands in which verse is sa
 <!-- /r23-112 -->
 
 [All pictures of the four places](evidence.md#qul-and-qāla)
+
+## Phrases written as one word
+
+The book counts words by their meaning. In its numbered word lists ما takes a single number together with the word after it: مالم‎ (96:5), ومايسطرون‎ (68:1), ماانت‎ (68:2), مايقولون‎ (73:10). The 342 words between the two Basmalahs of sura 27 (27:1-29 in the book's tables) also come out only when بمالم‎ (27:22), ماتخفون and وماتعلنون‎ (27:25) are counted as one word each.
+
+The mushaf does the same. ما, with its prefixes, is joined to the verb, the لم or the personal pronoun after it, and becomes one word in **1,861 places**. No letter changes here, only the gap closes. It is a decision about spelling, not something manuscripts could prove.
+
+<!-- ma -->
+| Beginning | Places | Example |
+|---|--:|---|
+| ما | 759 | 2:27: مَااَمَرَ |
+| وما | 485 | 2:4: وَمَااُنزِلَ |
+| بما | 280 | 2:4: بِمَااُنزِلَ |
+| مما | 106 | 2:23: مِّمَّانَزَّلْنَا |
+| فما | 59 | 2:16: فَمَارَبِحَت |
+| كما | 58 | 2:13: كَمَاءَامَنَ |
+| عما | 46 | 2:74: عَمَّاتَعْمَلُونَ |
+| لما | 23 | 2:74: لَمَايَتَفَجَّرُ |
+| فيما | 21 | 2:113: فِيمَاكَانُوا |
+| ومما | 10 | 2:3: وَمِمَّارَزَقْنَٰهُمْ |
+| وبما | 6 | 3:79: وَبِمَاكُنتُمْ |
+| اما | 3 | 6:143: اَمَّااشْتَمَلَتْ |
+| فبما | 3 | 7:16: فَبِمَااَغْوَيْتَنِى |
+| ولما | 1 | 21:67: وَلِمَاتَعْبُدُونَ |
+| افما | 1 | 37:58: اَفَمَانَحْنُ |
+| **Total** | **1,861** | |
+<!-- /ma -->
+
+All of them, with their verses, are in [`joined-words.csv`](../mushaf/joined-words.csv). The gap stays in two cases:
+
+- when ما stands before a noun, a demonstrative or a particle: ما الله، ما هذا، ما فى، ما لا، ما قد. In 27:20 ما لى is two words as well.
+- when ما belongs to the word before it: اين ما، حيث ما، اذا ما، كل ما، ايا ما، وان ما.
 
 ## Sura 9 has 127 verses
 

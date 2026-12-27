@@ -137,6 +137,21 @@ if (GRUP.some((g) => g.yer.length < 2)) throw new Error('tek ayetlik kelime grub
 const grupta = new Set(GRUP.flatMap((g) => g.yer)).size;
 const tabloGrup = (d) => [d ? '| Word | Written here | Verses |' : '| Kelime | Burada yazımı | Ayetler |', '|---|---|---|', ...GRUP.map((g) => `| ${g.ad}, “${g.anlam[d]}” | ${g.yazi.join('، ')} | ${g.yer.join(', ')} |`)].join('\n');
 
+// ---- Bitişik yazılan sözler ----
+
+// ما ve ön ekleri, ardından gelen fiil, لم ya da şahıs zamiriyle tek kelimedir. onek -> [yer, ilk örnek, ayeti]
+const bitisikler = {};
+let bitisen = 0;
+for (const [s, v, t] of ayetler(bizim)) for (const x of esle(`${s}:${v}`, kaynak[s][v], t).satirlar) if (x.islem[0] === 'bitisik') {
+    const on = toPlain(x.kaynak.split(' ')[0]), o = bitisikler[x.bizim.startsWith(on) ? on : x.bizim.match(/^(?:[وف]?(?:[بكل]?ما|مما|عما|فيما)|اف?ما)/)[0]] ??= { yer: 0, ornek: x.yazi, ayet: `${s}:${v}` };
+    o.yer++; bitisen++;
+}
+const tabloMa = (d) => [
+    d ? '| Beginning | Places | Example |' : '| Başı | Yer | Örnek |', '|---|--:|---|',
+    ...Object.entries(bitisikler).sort((a, b) => b[1].yer - a[1].yer).map(([on, o]) => `| ${on} | ${d ? bin(o.yer) : o.yer} | ${o.ayet}: ${o.ornek} |`),
+    `| **${d ? 'Total' : 'Toplam'}** | **${d ? bin(bitisen) : bitisen}** | |`,
+].join('\n');
+
 // ---- Aynı kelime, aynı yazım ----
 
 const sayili = (yer) => { const [s, v] = yer.split(':'); return kitap[s]?.[v] !== undefined; }, sonSoz = (t) => t.split(' ').at(-1);
@@ -246,7 +261,7 @@ const liste = () => ['| File | Verse | From | Source |', '|---|---|---|---|', ..
 })].join('\n');
 /** Belgelerdeki resim yolu docs/ içindendir; README projenin kökündedir */
 const kokten = (f) => (d) => f(d).replaceAll('](../src/', '](src/');
-const kaleler = [...ayetler(bizim)].reduce((n, [, , t]) => n + t.split(' ').filter((k) => /^[وف]?قال$/.test(k)).length, 0);
+const kaleler = [...ayetler(bizim)].reduce((n, [, , t]) => n + t.split(' ').filter((k) => /^[وف]?(ما|كما|مما)?قال$/.test(k)).length, 0);
 
 const sayim = {};
 for (const r of satirlar) for (const i of new Set(r.e.flatMap((x) => x.islem))) sayim[i] = (sayim[i] || 0) + 1;
@@ -255,7 +270,7 @@ const resimleri = (yer) => [...nushalari(yer).filter((x) => tam(x, yer)), ...ayn
 /** Değişen kelimelerin hepsi ayetin kendi resimlerinde mi, yoksa biri aynı kelimenin başka bir ayetteki resminde mi */
 const kendinde = (r) => { const n = new Set(nushalari(r.yer).filter((x) => tam(x, r.yer)).flatMap((x) => x.kelime[r.yer])); return r.e.every((x) => n.has(x.no - 1)); };
 const kendi = satirlar.filter(kendinde), baskada = satirlar.filter((r) => !kendinde(r) && ayniKelime(r.yer).length), gorulen = [...kendi, ...baskada], gec = gorulen.filter((r) => { const l = resimleri(r.yer).filter((x) => x.tarih).map(ilkYil); return l.length && Math.min(...l) >= 900; });
-if (process.argv.includes('--ozet')) console.log(T, 'kalan', T.ayet - T.kural, sayim, 'nüshada görülen', gorulen.length, 'kendi ayetinde', kendi.length, 'başka ayette', baskada.map((r) => r.yer).join(' '), 'görülmeyen', satirlar.filter((r) => !gorulen.includes(r)).map((r) => r.yer).join(' '), 'geç nüsha', gec.length, gec.map((r) => r.yer).join(' '), H);
+if (process.argv.includes('--ozet')) console.log(T, 'kalan', T.ayet - T.kural, sayim, 'nüshada görülen', gorulen.length, 'kendi ayetinde', kendi.length, 'başka ayette', baskada.map((r) => r.yer).join(' '), 'görülmeyen', satirlar.filter((r) => !gorulen.includes(r)).map((r) => r.yer).join(' '), 'geç nüsha', gec.length, gec.map((r) => r.yer).join(' '), H, 'bitişik', bitisen);
 
 // ---- Belgenin cümlelerinde geçen sayılar da veriyle aynı olmalı ----
 
@@ -318,7 +333,7 @@ const CUMLE = [[
     `ئ geçen ${ye.harf[1]} ayetin ${ye.harf[0]}'unda da`, `hemze geçen ${ye.yuzen[1]} ayetin ${ye.yuzen[0]}'sinde de`, `Böylece ${duzSay} kelimede ye ya da vav düz yazıldı. Basılı ${basili} sayımın`,
     `kalksaydı ${karisan.length} kelime, ${karisanYer} yerde`, `Kaynakta ${eksikHarf} kelimede küçük bir harf`, `kuralın ${yuzenli.length} ayetin ${tutan}'inde birden`,
     `13 surede ${lein.length} yerde geçiyor. Basılı sayı istediği için ${sayilan} yerde hemzesi sayılıyor (لاين), ${lein.length - sayilan} yerde sayılmıyor (لين). ${kalan} ayetin ${ikiTurlu}'`,
-    `"Kale" böylece ${kaleler} yerde elifle yazılıdır`,
+    `**${bitisen} yerde** tek kelime`, `"Kale" böylece ${kaleler} yerde elifle yazılıdır`,
     `${ayet} ayette ${kelimeSay} kelimenin harfleri farklı;`, `${duzSay} kelimede ye ya da vav düz yazıldı, yüzen ${yuzenSay} hemze`,
 ], [
     `alifs in ${bin(T.ayet)} verses, across 13 suras. In this mushaf **all ${bin(T.ayet)} verses`, `- ${bin(T.oldugu)} verses (${yuzde(T.oldugu, 1)}) already matched`, `counted as a letter, ${bin(T.kural)} verses (${yuzde(T.kural, 1)}) match`, `- The remaining ${kalan} verses`, `In ${gorulen.length} of these ${kalan} verses we can show the word with these letters in an old manuscript: in ${kendi.length} of them in the verse itself, in ${baskada.length} in another verse with the same word`, `Only in the ${tekElif} words where a hamza and a long a become one alif`, `in ${bin(zamir)} places the small waw or ya of a pronoun`, `In ${halka.length} places, however, the letter under it`, [...new Set(halka)].join(', '), `In the other ${kucukHarf} words the small letter only marks length`,
@@ -328,7 +343,7 @@ const CUMLE = [[
     `In all ${ye.harf[1]} verses there that contain ئ`, `In all ${ye.yuzen[1]} verses of the same suras`, `became plain in ${bin(duzSay)} words. None of the ${bin(basili)} printed counts`,
     `Without it ${karisan.length} words, in ${karisanYer} places`, `In ${eksikHarf} words of the source a small letter`, `fits ${tutan} of ${yuzenli.length} verses at once`,
     `occurs ${lein.length} times in these 13 suras. Its hamza is counted in ${sayilan} places (لاين), because the printed number asks for it, and not in the other ${lein.length - sayilan} (لين). This is so in ${ikiTurlu} of the ${kalan} verses`,
-    `"Qāla" is then written with an alif in ${kaleler} places`,
+    `one word in **${bin(bitisen)} places**`, `"Qāla" is then written with an alif in ${kaleler} places`,
     `${bin(kelimeSay)} words in ${bin(ayet)} verses have different letters;`, `In ${bin(duzSay)} words the ya or the waw became plain, ${yuzenSay} floating hamzas`,
 ]];
 if (process.argv.includes('--ozet')) console.log({ ayet, kelimeSay, yuzenSay, duzSay, ikiTurlu, ye, karisan: karisan.length, karisanYer, eksikHarf, lein: [lein.length, lein.filter(Boolean).length], yuzenli: yuzenli.length });
@@ -342,7 +357,7 @@ const sirali = (t) => t.replaceAll(LRM, '').split('\n').map((s) => s
     .replace(/([\u0621-\u06DF])(?=[.,;:]\*{0,2} [\u0600-\u06FF])/g, `$1${LRM}`)
     // Arapça bir kelimeyle başlayan satırı GitHub sağdan sola dizer; baştaki işaret satırı soldan başlatır. Tablo satırlarının yönü bellidir
     .replace(/^((?:[-*] |\d+\. |#+ )?\*{0,2})(?=[^\p{L}|<]*[\u0621-\u06DF])/u, (a) => (a.startsWith('#') || /[A-Za-z]/.test(s) ? `${a}${LRM}` : a))).join('\n');
-const ANA = (kanit) => ({ zincir: zincir(kanit, SECILEN), sure: tabloSure, tur: tabloTur, hemze: tabloHemze, grup: tabloGrup, es: tabloEs, okunus: tabloOkunus, hamd: tabloHamd, ...Object.fromEntries([['r29-10', '29-10-ma-vi-165'], ['r3-66', '3-66-arabe-5122'], ['r29-61', '29-61-e-20'], ['r41-49', '41-49-is-1615'], ['r7-196', '7-196-we-ii-1913'], ['r21-112', '21-112-arabe-6140g'], ['r23-112', '23-112-arabe-6140g']].map(([ad, dosya]) => [ad, tekResim(dosya)])) });
+const ANA = (kanit) => ({ zincir: zincir(kanit, SECILEN), sure: tabloSure, tur: tabloTur, hemze: tabloHemze, grup: tabloGrup, es: tabloEs, okunus: tabloOkunus, hamd: tabloHamd, ma: tabloMa, ...Object.fromEntries([['r29-10', '29-10-ma-vi-165'], ['r3-66', '3-66-arabe-5122'], ['r29-61', '29-61-e-20'], ['r41-49', '41-49-is-1615'], ['r7-196', '7-196-we-ii-1913'], ['r21-112', '21-112-arabe-6140g'], ['r23-112', '23-112-arabe-6140g']].map(([ad, dosya]) => [ad, tekResim(dosya)])) });
 // Kanıt belgesinin bölümleri: işaretin adı, resimlerin konusu
 const BOLUM = Object.fromEntries([['r21-112', 'kul', false], ['r23-112', 'kale', false], ['r43-24', 'zuhruf', false], ['hemze-elif', 'hemze-elif'], ['uzun-elif', 'uzun-elif'], ['kucuk-ye', 'kucuk-ye'], ['hemzesiz', 'hemzesiz'], ['elifsiz', 'elifsiz'], ['cekim', 'cekim'], ['sin', 'sin'], ['nun', 'nun']].map(([ad, konu, baslik]) => [ad, bolum(konu, baslik)]));
 if (new Set(KANIT.map((x) => x.konu)).size !== Object.keys(BOLUM).length) throw new Error('belgede bölümü olmayan resim var');
