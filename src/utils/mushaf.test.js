@@ -6,7 +6,8 @@ import harekeli from '../assets/quranwithdiacritics.json';
 import harekesiz from '../assets/quran.json';
 import counts from '../assets/counts.json';
 import { countOf, valueOf } from './letters';
-import { ELLE, esle } from '../../scripts/esle.mjs';
+import { esle } from '../../scripts/esle.mjs';
+import { denetle } from '../../scripts/koru.mjs';
 import { okunusAyni } from '../../scripts/okunus.mjs';
 
 const yol = (...p) => path.join(process.cwd(), ...p);
@@ -37,23 +38,43 @@ test('mushaf tamdır: 114 sure, 6234 ayet, boşluklar düzgün', () => {
     });
 });
 
-test('dokuzu dışında her kelime kaynağındaki gibi okunur', () => {
-    const ayri = Object.entries(harekesiz).flatMap(([s, ayetler]) => Object.entries(ayetler).flatMap(([v, t]) => esle(`${s}:${v}`, kaynak[s][v], t).satirlar.filter((x) => !okunusAyni(x.kaynak.replace(/ /g, ''), x.yazi)).map((x) => `${s}:${v} ${x.bizim}`)));
-    expect(ayri.filter((x) => !ELLE[x])).toEqual([]);
-    expect(Object.keys(ELLE)).toHaveLength(9);
+test('okunuş hiçbir kelimede değişmez, harf boşuna değişmez, aynı kelime aynı yazılır', () => {
+    const { sorun, elle } = denetle(kaynak, harekesiz, counts);
+    expect(sorun).toEqual([]);
+    // denetimin dışındaki sekiz kelime elle yazıldı
+    expect(elle).toEqual(['7:196 ولى وَلِىَّ', '11:70 فما فَمَا', '25:49 لنحى لِّنُحِىَ', '27:36 ءاتىن ءَاتَىٰنِ', '30:21 خلقكم خَلَقَكُم', '46:33 يحى يُحِىَ', '68:1 نون نُون', '75:40 يحى يُحِىَ'].map((x) => x.normalize('NFC')));
 });
 
 test('okunuş denetçisi harekesi eksilen ya da kayan kelimeyi geçirmez', () => {
-    [['لَيَـُٔوسٌ', 'لَيَـُوسٌ'], ['يُؤْمِنُونَ', 'يُوْمِنُونَ'], ['شَىْءٍ', 'شَيْـٍ'], ['بَرِىٓءٌ', 'بَرِيـٌ'], ['دُعَآءُ', 'دُعَٰاُ'], ['وَلَئِن', 'وَلَاِين'], ['جِئْتُكُم', 'جِايْتُكُم'], ['سُئِلَ', 'سُايِلَ']]
+    [['لَيَـُٔوسٌ', 'لَيَـُوسٌ'], ['يُؤْمِنُونَ', 'يُوْمِنُونَ'], ['شَىْءٍ', 'شَيْـٍ'], ['بَرِىٓءٌ', 'بَرِيـٌ'], ['دُعَآءُ', 'دُعَٰاُ'], ['وَلَئِن', 'وَلَاِين'], ['جِئْتُكُم', 'جِايْتُكُم'], ['سُئِلَ', 'سُايِلَ'], ['قُرِئَ', 'قُرِءَ'], ['نَأْتِى', 'نَاْاتِى'], ['وَلِـِّۧىَ', 'وَلِيِّىَ']]
         .forEach(([k, b]) => expect([k, b, !!okunusAyni(k, b.normalize('NFC'))]).toEqual([k, b, true]));
     [
         // 26 Aralık 2026'da mushafa giren hatalar
         ['لَيَـُٔوسٌ', 'لَيُوسٌ'], ['يُؤْمِنُونَ', 'يُومِنُونَ'], ['أَنۢبِـُٔونِى', 'اَنبُونِى'], ['شَىْءٍ', 'شَىٍ'], ['بَرِىٓءٌ', 'بَرِىٌ'], ['دُعَآءُ', 'دُعَا'], ['دُعَآءُ', 'دُعَاُ'], ['وَجَآءَتْهُ', 'وَجَاتْهُ'], ['وَلِـِّۧىَ', 'وَلِىَّ'],
         // uzayan ya da kısalan ses
-        ['سُئِلَ', 'سُاِيلَ'], ['شَىْءٍ', 'شَىٍْ'], ['جَآءَ', 'جَاَ'], ['سُوٓءَ', 'سُوَ'], ['قُرُوٓءٍ', 'قُرُوٍ'], ['كَفَرُوا۟', 'كَفَرُوٰ'], ['ثَمُودَا۟', 'ثَمُودَٰ'], ['كِتَٰبًا', 'كِتَٰبًٰ'], ['مِا۟ئَةَ', 'مِٰيَةَ'],
+        ['سُئِلَ', 'سُاِيلَ'], ['قُرِئَ', 'قُرِىءَ'], ['نَأْتِى', 'نَاءْتِى'], ['شَىْءٍ', 'شَىٍْ'], ['جَآءَ', 'جَاَ'], ['سُوٓءَ', 'سُوَ'], ['قُرُوٓءٍ', 'قُرُوٍ'], ['كَفَرُوا۟', 'كَفَرُوٰ'], ['ثَمُودَا۟', 'ثَمُودَٰ'], ['كِتَٰبًا', 'كِتَٰبًٰ'], ['مِا۟ئَةَ', 'مِٰيَةَ'],
         // başka bir harf, başka bir hareke, fazladan bir işaret
         ['ءَامَنُوا۟', 'يَامَنُوا'], ['ٱلْقُرْءَانُ', 'الْقُرْيَانُ'], ['لَهُۥ', 'لَـُ'], ['بِهِۦ', 'بِـِ'], ['دَاوُۥدَ', 'دَاـُدَ'], ['يُحْـِۧىَ', 'يُحْـِىَ'], ['كَفَرُوا۟', 'كَفِرُوا'], ['ٱلْحَمْدُ', 'الْحَمَدُ'], ['ٱلصَّلَوٰةَ', 'الصَّلَواةَ'], ['هَدَىٰهُمْ', 'هَدَىاهُمْ'], ['أُو۟لَٰٓئِكَ', 'اُولَٰاِيكَ'], ['دُعَآءُ', 'دُعَٰاَ'], ['لَهُۥ', 'لَهُۥ'], ['شَىْءٍ', 'شَىْءٍۛ'], ['مُوسَىٰ', 'مُوسَيٰ'],
     ].forEach(([k, b]) => expect([k, b, okunusAyni(k, b.normalize('NFC'))]).toEqual([k, b, null]));
+});
+
+test('kapı, dayanaksız değişen harfi ve iki türlü yazılan kelimeyi geri çevirir', () => {
+    const boz = (yer, eski, yeni) => { const [s, v] = yer.split(':'), m = JSON.parse(JSON.stringify(harekesiz)), w = m[s][v].split(' '); expect(w).toContain(eski); m[s][v] = w.map((x) => (x === eski ? yeni : x)).join(' '); return denetle(kaynak, m, counts).sorun; };
+    // sayım 3:121'de مقاعد der; 72:9 başka türlü yazılamaz
+    expect(boz('72:9', 'مقاعد', 'مقعد').join()).toContain('72:9 مقعد');
+    // "yeûs" ailesi: 11:9'un yazımı 17:83 ve 41:49'da da kalır
+    expect(boz('17:83', 'يوسا', 'يءوسا').join()).toContain('17:83 يوسا');
+    expect(boz('41:49', 'فيوس', 'فيءوس').join()).toContain('41:49 فيوس');
+    // ön eki, hâl eki ya da çekimi başka olan yerler listede olmasa da görülür
+    [['46:26', 'وافدة', 'وافءدة'], ['104:7', 'الافدة', 'الافءدة'], ['69:37', 'الخطون', 'الخطءون'], ['78:39', 'مابا', 'مءابا'], ['6:143', 'نبونى', 'نبءونى'], ['41:38', 'يسمون', 'يسءمون'], ['27:47', 'طايركم', 'طيركم']]
+        .forEach(([yer, w, kaynakla]) => expect(boz(yer, w, kaynakla).filter((x) => x.includes('aynı kelimenin çekimi, yazımı ayrı')).map((x) => x.split(':').slice(0, 2).join(':'))).toEqual([`${yer} ${kaynakla}`]));
+    // üç yerde kaynağın harfleri durur; onlar da rastgele değişemez
+    expect(boz('33:14', 'سيلوا', 'سايلوا').join()).toContain('33:14 سايلوا');
+    // sayımı olmayan bir yerde gerekçesiz elif, sayımı olan bir yerde sayımın istemediği ye
+    expect(boz('4:1', 'رجالا', 'رجلا').join()).toContain('4:1 رجلا');
+    expect(boz('2:2', 'الكتب', 'الكتاب').join()).not.toBe('');
+    // sayımda birbirini götüren iki değişiklik
+    expect(boz('2:13', 'ولكن', 'ولاكن').join()).not.toBe('');
 });
 
 test('indirilen dosyalar mushafla aynı metni taşır', () => {
@@ -93,7 +114,7 @@ test('kitap ئ harfini ye sayar, altında harf olmayan yüzen hemzeyi saymaz', (
 test('sadeleşen yazımda farklı okunan iki kelime birbirine karışmaz', () => {
     // okuyuşu değiştirmeyen işaretler ve önceki kelimeden gelen baş şeddesi sayılmaz
     const ses = (w) => w.normalize('NFD').replace(/[\u06D6-\u06ED\u0640\u0653]/g, '').normalize('NFC').replace(/^(.)([\u064B-\u0650]*)\u0651/, '$1$2').replace(/ٱ/g, 'ا');
-    const TEK_TEK = ['elle', 'bitisik', 'sin-ile', 'hemze-ye', 'uzun-elif-yazildi', 'uzun-elif-kucuk']; // sayım için tek tek seçilen yazımlar
+    const TEK_TEK = ['elle', 'okunus', 'bitisik', 'sin-ile', 'hemze-ye', 'elif-ve-ye', 'ye-yerine-elif', 'koltuk-yerine', 'okunmayan-elif-eklendi', 'kucuk-ye-harf', 'uzun-elif-yazildi', 'uzun-elif-kucuk']; // tek tek seçilen yazımlar
     const okunus = new Map();
     Object.entries(harekesiz).forEach(([s, ayetler]) => Object.entries(ayetler).forEach(([v, t]) => {
         const { satirlar, takilan } = esle(`${s}:${v}`, kaynak[s][v], t);
@@ -113,6 +134,26 @@ test('elhamdülillah geçen 23 ayetin harf sayısı da ebced değeri de 19’un 
     expect(l).toHaveLength(23);
     expect(l.reduce((n, t) => n + t.replace(/ /g, '').length, 0)).toBe(19 * 78);
     expect(l.reduce((n, t) => n + valueOf(t), 0)).toBe(19 * 5251);
+});
+
+test('her kanıt resminin dosyası, künyesi ve kaynağı vardır; gösterdiği harfler mushaftakilerdir', () => {
+    const klasor = yol('src', 'assets', 'evidence'), l = JSON.parse(fs.readFileSync(path.join(klasor, 'evidence.json'), 'utf8'));
+    expect(l.map((x) => x.dosya).sort()).toEqual(fs.readdirSync(klasor).filter((d) => d.endsWith('.jpg')).sort());
+    // nüshada hemze ve nokta yoktur; satırdaki hemzemiz düşünce harfler aynı olmalı. ma sözünün başı ayrıca bakılmaz
+    const harf = (t) => t.replace(/ة/g, 'ه').replace(/ء/g, ''), ayni = (kelime, gorulen) => harf(kelime) === harf(gorulen) || (/^([وف]?[بكل]?ما)/.test(kelime) && harf(kelime).endsWith(harf(gorulen)));
+    const noktasiz = (t) => harf(t).replace(/[قڨڧ]/g, 'ٯ').replace(/[فڢ]/g, 'ڡ').replace(/ک/g, 'ك').replace(/[يىےنںبتث]/g, 'ٮ').replace(/[جخ]/g, 'ح').replace(/ش/g, 'س').replace(/ض/g, 'ص').replace(/ظ/g, 'ط').replace(/ذ/g, 'د').replace(/ز/g, 'ر').replace(/غ/g, 'ع');
+    l.forEach((x) => {
+        expect([x.dosya, x.soz.tr && x.soz.en ? 'tam' : 'eksik']).toEqual([x.dosya, 'tam']);
+        x.yer.forEach((y) => { const [s, v] = y.split(':'); expect([x.dosya, y, x.kelime[y].every((n) => harekesiz[s][v].split(' ')[n])]).toEqual([x.dosya, y, true]); });
+        if (x.tur === 'yazma' || x.tur === 'ceviri') expect(x).toMatchObject({ kurum: { en: expect.any(String) }, no: { en: expect.any(String) }, yaprak: expect.any(String), kaynak: expect.stringMatching(/^https:\/\/corpuscoranicum\.org\/en\/manuscripts\/\d+\/page\/\d+[rv]$/) });
+        if (x.tur === 'yazma') expect([x.dosya, typeof x.hak]).toEqual([x.dosya, 'string']);
+        if (x.tur === 'ceviri') expect([x.dosya, !!x.ceviriyazi]).toEqual([x.dosya, true]);
+        // yayımlanmış çevriyazıdaki harfler, noktaları kalkınca bizim okuduğumuzdur
+        if (x.ceviriyazi) expect([x.dosya, Object.values(x.ceviriyazi).flat().map(noktasiz)]).toEqual([x.dosya, Object.values(x.yazi).flat().map(noktasiz)]);
+        // benzer: harfleri mushaftakinden ayrılan, farkı altında söylenen resimler
+        if (x.yazi) x.yer.filter((y) => x.benzer !== true && !x.benzer?.includes(y)).forEach((y) => { const [s, v] = y.split(':'), w = harekesiz[s][v].split(' '); expect([x.dosya, y, x.yazi[y].filter((g, i) => !ayni(w[x.kelime[y][i]], g))]).toEqual([x.dosya, y, []]); });
+    });
+    expect(l.filter((x) => x.benzer).map((x) => x.dosya.replace('.jpg', ''))).toEqual(['7-95-arabe-328', '7-95-or-2165', '7-204-or-2165', '10-28-we-ii-1913', '10-28-e-20', '31-32-is-1615', '32-9-ma-vi-165', '32-15-ma-vi-165', '32-22-ma-vi-165']);
 });
 
 test('belgedeki sayılar ve tablolar veriyle aynıdır', () => {

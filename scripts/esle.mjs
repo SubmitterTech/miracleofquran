@@ -2,11 +2,11 @@
 //
 // Yazım kuralı: sayılan harf satırda durur, sayılmayan hiçbir şey harf gibi görünmez.
 //   Sayılan hemze satırda ء olur. Sayılmayan hemzenin işareti yazılmaz: ئ düz ye, ؤ düz vav, أ إ آ ٱ düz elif olur.
-//   Bir harfin üstündeki hemze sayılıyorsa ء o harfin yanına konur: وَلَىءِن.
+//   ئ ve ؤ harfindeki hemze sayılıyorsa yerine ء yazılır: قُرِءَ. Eski nüshalar o kelimede elif yazıyorsa elif yazılır: وَلَاِين, سَيِّاَةٌ.
 // Okunuş kuralı: kaynağın hiçbir harekesi düşmez, yer değiştirmez, başka bir harekeyle birleşmez.
 //   İşaret olarak yalnız harekeler kalır: üstün, esre, ötre, cezm, şedde, tenvin ve çeker (küçük üst elif).
 //   Harfi yazılmayan hemzenin harekesi, kaynaktaki gibi bağ çizgisinde durur: لَيَـُٔوسٌ → لَيَـُوسٌ, iki yazım da "leyeûsun". Çizgi yalnız bunun içindir.
-//   Bunu okunus.mjs, buradan bağımsız olarak, kelime kelime denetler.
+//   Bunu koru.mjs, buradan bağımsız olarak, kelime kelime denetler.
 import { CLASS_OF } from '../src/utils/letters.js';
 
 const USTUN = '\u064E', OTRE = '\u064F', ESRE = '\u0650', SEDDE = '\u0651', CEZM = '\u0652', CEKER = '\u0670';
@@ -16,10 +16,10 @@ export const HAREKELER = `${SESLI}${SEDDE}${CEZM}${CEKER}`;
 const HEMZE = '\u0654', UZATMA = '\u0640', OKUNMAZ = '\u06DF', KUCUK_HARF = /[\u06E5-\u06E8]/; // küçük vav, ye, üst ye, nun
 const DUZ = { [HEMZE]: 'ء', 'ئ': 'ي', 'ؤ': 'و', 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا' };
 
-// Kaynağın harflerinden türetilemeyen kelimeler: [yazılışı, kaynaktan aldığı kelime sayısı]
+// Kaynağın harflerinden türetilemeyen kelimeler: [yazılışı, kaynaktan aldığı kelime sayısı, ne olduğu]
 // Son beşinin küçük ye'si kendi başına bir sestir; harf olarak yazılmadıkça harekesi yerine konamaz.
-export const ELLE = {
-    '13:14 دعوا': ['دُعَٰوُا', 1], '68:1 نون': ['نُون', 1], '11:70 فما': ['فَمَا', 1], '30:21 خلقكم': ['خَلَقَكُم', 2],
+const ELLE = {
+    '68:1 نون': ['نُون', 1], '11:70 فما': ['فَمَا', 1], '30:21 خلقكم': ['خَلَقَكُم', 2],
     '7:196 ولى': ['وَلِىَّ', 1], '25:49 لنحى': ['لِّنُحِىَ', 1], '27:36 ءاتىن': ['ءَاتَىٰنِ', 1], '46:33 يحى': ['يُحِىَ', 1], '75:40 يحى': ['يُحِىَ', 1],
 };
 
@@ -73,11 +73,16 @@ function yazimlar(us, i) {
         if (n?.c === 'ا' && u.m.includes(USTUN)) o.push([2, [{ c: 'ا', m: CEKER }], 0.9, 'medli-elif']); // hemze ile uzun a: tek elif
     }
     if (u.c === 'ء') o.push([1, [{ c: 'ي', m: u.m }], 1.1, 'hemze-ye']);
-    if (koltuk) o.push([1, [{ c: u.c === 'ئ' ? 'ى' : 'و', m: '' }, { c: 'ء', m: u.m }], 1, 'koltuk-yanina']);
-    if (u.c === 'أ') o.push([1, [{ c: '', m: u.m }], 1.3, 'hemze-yazilmadi'], [1, [{ c: 'ا', m: '' }, { c: 'ء', m: u.m }], 1.4, 'koltuk-yanina']);
+    if (u.c === 'ئ') {
+        // Eklenen elif ses çıkarmaz, hareke ye'de kalır: جِايْتُكُم (89:23 وَجِا۟ىٓءَ gibi). Üstünden sonra elif uzun okunacağı için harekeyi o taşır: وَلَاِين (3:144 أَفَإِي۟ن gibi)
+        const ustunden = us[i - 1]?.m.includes(USTUN);
+        o.push([1, ustunden ? [{ c: 'ا', m: u.m }, { c: duz, m: '' }] : [{ c: 'ا', m: '' }, { c: duz, m: u.m }], 1.1, 'elif-ve-ye'], [1, [{ c: 'ا', m: u.m }], 1.1, 'ye-yerine-elif']);
+    }
+    if (koltuk) o.push([1, [{ c: 'ء', m: u.m }], 1.1, 'koltuk-yerine']); // قُرِئَ → قُرِءَ, وَشُرَكَآؤُكُمْ → وَشُرَكَاءُكُمْ
+    if (u.c === 'أ' && u.m.includes(CEZM)) o.push([1, [{ c: 'ا', m: u.m }, { c: 'ا', m: '' }], 1.4, 'okunmayan-elif-eklendi']); // 27:21 لَأَا۟ذْبَحَنَّهُ gibi
     if (u.m.includes(CEKER)) o.push([1, [{ c: duz, m: at(u.m, CEKER) }, { c: 'ا', m: '' }], 1, 'uzun-elif-yazildi']);
     if (u.c === 'ى' && u.m.includes(CEKER)) o.push([1, [{ c: 'ا', m: at(u.m, CEKER) }], 1, 'uzun-elif-yazildi']);
-    if (u.c === 'ا') o.push(u.m.includes(OKUNMAZ) ? [1, [], 1, 'okunmayan-elif'] : [1, [{ c: '', m: CEKER }], 1, 'uzun-elif-kucuk']);
+    if (u.c === 'ا' && !u.m.includes(OKUNMAZ)) o.push([1, [{ c: '', m: CEKER }], 1, 'uzun-elif-kucuk']);
     if (u.c === 'ص') o.push([1, [{ c: 'س', m: u.m }], 1, 'sin-ile']);
     return o;
 }
@@ -134,7 +139,7 @@ export function esle(yer, kaynakAyet, bizimAyet) {
     let i = 0;
     bizimAyet.split(' ').forEach((bizim, no) => {
         const elle = ELLE[`${yer} ${bizim}`];
-        let r = elle ? { yazi: elle[0].normalize('NFC'), islem: ['elle'] } : yerlestir(K[i], bizim), adet = elle?.[1] ?? 1;
+        let r = elle ? { yazi: elle[0].normalize('NFC'), islem: [elle[2] ?? 'elle'].flat() } : yerlestir(K[i], bizim), adet = elle?.[1] ?? 1;
         // مالم gibi bitişik yazılan kelimeler kaynakta iki kelimedir
         if (!r && i + 1 < K.length) {
             r = yerlestir(K[i] + K[i + 1], bizim);

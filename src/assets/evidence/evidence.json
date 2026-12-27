@@ -1,0 +1,5424 @@
+[
+ {
+  "dosya": "2-108-samarkand.jpg",
+  "konu": "hemze-elif",
+  "tur": "yazma",
+  "yer": [
+   "2:108"
+  ],
+  "yazi": {
+   "2:108": [
+    "سايل"
+   ]
+  },
+  "kurum": {
+   "tr": "Semerkant nüshasının 1905 tıpkıbasımı, Berlin Devlet Kütüphanesi",
+   "en": "1905 facsimile of the Samarkand codex, Berlin State Library"
+  },
+  "no": {
+   "tr": "gr.2\" Zu 5956",
+   "en": "gr.2\" Zu 5956"
+  },
+  "kisa": {
+   "tr": "Semerkant nüshası",
+   "en": "Samarkand codex"
+  },
+  "yaprak": "18r",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Elif de ye de yazılı: سايل.",
+   "en": "Both the alif and the ya are written: سايل."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/141/page/18r",
+  "kelime": {
+   "2:108": [
+    6
+   ]
+  },
+  "ceviriyazi": {
+   "2:108": [
+    "ساٮل"
+   ]
+  },
+  "en": 1200,
+  "boy": 423,
+  "odak": 32
+ },
+ {
+  "dosya": "3-49-tashkent-11604.jpg",
+  "konu": "hemze-elif",
+  "tur": "ceviri",
+  "yer": [
+   "3:49"
+  ],
+  "yazi": {
+   "3:49": [
+    "جايتكم"
+   ]
+  },
+  "kurum": {
+   "tr": "Bîrûnî Doğu Bilimleri Enstitüsü, Taşkent",
+   "en": "Bīrūnī Institute of Oriental Studies, Tashkent"
+  },
+  "no": {
+   "tr": "11604",
+   "en": "11604"
+  },
+  "kisa": {
+   "tr": "Taşkent, 11604",
+   "en": "Tashkent, 11604"
+  },
+  "yaprak": "1v",
+  "tarih": {
+   "tr": "660–800",
+   "en": "660–800"
+  },
+  "soz": {
+   "tr": "İlk yazımda elif de ye de var: جايتكم. Elif sonradan silinmiştir (pembe).",
+   "en": "The first hand has both the alif and the ya: جايتكم. The alif was erased later (pink)."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/547/page/1v",
+  "kelime": {
+   "3:49": [
+    6
+   ]
+  },
+  "ceviriyazi": {
+   "3:49": [
+    "جاٮتكم"
+   ]
+  },
+  "en": 1200,
+  "boy": 274,
+  "odak": 61
+ },
+ {
+  "dosya": "3-120-e-20.jpg",
+  "konu": "hemze-elif",
+  "tur": "ceviri",
+  "yer": [
+   "3:120"
+  ],
+  "yazi": {
+   "3:120": [
+    "سياه"
+   ]
+  },
+  "kurum": {
+   "tr": "Doğu Yazmaları Enstitüsü, St. Petersburg",
+   "en": "Institute of Oriental Manuscripts, St Petersburg"
+  },
+  "no": {
+   "tr": "E-20",
+   "en": "E-20"
+  },
+  "kisa": {
+   "tr": "St. Petersburg, E-20",
+   "en": "St Petersburg, E-20"
+  },
+  "yaprak": "3v",
+  "tarih": {
+   "tr": "660–800",
+   "en": "660–800"
+  },
+  "soz": {
+   "tr": "Hemzenin yerinde elif yazılı: سياه. Açık mavi, bugünkü baskıdakinden farklı bir harftir.",
+   "en": "An alif is written in place of the hamza: سياه. Pale blue marks a letter that differs from today’s print."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/165/page/3v",
+  "kelime": {
+   "3:120": [
+    6
+   ]
+  },
+  "ceviriyazi": {
+   "3:120": [
+    "سٮاه"
+   ]
+  },
+  "ayrica": [
+   "7:131",
+   "7:95"
+  ],
+  "en": 1200,
+  "boy": 274,
+  "odak": 59
+ },
+ {
+  "dosya": "3-157-marcel-17.jpg",
+  "konu": "hemze-elif",
+  "tur": "ceviri",
+  "yer": [
+   "3:157",
+   "3:158"
+  ],
+  "yazi": {
+   "3:157": [
+    "ولاين"
+   ],
+   "3:158": [
+    "ولاين"
+   ]
+  },
+  "kurum": {
+   "tr": "Rusya Millî Kütüphanesi, St. Petersburg",
+   "en": "National Library of Russia, St Petersburg"
+  },
+  "no": {
+   "tr": "Marcel 17",
+   "en": "Marcel 17"
+  },
+  "kisa": {
+   "tr": "St. Petersburg, Marcel 17",
+   "en": "St Petersburg, Marcel 17"
+  },
+  "yaprak": "9r",
+  "tarih": {
+   "tr": "660–700",
+   "en": "660–700"
+  },
+  "soz": {
+   "tr": "İki ayette de elif de ye de yazılı: ولاين. Yeşil, bugünkü baskıda olmayan harftir; ikinci kelime iki satıra bölünmüştür.",
+   "en": "Both the alif and the ya are written in both verses: ولاين. Green marks a letter today’s print does not have; the second word is split over two lines."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/333/page/9r",
+  "kelime": {
+   "3:157": [
+    0
+   ],
+   "3:158": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "3:157": [
+    "ولاٮں"
+   ],
+   "3:158": [
+    "ولاٮں"
+   ]
+  },
+  "en": 1200,
+  "boy": 457,
+  "odak": 75
+ },
+ {
+  "dosya": "7-95-arabe-328.jpg",
+  "konu": "hemze-elif",
+  "tur": "yazma",
+  "yer": [
+   "7:95"
+  ],
+  "yazi": {
+   "7:95": [
+    "السايىه"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "34v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Kelimede elif yazılı: السايىه. Burada sin’den sonra durur.",
+   "en": "An alif is written in the word: السايىه. Here it stands after the sin."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/34v",
+  "kelime": {
+   "7:95": [
+    3
+   ]
+  },
+  "ceviriyazi": {
+   "7:95": [
+    "الساىٮه"
+   ]
+  },
+  "benzer": true,
+  "en": 1200,
+  "boy": 412,
+  "odak": 48
+ },
+ {
+  "dosya": "7-95-or-2165.jpg",
+  "konu": "hemze-elif",
+  "tur": "ceviri",
+  "yer": [
+   "7:95"
+  ],
+  "yazi": {
+   "7:95": [
+    "السايىه"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "3r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "Fazladan elif burada da var, sin’den sonra: السايىه. Yeşil, bugünkü baskıda olmayan harftir.",
+   "en": "The extra alif is here as well, after the sin: السايىه. Green marks a letter today’s print does not have."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/3r",
+  "kelime": {
+   "7:95": [
+    3
+   ]
+  },
+  "ceviriyazi": {
+   "7:95": [
+    "الساٮٮه"
+   ]
+  },
+  "benzer": true,
+  "en": 1200,
+  "boy": 274,
+  "odak": 39
+ },
+ {
+  "dosya": "13-6-arabe-328.jpg",
+  "konu": "hemze-elif",
+  "tur": "yazma",
+  "yer": [
+   "13:6"
+  ],
+  "yazi": {
+   "13:6": [
+    "بالسييه"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "50r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Karşılaştırma: aynı nüsha, aynı kelime. 13:6’da bu elif yok: بالسييه.",
+   "en": "For comparison: the same manuscript, the same word. In 13:6 this alif is absent: بالسييه."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/50r",
+  "kelime": {
+   "13:6": [
+    1
+   ]
+  },
+  "ceviriyazi": {
+   "13:6": [
+    "ٮالسىٮه"
+   ]
+  },
+  "karsi": "7:95",
+  "en": 1200,
+  "boy": 413,
+  "odak": 49
+ },
+ {
+  "dosya": "7-129-dam-01-25.jpg",
+  "konu": "hemze-elif",
+  "tur": "ceviri",
+  "yer": [
+   "7:129"
+  ],
+  "yazi": {
+   "7:129": [
+    "جايتنا"
+   ]
+  },
+  "kurum": {
+   "tr": "Yazmalar Evi, Sana",
+   "en": "House of Manuscripts, Sanaa"
+  },
+  "no": {
+   "tr": "DAM 01-25.1",
+   "en": "DAM 01-25.1"
+  },
+  "kisa": {
+   "tr": "Sana, DAM 01-25.1",
+   "en": "Sanaa, DAM 01-25.1"
+  },
+  "yaprak": "6r",
+  "tarih": {
+   "tr": "700 dolayı",
+   "en": "about 700"
+  },
+  "soz": {
+   "tr": "İlk yazımda elif de ye de var: جايتنا. Elif sonradan silinmiştir (pembe). Açık mavi, bugünkü baskıdakinden farklı bir harftir.",
+   "en": "The first hand has both the alif and the ya: جايتنا. The alif was erased later (pink). Pale blue marks a letter that differs from today’s print."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/116/page/6r",
+  "kelime": {
+   "7:129": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "7:129": [
+    "حايتنا"
+   ]
+  },
+  "ayrica": [
+   "11:53"
+  ],
+  "en": 1200,
+  "boy": 251,
+  "odak": 51
+ },
+ {
+  "dosya": "7-204-baski.jpg",
+  "konu": "hemze-elif",
+  "tur": "baski",
+  "yer": [
+   "7:204"
+  ],
+  "eser": {
+   "tr": "Medine mushafı, quran.com’daki baskı; çerçeveler ve noktalar 2024’teki sayımdan",
+   "en": "The Medina mushaf as printed on quran.com; the frames and dots are from the count of 2024"
+  },
+  "soz": {
+   "tr": "Hemze ye’nin başında değil, solunda, uzayan kuyruğunun üstünde durur. Onu satıra indiren sayıdır: ayetin 10 elifi kırmızı noktalarla işaretli. Pembe çerçevedeki kelimede hemze zaten satırdadır.",
+   "en": "The hamza is not on the head of the ya. It floats to the left of it, above the drawn-out tail. It is the number that brings it down to the line: the 10 alifs of the verse are marked with red dots. In the word in the pink frame the hamza already stands on the line."
+  },
+  "kaynak": "https://quran.com/7/204",
+  "kelime": {
+   "7:204": [
+    1
+   ]
+  },
+  "en": 1200,
+  "boy": 299,
+  "odak": 26
+ },
+ {
+  "dosya": "7-204-or-2165.jpg",
+  "konu": "hemze-elif",
+  "tur": "ceviri",
+  "yer": [
+   "7:204"
+  ],
+  "yazi": {
+   "7:204": [
+    "اقرى"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "7v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "İlk yazımda bu kelimenin bir elifi daha var: اقرى. Kelimenin başındadır, hemzenin yerinde değil. Pembe, ilk yazımda olup sonradan silinen harftir.",
+   "en": "In the first hand this word has one more alif: اقرى. It stands at the start of the word, not where the hamza is. Pink marks a letter of the first hand that was erased later."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/7v",
+  "kelime": {
+   "7:204": [
+    1
+   ]
+  },
+  "ceviriyazi": {
+   "7:204": [
+    "اٯرے"
+   ]
+  },
+  "benzer": true,
+  "en": 1200,
+  "boy": 274,
+  "odak": 41,
+  "yan": true
+ },
+ {
+  "dosya": "10-28-we-ii-1913.jpg",
+  "konu": "hemze-elif",
+  "tur": "yazma",
+  "yer": [
+   "10:28"
+  ],
+  "yazi": {
+   "10:28": [
+    "وشركاوكم"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "78v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Vav başka mürekkeple, sonradan yazılmış: وشركاوكم. Altında ilk yazımdan bir iz görünmüyor.",
+   "en": "The waw was written later, in another ink: وشركاوكم. No trace of an earlier letter is visible under it."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/78v",
+  "kelime": {
+   "10:28": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "10:28": [
+    "وشرکاوکم"
+   ]
+  },
+  "benzer": true,
+  "en": 1200,
+  "boy": 369,
+  "odak": 52
+ },
+ {
+  "dosya": "10-28-e-20.jpg",
+  "konu": "hemze-elif",
+  "tur": "ceviri",
+  "yer": [
+   "10:28"
+  ],
+  "yazi": {
+   "10:28": [
+    "وشركاكم"
+   ]
+  },
+  "kurum": {
+   "tr": "Doğu Yazmaları Enstitüsü, St. Petersburg",
+   "en": "Institute of Oriental Manuscripts, St Petersburg"
+  },
+  "no": {
+   "tr": "E-20",
+   "en": "E-20"
+  },
+  "kisa": {
+   "tr": "St. Petersburg, E-20",
+   "en": "St Petersburg, E-20"
+  },
+  "yaprak": "25r",
+  "tarih": {
+   "tr": "660–800",
+   "en": "660–800"
+  },
+  "soz": {
+   "tr": "Vav yok: وشركاكم. Bu mushafta sayılan hemze orada satıra iner.",
+   "en": "There is no waw: وشركاكم. In this mushaf the counted hamza comes down to the line there."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/165/page/25r",
+  "kelime": {
+   "10:28": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "10:28": [
+    "وشركاكم"
+   ]
+  },
+  "en": 1200,
+  "boy": 274,
+  "odak": 76,
+  "benzer": true
+ },
+ {
+  "dosya": "29-10-ma-vi-165.jpg",
+  "konu": "hemze-elif",
+  "tur": "yazma",
+  "yer": [
+   "29:10"
+  ],
+  "yazi": {
+   "29:10": [
+    "ولاين"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "55r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Elif de ye de yazılı: ولاين.",
+   "en": "Both the alif and the ya are written: ولاين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/55r",
+  "kelime": {
+   "29:10": [
+    15
+   ]
+  },
+  "ceviriyazi": {
+   "29:10": [
+    "ولاٮں"
+   ]
+  },
+  "ayrica": [
+   "2:145",
+   "7:90",
+   "7:134",
+   "7:149"
+  ],
+  "en": 1200,
+  "boy": 424,
+  "odak": 44
+ },
+ {
+  "dosya": "29-10-e-20.jpg",
+  "konu": "hemze-elif",
+  "tur": "ceviri",
+  "yer": [
+   "29:10"
+  ],
+  "yazi": {
+   "29:10": [
+    "ولاين"
+   ]
+  },
+  "kurum": {
+   "tr": "Doğu Yazmaları Enstitüsü, St. Petersburg",
+   "en": "Institute of Oriental Manuscripts, St Petersburg"
+  },
+  "no": {
+   "tr": "E-20",
+   "en": "E-20"
+  },
+  "kisa": {
+   "tr": "St. Petersburg, E-20",
+   "en": "St Petersburg, E-20"
+  },
+  "yaprak": "42v",
+  "tarih": {
+   "tr": "660–800",
+   "en": "660–800"
+  },
+  "soz": {
+   "tr": "Elif de ye de yazılı: ولاين.",
+   "en": "Both the alif and the ya are written: ولاين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/165/page/42v",
+  "kelime": {
+   "29:10": [
+    15
+   ]
+  },
+  "ceviriyazi": {
+   "29:10": [
+    "ولاٮن"
+   ]
+  },
+  "ayrica": [
+   "2:145",
+   "7:90",
+   "7:134",
+   "7:149"
+  ],
+  "en": 1200,
+  "boy": 274,
+  "odak": 76
+ },
+ {
+  "dosya": "29-61-ma-vi-165.jpg",
+  "konu": "hemze-elif",
+  "tur": "yazma",
+  "yer": [
+   "29:61"
+  ],
+  "yazi": {
+   "29:61": [
+    "ولاين"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "57v",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Elif de ye de yazılı: ولاين.",
+   "en": "Both the alif and the ya are written: ولاين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/57v",
+  "kelime": {
+   "29:61": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "29:61": [
+    "ولاٮں"
+   ]
+  },
+  "en": 1200,
+  "boy": 501,
+  "odak": 49
+ },
+ {
+  "dosya": "29-61-e-20.jpg",
+  "konu": "hemze-elif",
+  "tur": "ceviri",
+  "yer": [
+   "29:61",
+   "29:63"
+  ],
+  "yazi": {
+   "29:61": [
+    "ولاين"
+   ],
+   "29:63": [
+    "ولاين"
+   ]
+  },
+  "kurum": {
+   "tr": "Doğu Yazmaları Enstitüsü, St. Petersburg",
+   "en": "Institute of Oriental Manuscripts, St Petersburg"
+  },
+  "no": {
+   "tr": "E-20",
+   "en": "E-20"
+  },
+  "kisa": {
+   "tr": "St. Petersburg, E-20",
+   "en": "St Petersburg, E-20"
+  },
+  "yaprak": "44v",
+  "tarih": {
+   "tr": "660–800",
+   "en": "660–800"
+  },
+  "soz": {
+   "tr": "İki ayette de elif de ye de yazılı: ولاين.",
+   "en": "Both the alif and the ya are written in both verses: ولاين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/165/page/44v",
+  "kelime": {
+   "29:61": [
+    0
+   ],
+   "29:63": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "29:61": [
+    "ولاٮں"
+   ],
+   "29:63": [
+    "ولاٮن"
+   ]
+  },
+  "en": 1200,
+  "boy": 640,
+  "odak": 45
+ },
+ {
+  "dosya": "30-58-ma-vi-165.jpg",
+  "konu": "hemze-elif",
+  "tur": "yazma",
+  "yer": [
+   "30:58"
+  ],
+  "yazi": {
+   "30:58": [
+    "ولاين"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "61v",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Elif de ye de yazılı: ولاين.",
+   "en": "Both the alif and the ya are written: ولاين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/61v",
+  "kelime": {
+   "30:58": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "30:58": [
+    "ولاٮں"
+   ]
+  },
+  "en": 1200,
+  "boy": 439,
+  "odak": 57
+ },
+ {
+  "dosya": "30-58-is-1615.jpg",
+  "konu": "hemze-elif",
+  "tur": "yazma",
+  "yer": [
+   "30:58"
+  ],
+  "yazi": {
+   "30:58": [
+    "ولاين"
+   ]
+  },
+  "kurum": {
+   "tr": "Chester Beatty Kütüphanesi, Dublin",
+   "en": "Chester Beatty Library, Dublin"
+  },
+  "no": {
+   "tr": "Is 1615 I",
+   "en": "Is 1615 I"
+  },
+  "kisa": {
+   "tr": "Dublin, Is 1615 I",
+   "en": "Dublin, Is 1615 I"
+  },
+  "yaprak": "6r",
+  "tarih": {
+   "tr": "640–700",
+   "en": "640–700"
+  },
+  "hak": "© The Trustees of the Chester Beatty Library, Dublin",
+  "soz": {
+   "tr": "Elif de ye de yazılı: ولاين. Ye sonradan düzeltilmiştir.",
+   "en": "Both the alif and the ya are written: ولاين. The ya was corrected later."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/377/page/6r",
+  "kelime": {
+   "30:58": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "30:58": [
+    "ولاٮں"
+   ]
+  },
+  "en": 1200,
+  "boy": 412,
+  "odak": 47
+ },
+ {
+  "dosya": "2-81-arabe-6430.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "2:81"
+  ],
+  "yazi": {
+   "2:81": [
+    "واحاطت"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6430",
+   "en": "Arabe 6430"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6430",
+   "en": "Paris, Arabe 6430"
+  },
+  "yaprak": "5v",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: واحاطت.",
+   "en": "The long alif is written as a letter: واحاطت."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/783/page/5v",
+  "kelime": {
+   "2:81": [
+    4
+   ]
+  },
+  "en": 1200,
+  "boy": 386,
+  "odak": 67
+ },
+ {
+  "dosya": "2-81-doha-3154.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "2:81"
+  ],
+  "yazi": {
+   "2:81": [
+    "واحاطت"
+   ]
+  },
+  "kurum": {
+   "tr": "Katar Millî Kütüphanesi, Doha",
+   "en": "Qatar National Library, Doha"
+  },
+  "no": {
+   "tr": "HC.MS.03154",
+   "en": "HC.MS.03154"
+  },
+  "kisa": {
+   "tr": "Doha, HC.MS.03154",
+   "en": "Doha, HC.MS.03154"
+  },
+  "yaprak": "5v",
+  "tarih": null,
+  "hak": "Qatar National Library, Heritage Library",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: واحاطت.",
+   "en": "The long alif is written as a letter: واحاطت."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/1454/page/5v",
+  "kelime": {
+   "2:81": [
+    4
+   ]
+  },
+  "ceviriyazi": {
+   "2:81": [
+    "واحاطٮ"
+   ]
+  },
+  "en": 1200,
+  "boy": 377,
+  "odak": 62
+ },
+ {
+  "dosya": "2-210-arabe-331.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "2:210"
+  ],
+  "yazi": {
+   "2:210": [
+    "الغمام"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 331",
+   "en": "Arabe 331"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 331",
+   "en": "Paris, Arabe 331"
+  },
+  "yaprak": "6r",
+  "tarih": {
+   "tr": "660–700",
+   "en": "660–700"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: الغمام. 25:25’teki بِالْغَمَامِ aynı kelimedir; bugünkü baskı da 2:210’da elifi yazar.",
+   "en": "The long alif is written as a letter: الغمام. بِالْغَمَامِ in 25:25 is the same word; today’s print, too, writes the alif in 2:210."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/32/page/6r",
+  "kelime": {
+   "2:210": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "2:210": [
+    "العمام"
+   ]
+  },
+  "ayrica": [
+   "25:25"
+  ],
+  "en": 1200,
+  "boy": 411,
+  "odak": 22
+ },
+ {
+  "dosya": "3-49-arabe-337.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:49"
+  ],
+  "yazi": {
+   "3:49": [
+    "اسرايل"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 337 (b)",
+   "en": "Arabe 337 (b)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 337 (b)",
+   "en": "Paris, Arabe 337 (b)"
+  },
+  "yaprak": "9r",
+  "tarih": {
+   "tr": "700–850",
+   "en": "700–850"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: اسرايل.",
+   "en": "The long alif is written as a letter: اسرايل."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/559/page/9r",
+  "kelime": {
+   "3:49": [
+    3
+   ]
+  },
+  "en": 1200,
+  "boy": 210,
+  "odak": 22
+ },
+ {
+  "dosya": "3-49-arabe-339.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:49"
+  ],
+  "yazi": {
+   "3:49": [
+    "اسرايل"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 339",
+   "en": "Arabe 339"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 339",
+   "en": "Paris, Arabe 339"
+  },
+  "yaprak": "14v",
+  "tarih": {
+   "tr": "700–900",
+   "en": "700–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: اسرايل.",
+   "en": "The long alif is written as a letter: اسرايل."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/41/page/14v",
+  "kelime": {
+   "3:49": [
+    3
+   ]
+  },
+  "en": 1200,
+  "boy": 381,
+  "odak": 67
+ },
+ {
+  "dosya": "3-49-doha-3184.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:49"
+  ],
+  "yazi": {
+   "3:49": [
+    "اسرايل"
+   ]
+  },
+  "kurum": {
+   "tr": "Katar Millî Kütüphanesi, Doha",
+   "en": "Qatar National Library, Doha"
+  },
+  "no": {
+   "tr": "HC.MS.03184",
+   "en": "HC.MS.03184"
+  },
+  "kisa": {
+   "tr": "Doha, HC.MS.03184",
+   "en": "Doha, HC.MS.03184"
+  },
+  "yaprak": "1r",
+  "tarih": {
+   "tr": "750–900",
+   "en": "750–900"
+  },
+  "hak": "Qatar National Library, Heritage Library",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: اسرايل. Kelimenin ilk elifi bir üst satırın sonundadır.",
+   "en": "The long alif is written as a letter: اسرايل. The first alif of the word stands at the end of the line above."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/1334/page/1r",
+  "kelime": {
+   "3:49": [
+    3
+   ]
+  },
+  "ceviriyazi": {
+   "3:49": [
+    "اسراىل"
+   ]
+  },
+  "en": 1200,
+  "boy": 214,
+  "odak": 70
+ },
+ {
+  "dosya": "3-49-dani.jpg",
+  "konu": "uzun-elif",
+  "tur": "okuyus",
+  "yer": [
+   "3:49"
+  ],
+  "eser": {
+   "tr": "Dânî (ö. 1053), el-Mukni‘, mushafların yazımı üzerine",
+   "en": "ad-Dānī (d. 1053), al-Muqniʿ, on the spelling of the codices"
+  },
+  "soz": {
+   "tr": "Dânî bu kelime için şöyle der: “Mushafların çoğunda elifle yazılmıştır … Medine’nin ve eski Irak’ın bazı mushaflarında elifsiz buldum. Elifli olanı daha çoktur.”",
+   "en": "Ad-Dānī says of this word: “It is written with the alif in most codices … I found it without an alif in some codices of Medina and old ones of Iraq. Keeping it is more frequent.”"
+  },
+  "kaynak": "https://archive.org/details/alfirdwsiy2018_gmail_1462_201809/page/n272",
+  "kelime": {
+   "3:49": [
+    3
+   ]
+  },
+  "en": 1200,
+  "boy": 257,
+  "odak": 60
+ },
+ {
+  "dosya": "3-66-arabe-5122.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:66"
+  ],
+  "yazi": {
+   "3:66": [
+    "حاججتم"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 5122",
+   "en": "Arabe 5122"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 5122",
+   "en": "Paris, Arabe 5122"
+  },
+  "yaprak": "32v",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Burada da elif yazılı.",
+   "en": "Here too the alif is written."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/755/page/32v",
+  "en": 1200,
+  "boy": 224,
+  "odak": 57,
+  "kelime": {
+   "3:66": [
+    2
+   ]
+  }
+ },
+ {
+  "dosya": "3-66-is-1431.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:66"
+  ],
+  "yazi": {
+   "3:66": [
+    "حاججتم"
+   ]
+  },
+  "kurum": {
+   "tr": "Chester Beatty Kütüphanesi, Dublin",
+   "en": "Chester Beatty Library, Dublin"
+  },
+  "no": {
+   "tr": "Is 1431, İbnü’l-Bevvâb nüshası, Bağdat",
+   "en": "Is 1431, copied by Ibn al-Bawwāb in Baghdad"
+  },
+  "kisa": {
+   "tr": "Dublin, Is 1431",
+   "en": "Dublin, Is 1431"
+  },
+  "yaprak": "35r",
+  "tarih": {
+   "tr": "1000–1001",
+   "en": "1000–1001"
+  },
+  "hak": "© The Trustees of the Chester Beatty Library, Dublin",
+  "soz": {
+   "tr": "Bağdat’ta yazılan bu ünlü nüshada da elif satırda.",
+   "en": "In this famous copy from Baghdad, too, the alif is on the line."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/152/page/35r",
+  "en": 1200,
+  "boy": 303,
+  "odak": 10,
+  "kelime": {
+   "3:66": [
+    2
+   ]
+  }
+ },
+ {
+  "dosya": "3-69-arabe-339.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:69"
+  ],
+  "yazi": {
+   "3:69": [
+    "الكتاب"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 339",
+   "en": "Arabe 339"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 339",
+   "en": "Paris, Arabe 339"
+  },
+  "yaprak": "15v",
+  "tarih": {
+   "tr": "700–900",
+   "en": "700–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: الكتاب.",
+   "en": "The long alif is written as a letter: الكتاب."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/41/page/15v",
+  "kelime": {
+   "3:69": [
+    4
+   ]
+  },
+  "en": 1200,
+  "boy": 453,
+  "odak": 55
+ },
+ {
+  "dosya": "3-69-arabe-6430.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:69"
+  ],
+  "yazi": {
+   "3:69": [
+    "الكتاب"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6430",
+   "en": "Arabe 6430"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6430",
+   "en": "Paris, Arabe 6430"
+  },
+  "yaprak": "26r",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: الكتاب.",
+   "en": "The long alif is written as a letter: الكتاب."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/783/page/26r",
+  "kelime": {
+   "3:69": [
+    4
+   ]
+  },
+  "en": 1200,
+  "boy": 356,
+  "odak": 26
+ },
+ {
+  "dosya": "3-87-samarkand.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:87"
+  ],
+  "yazi": {
+   "3:87": [
+    "والملايكه"
+   ]
+  },
+  "kurum": {
+   "tr": "Semerkant nüshasının 1905 tıpkıbasımı, Berlin Devlet Kütüphanesi",
+   "en": "1905 facsimile of the Samarkand codex, Berlin State Library"
+  },
+  "no": {
+   "tr": "gr.2\" Zu 5956",
+   "en": "gr.2\" Zu 5956"
+  },
+  "kisa": {
+   "tr": "Semerkant nüshası",
+   "en": "Samarkand codex"
+  },
+  "yaprak": "57r",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: والملايكه. Kelimenin başı (وا) bir üst satırın sonundadır.",
+   "en": "The long alif is written as a letter: والملايكه. The word begins (وا) at the end of the line above."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/141/page/57r",
+  "ceviriyazi": {
+   "3:87": [
+    "والملاٮکه"
+   ]
+  },
+  "en": 1200,
+  "boy": 229,
+  "odak": 77,
+  "kelime": {
+   "3:87": [
+    6
+   ]
+  }
+ },
+ {
+  "dosya": "2-161-samarkand.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "2:161"
+  ],
+  "yazi": {
+   "2:161": [
+    "والمليكه"
+   ]
+  },
+  "kurum": {
+   "tr": "Semerkant nüshasının 1905 tıpkıbasımı, Berlin Devlet Kütüphanesi",
+   "en": "1905 facsimile of the Samarkand codex, Berlin State Library"
+  },
+  "no": {
+   "tr": "gr.2\" Zu 5956",
+   "en": "gr.2\" Zu 5956"
+  },
+  "kisa": {
+   "tr": "Semerkant nüshası",
+   "en": "Samarkand codex"
+  },
+  "yaprak": "29v",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Karşılaştırma: aynı nüsha, aynı söz. 2:161’de elif yok: والمليكه.",
+   "en": "For comparison: the same manuscript, the same phrase. In 2:161 there is no alif: والمليكه."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/141/page/29v",
+  "kelime": {
+   "2:161": [
+    10
+   ]
+  },
+  "ceviriyazi": {
+   "2:161": [
+    "والملٮکه"
+   ]
+  },
+  "karsi": "3:87",
+  "en": 1200,
+  "boy": 447,
+  "odak": 43
+ },
+ {
+  "dosya": "3-121-arabe-343.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:121"
+  ],
+  "yazi": {
+   "3:121": [
+    "مقاعد"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 343",
+   "en": "Arabe 343"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 343",
+   "en": "Paris, Arabe 343"
+  },
+  "yaprak": "25r",
+  "tarih": {
+   "tr": "750–900",
+   "en": "750–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: مقاعد.",
+   "en": "The long alif is written as a letter: مقاعد."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/599/page/25r",
+  "kelime": {
+   "3:121": [
+    6
+   ]
+  },
+  "en": 1200,
+  "boy": 194,
+  "odak": 56,
+  "ayrica": [
+   "72:9"
+  ]
+ },
+ {
+  "dosya": "3-121-arabe-6430.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:121"
+  ],
+  "yazi": {
+   "3:121": [
+    "مقاعد"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6430",
+   "en": "Arabe 6430"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6430",
+   "en": "Paris, Arabe 6430"
+  },
+  "yaprak": "29v",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: مقاعد.",
+   "en": "The long alif is written as a letter: مقاعد."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/783/page/29v",
+  "kelime": {
+   "3:121": [
+    6
+   ]
+  },
+  "en": 1200,
+  "boy": 365,
+  "odak": 78,
+  "ayrica": [
+   "72:9"
+  ]
+ },
+ {
+  "dosya": "3-187-arabe-339.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:187"
+  ],
+  "yazi": {
+   "3:187": [
+    "الكتاب"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 339",
+   "en": "Arabe 339"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 339",
+   "en": "Paris, Arabe 339"
+  },
+  "yaprak": "24r",
+  "tarih": {
+   "tr": "700–900",
+   "en": "700–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: الكتاب.",
+   "en": "The long alif is written as a letter: الكتاب."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/41/page/24r",
+  "kelime": {
+   "3:187": [
+    6
+   ]
+  },
+  "en": 1200,
+  "boy": 449,
+  "odak": 48
+ },
+ {
+  "dosya": "3-187-arabe-6430.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "3:187"
+  ],
+  "yazi": {
+   "3:187": [
+    "الكتاب"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6430",
+   "en": "Arabe 6430"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6430",
+   "en": "Paris, Arabe 6430"
+  },
+  "yaprak": "33v",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: الكتاب.",
+   "en": "The long alif is written as a letter: الكتاب."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/783/page/33v",
+  "kelime": {
+   "3:187": [
+    6
+   ]
+  },
+  "en": 1200,
+  "boy": 360,
+  "odak": 72
+ },
+ {
+  "dosya": "6-38-arabe-328.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "6:38"
+  ],
+  "yazi": {
+   "6:38": [
+    "طاير"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "23v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: طاير.",
+   "en": "The long alif is written as a letter: طاير."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/23v",
+  "kelime": {
+   "6:38": [
+    6
+   ]
+  },
+  "ceviriyazi": {
+   "6:38": [
+    "طاٮر"
+   ]
+  },
+  "ayrica": [
+   "7:131",
+   "17:13",
+   "27:47",
+   "36:19"
+  ],
+  "en": 1200,
+  "boy": 420,
+  "odak": 68
+ },
+ {
+  "dosya": "7-97-arabe-343.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "7:97"
+  ],
+  "yazi": {
+   "7:97": [
+    "بياتا"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 343",
+   "en": "Arabe 343"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 343",
+   "en": "Paris, Arabe 343"
+  },
+  "yaprak": "64r",
+  "tarih": {
+   "tr": "750–900",
+   "en": "750–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: بياتا.",
+   "en": "The long alif is written as a letter: بياتا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/599/page/64r",
+  "kelime": {
+   "7:97": [
+    6
+   ]
+  },
+  "en": 1200,
+  "boy": 187,
+  "odak": 52
+ },
+ {
+  "dosya": "7-97-we-ii-1956.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "7:97"
+  ],
+  "yazi": {
+   "7:97": [
+    "بياتا"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1956",
+   "en": "Wetzstein II 1956"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1956",
+   "en": "Berlin, Wetzstein II 1956"
+  },
+  "yaprak": "20r",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: بياتا.",
+   "en": "The long alif is written as a letter: بياتا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/444/page/20r",
+  "kelime": {
+   "7:97": [
+    6
+   ]
+  },
+  "en": 1200,
+  "boy": 287,
+  "odak": 41
+ },
+ {
+  "dosya": "7-97-arabe-6430.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "7:97"
+  ],
+  "yazi": {
+   "7:97": [
+    "بياتا"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6430",
+   "en": "Arabe 6430"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6430",
+   "en": "Paris, Arabe 6430"
+  },
+  "yaprak": "85r",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: بياتا.",
+   "en": "The long alif is written as a letter: بياتا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/783/page/85r",
+  "kelime": {
+   "7:97": [
+    6
+   ]
+  },
+  "en": 1200,
+  "boy": 314,
+  "odak": 72
+ },
+ {
+  "dosya": "7-101-we-ii-1913.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "7:101"
+  ],
+  "yazi": {
+   "7:101": [
+    "بالبينات"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "59v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Uzun elif burada da yazılı. Harflerin çoğunun üstünden sonraki bir el siyah mürekkeple geçmiştir. Kelimenin başı bir üst satırdadır.",
+   "en": "The long alif is written here as well. A later hand went over most of the letters in black ink. The word begins on the line above."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/59v",
+  "kelime": {
+   "7:101": [
+    9
+   ]
+  },
+  "en": 1200,
+  "boy": 382,
+  "odak": 80
+ },
+ {
+  "dosya": "7-101-arabe-5122.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "7:101"
+  ],
+  "yazi": {
+   "7:101": [
+    "بالبينات"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 5122",
+   "en": "Arabe 5122"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 5122",
+   "en": "Paris, Arabe 5122"
+  },
+  "yaprak": "85v",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: بالبينات.",
+   "en": "The long alif is written as a letter: بالبينات."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/755/page/85v",
+  "kelime": {
+   "7:101": [
+    9
+   ]
+  },
+  "en": 1200,
+  "boy": 270,
+  "odak": 19
+ },
+ {
+  "dosya": "7-131-arabe-6430.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "7:131"
+  ],
+  "yazi": {
+   "7:131": [
+    "طايرهم"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6430",
+   "en": "Arabe 6430"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6430",
+   "en": "Paris, Arabe 6430"
+  },
+  "yaprak": "71v",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: طايرهم.",
+   "en": "The long alif is written as a letter: طايرهم."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/783/page/71v",
+  "kelime": {
+   "7:131": [
+    15
+   ]
+  },
+  "en": 1200,
+  "boy": 307,
+  "odak": 28
+ },
+ {
+  "dosya": "11-62-is-1431.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "11:62"
+  ],
+  "yazi": {
+   "11:62": [
+    "اتنهانا"
+   ]
+  },
+  "kurum": {
+   "tr": "Chester Beatty Kütüphanesi, Dublin",
+   "en": "Chester Beatty Library, Dublin"
+  },
+  "no": {
+   "tr": "Is 1431, İbnü’l-Bevvâb nüshası, Bağdat",
+   "en": "Is 1431, copied by Ibn al-Bawwāb in Baghdad"
+  },
+  "kisa": {
+   "tr": "Dublin, Is 1431",
+   "en": "Dublin, Is 1431"
+  },
+  "yaprak": "111v",
+  "tarih": {
+   "tr": "1000–1001",
+   "en": "1000–1001"
+  },
+  "hak": "© The Trustees of the Chester Beatty Library, Dublin",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: اتنهانا.",
+   "en": "The long alif is written as a letter: اتنهانا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/152/page/111v",
+  "kelime": {
+   "11:62": [
+    8
+   ]
+  },
+  "en": 1200,
+  "boy": 333,
+  "odak": 36
+ },
+ {
+  "dosya": "12-39-arabe-343.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "12:39"
+  ],
+  "yazi": {
+   "12:39": [
+    "الواحد"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 343",
+   "en": "Arabe 343"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 343",
+   "en": "Paris, Arabe 343"
+  },
+  "yaprak": "94r",
+  "tarih": {
+   "tr": "750–900",
+   "en": "750–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: الواحد. Kelime iki satıra bölünmüştür.",
+   "en": "The long alif is written as a letter: الواحد. The word is split over two lines."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/599/page/94r",
+  "kelime": {
+   "12:39": [
+    7
+   ]
+  },
+  "en": 1200,
+  "boy": 88,
+  "odak": 7
+ },
+ {
+  "dosya": "12-39-arabe-6430.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "12:39"
+  ],
+  "yazi": {
+   "12:39": [
+    "الواحد"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6430",
+   "en": "Arabe 6430"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6430",
+   "en": "Paris, Arabe 6430"
+  },
+  "yaprak": "119v",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: الواحد.",
+   "en": "The long alif is written as a letter: الواحد."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/783/page/119v",
+  "kelime": {
+   "12:39": [
+    7
+   ]
+  },
+  "en": 1200,
+  "boy": 328,
+  "odak": 31
+ },
+ {
+  "dosya": "15-68-is-1431.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "15:68"
+  ],
+  "yazi": {
+   "15:68": [
+    "هاولاء"
+   ]
+  },
+  "kurum": {
+   "tr": "Chester Beatty Kütüphanesi, Dublin",
+   "en": "Chester Beatty Library, Dublin"
+  },
+  "no": {
+   "tr": "Is 1431, İbnü’l-Bevvâb nüshası, Bağdat",
+   "en": "Is 1431, copied by Ibn al-Bawwāb in Baghdad"
+  },
+  "kisa": {
+   "tr": "Dublin, Is 1431",
+   "en": "Dublin, Is 1431"
+  },
+  "yaprak": "127r",
+  "tarih": {
+   "tr": "1000–1001",
+   "en": "1000–1001"
+  },
+  "hak": "© The Trustees of the Chester Beatty Library, Dublin",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: هاولاء.",
+   "en": "The long alif is written as a letter: هاولاء."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/152/page/127r",
+  "kelime": {
+   "15:68": [
+    2
+   ]
+  },
+  "en": 1200,
+  "boy": 500,
+  "odak": 60
+ },
+ {
+  "dosya": "29-23-arabe-6430.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "29:23"
+  ],
+  "yazi": {
+   "29:23": [
+    "بايات",
+    "ييسوا"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6430",
+   "en": "Arabe 6430"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6430",
+   "en": "Paris, Arabe 6430"
+  },
+  "yaprak": "178v",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: بايات. İkinci kelimede hemzenin yerinde ye var: ييسوا.",
+   "en": "The long alif is written as a letter: بايات. In the second word a ya stands in place of the hamza: ييسوا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/783/page/178v",
+  "kelime": {
+   "29:23": [
+    2,
+    6
+   ]
+  },
+  "en": 1200,
+  "boy": 243,
+  "odak": 87
+ },
+ {
+  "dosya": "29-23-e-20.jpg",
+  "konu": "uzun-elif",
+  "tur": "ceviri",
+  "yer": [
+   "29:23"
+  ],
+  "yazi": {
+   "29:23": [
+    "بايات"
+   ]
+  },
+  "kurum": {
+   "tr": "Doğu Yazmaları Enstitüsü, St. Petersburg",
+   "en": "Institute of Oriental Manuscripts, St Petersburg"
+  },
+  "no": {
+   "tr": "E-20",
+   "en": "E-20"
+  },
+  "kisa": {
+   "tr": "St. Petersburg, E-20",
+   "en": "St Petersburg, E-20"
+  },
+  "yaprak": "43r",
+  "tarih": {
+   "tr": "660–800",
+   "en": "660–800"
+  },
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: بايات. Corpus Coranicum onu bugünkü baskıda olmayan bir harf diye işaretler.",
+   "en": "The long alif is written as a letter: بايات. Corpus Coranicum marks it as a letter today’s print does not have."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/165/page/43r",
+  "kelime": {
+   "29:23": [
+    2
+   ]
+  },
+  "ceviriyazi": {
+   "29:23": [
+    "باٮات"
+   ]
+  },
+  "en": 1200,
+  "boy": 274,
+  "odak": 93,
+  "ayrica": [
+   "45:8"
+  ]
+ },
+ {
+  "dosya": "30-53-arabe-343.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "30:53"
+  ],
+  "yazi": {
+   "30:53": [
+    "ضلالتهم"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 343",
+   "en": "Arabe 343"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 343",
+   "en": "Paris, Arabe 343"
+  },
+  "yaprak": "155r",
+  "tarih": {
+   "tr": "750–900",
+   "en": "750–900"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: ضلالتهم.",
+   "en": "The long alif is written as a letter: ضلالتهم."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/599/page/155r",
+  "kelime": {
+   "30:53": [
+    5
+   ]
+  },
+  "en": 1200,
+  "boy": 198,
+  "odak": 36,
+  "ayrica": [
+   "27:81"
+  ]
+ },
+ {
+  "dosya": "30-53-arabe-6430.jpg",
+  "konu": "uzun-elif",
+  "tur": "yazma",
+  "yer": [
+   "30:53"
+  ],
+  "yazi": {
+   "30:53": [
+    "ضلالتهم"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 6430",
+   "en": "Arabe 6430"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 6430",
+   "en": "Paris, Arabe 6430"
+  },
+  "yaprak": "183r",
+  "tarih": {
+   "tr": "900–1000",
+   "en": "900–1000"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: ضلالتهم.",
+   "en": "The long alif is written as a letter: ضلالتهم."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/783/page/183r",
+  "kelime": {
+   "30:53": [
+    5
+   ]
+  },
+  "en": 1200,
+  "boy": 349,
+  "odak": 74,
+  "ayrica": [
+   "27:81"
+  ]
+ },
+ {
+  "dosya": "36-19-or-2165.jpg",
+  "konu": "uzun-elif",
+  "tur": "ceviri",
+  "yer": [
+   "36:19"
+  ],
+  "yazi": {
+   "36:19": [
+    "طايركم"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "104r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı: طايركم. Yeşil, bugünkü baskıda olmayan harftir.",
+   "en": "The long alif is written as a letter: طايركم. Green marks a letter today’s print does not have."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/104r",
+  "kelime": {
+   "36:19": [
+    1
+   ]
+  },
+  "ceviriyazi": {
+   "36:19": [
+    "طاٮركم"
+   ]
+  },
+  "ayrica": [
+   "7:131",
+   "6:38",
+   "17:13",
+   "27:47"
+  ],
+  "en": 1200,
+  "boy": 274,
+  "odak": 70
+ },
+ {
+  "dosya": "2-31-samarkand.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "2:31"
+  ],
+  "yazi": {
+   "2:31": [
+    "انبونى"
+   ]
+  },
+  "kurum": {
+   "tr": "Semerkant nüshasının 1905 tıpkıbasımı, Berlin Devlet Kütüphanesi",
+   "en": "1905 facsimile of the Samarkand codex, Berlin State Library"
+  },
+  "no": {
+   "tr": "gr.2\" Zu 5956",
+   "en": "gr.2\" Zu 5956"
+  },
+  "kisa": {
+   "tr": "Semerkant nüshası",
+   "en": "Samarkand codex"
+  },
+  "yaprak": "4v",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: انبونى.",
+   "en": "No hamza is written: انبونى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/141/page/4v",
+  "kelime": {
+   "2:31": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "2:31": [
+    "اںٮوںے"
+   ]
+  },
+  "en": 1200,
+  "boy": 542,
+  "odak": 50
+ },
+ {
+  "dosya": "2-65-doha-3154.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "2:65"
+  ],
+  "yazi": {
+   "2:65": [
+    "خسين"
+   ]
+  },
+  "kurum": {
+   "tr": "Katar Millî Kütüphanesi, Doha",
+   "en": "Qatar National Library, Doha"
+  },
+  "no": {
+   "tr": "HC.MS.03154",
+   "en": "HC.MS.03154"
+  },
+  "kisa": {
+   "tr": "Doha, HC.MS.03154",
+   "en": "Doha, HC.MS.03154"
+  },
+  "yaprak": "4v",
+  "tarih": null,
+  "hak": "Qatar National Library, Heritage Library",
+  "soz": {
+   "tr": "Hemze yazılı değil: خسين.",
+   "en": "No hamza is written: خسين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/1454/page/4v",
+  "kelime": {
+   "2:65": [
+    11
+   ]
+  },
+  "ceviriyazi": {
+   "2:65": [
+    "حسىں"
+   ]
+  },
+  "en": 1200,
+  "boy": 384,
+  "odak": 59
+ },
+ {
+  "dosya": "2-123-samarkand.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "2:123"
+  ],
+  "yazi": {
+   "2:123": [
+    "شيا"
+   ]
+  },
+  "kurum": {
+   "tr": "Semerkant nüshasının 1905 tıpkıbasımı, Berlin Devlet Kütüphanesi",
+   "en": "1905 facsimile of the Samarkand codex, Berlin State Library"
+  },
+  "no": {
+   "tr": "gr.2\" Zu 5956",
+   "en": "gr.2\" Zu 5956"
+  },
+  "kisa": {
+   "tr": "Semerkant nüshası",
+   "en": "Samarkand codex"
+  },
+  "yaprak": "21r",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: شيا.",
+   "en": "No hamza is written: شيا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/141/page/21r",
+  "kelime": {
+   "2:123": [
+    7
+   ]
+  },
+  "ceviriyazi": {
+   "2:123": [
+    "سىا"
+   ]
+  },
+  "en": 1200,
+  "boy": 469,
+  "odak": 21
+ },
+ {
+  "dosya": "2-282-david-86.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "2:282"
+  ],
+  "yazi": {
+   "2:282": [
+    "تسموا"
+   ]
+  },
+  "kurum": {
+   "tr": "David Koleksiyonu, Kopenhag",
+   "en": "The David Collection, Copenhagen"
+  },
+  "no": {
+   "tr": "86/2003, palimpsestin üst yazısı",
+   "en": "86/2003, upper text of a palimpsest"
+  },
+  "kisa": {
+   "tr": "Kopenhag, David 86/2003",
+   "en": "Copenhagen, David 86/2003"
+  },
+  "yaprak": "1r",
+  "tarih": null,
+  "hak": "Davids Samling, København",
+  "soz": {
+   "tr": "Hemze yazılı değil: تسموا. Alttaki soluk harfler, silinip üstüne yazılmış daha eski bir metindendir.",
+   "en": "No hamza is written: تسموا. The pale letters underneath belong to an older text that was erased and written over."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/142/page/1r",
+  "kelime": {
+   "2:282": [
+    78
+   ]
+  },
+  "ceviriyazi": {
+   "2:282": [
+    "ٮسموا"
+   ]
+  },
+  "en": 1200,
+  "boy": 413,
+  "odak": 41
+ },
+ {
+  "dosya": "6-143-arabe-328.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "6:143"
+  ],
+  "yazi": {
+   "6:143": [
+    "نبونى"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "28v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: نبونى.",
+   "en": "No hamza is written: نبونى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/28v",
+  "kelime": {
+   "6:143": [
+    18
+   ]
+  },
+  "ceviriyazi": {
+   "6:143": [
+    "ںٮوںى"
+   ]
+  },
+  "en": 1200,
+  "boy": 416,
+  "odak": 35
+ },
+ {
+  "dosya": "7-127-arabe-328.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "7:127"
+  ],
+  "yazi": {
+   "7:127": [
+    "والهتك"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "35r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: والهتك.",
+   "en": "No hamza is written: والهتك."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/35r",
+  "kelime": {
+   "7:127": [
+    12
+   ]
+  },
+  "en": 1200,
+  "boy": 442,
+  "odak": 24,
+  "ceviriyazi": {
+   "7:127": [
+    "والهٮک"
+   ]
+  }
+ },
+ {
+  "dosya": "7-165-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "7:165"
+  ],
+  "yazi": {
+   "7:165": [
+    "بيس"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "63r",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: بيس.",
+   "en": "No hamza is written: بيس."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/63r",
+  "kelime": {
+   "7:165": [
+    14
+   ]
+  },
+  "ceviriyazi": {
+   "7:165": [
+    "بٮس"
+   ]
+  },
+  "en": 1200,
+  "boy": 372,
+  "odak": 34
+ },
+ {
+  "dosya": "10-18-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "10:18"
+  ],
+  "yazi": {
+   "10:18": [
+    "اتنبون"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "78r",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: اتنبون.",
+   "en": "No hamza is written: اتنبون."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/78r",
+  "kelime": {
+   "10:18": [
+    15
+   ]
+  },
+  "ceviriyazi": {
+   "10:18": [
+    "اتنبون"
+   ]
+  },
+  "en": 1200,
+  "boy": 359,
+  "odak": 54
+ },
+ {
+  "dosya": "10-27-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "10:27"
+  ],
+  "yazi": {
+   "10:27": [
+    "السيات"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "78v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: السيات.",
+   "en": "No hamza is written: السيات."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/78v",
+  "kelime": {
+   "10:27": [
+    2
+   ]
+  },
+  "ceviriyazi": {
+   "10:27": [
+    "السٮات"
+   ]
+  },
+  "en": 1200,
+  "boy": 401,
+  "odak": 28
+ },
+ {
+  "dosya": "10-41-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "10:41"
+  ],
+  "yazi": {
+   "10:41": [
+    "بريون",
+    "برى"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "79v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: بريون، برى.",
+   "en": "No hamza is written: بريون، برى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/79v",
+  "kelime": {
+   "10:41": [
+    8,
+    12
+   ]
+  },
+  "ceviriyazi": {
+   "10:41": [
+    "برٮون",
+    "برے"
+   ]
+  },
+  "en": 1200,
+  "boy": 286,
+  "odak": 82
+ },
+ {
+  "dosya": "10-49-arabe-328.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "10:49"
+  ],
+  "yazi": {
+   "10:49": [
+    "يستخرون"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "47v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: يستخرون.",
+   "en": "No hamza is written: يستخرون."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/47v",
+  "kelime": {
+   "10:49": [
+    18
+   ]
+  },
+  "ceviriyazi": {
+   "10:49": [
+    "ىسٮحروں"
+   ]
+  },
+  "en": 1200,
+  "boy": 468,
+  "odak": 41
+ },
+ {
+  "dosya": "11-9-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "11:9"
+  ],
+  "yazi": {
+   "11:9": [
+    "ليوس"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "83r",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: ليوس.",
+   "en": "No hamza is written: ليوس."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/83r",
+  "kelime": {
+   "11:9": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "11:9": [
+    "لٮوس"
+   ]
+  },
+  "en": 1200,
+  "boy": 375,
+  "odak": 51,
+  "ayrica": [
+   "17:83",
+   "41:49"
+  ]
+ },
+ {
+  "dosya": "11-35-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "11:35"
+  ],
+  "yazi": {
+   "11:35": [
+    "برى"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "84v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: برى.",
+   "en": "No hamza is written: برى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/84v",
+  "kelime": {
+   "11:35": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "11:35": [
+    "برے"
+   ]
+  },
+  "en": 1200,
+  "boy": 391,
+  "odak": 50
+ },
+ {
+  "dosya": "11-74-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "11:74"
+  ],
+  "yazi": {
+   "11:74": [
+    "وجاته"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "86v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: وجاته.",
+   "en": "No hamza is written: وجاته."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/86v",
+  "kelime": {
+   "11:74": [
+    5
+   ]
+  },
+  "ceviriyazi": {
+   "11:74": [
+    "وجاته"
+   ]
+  },
+  "en": 1200,
+  "boy": 372,
+  "odak": 37
+ },
+ {
+  "dosya": "12-29-or-2165.jpg",
+  "konu": "hemzesiz",
+  "tur": "ceviri",
+  "yer": [
+   "12:29"
+  ],
+  "yazi": {
+   "12:29": [
+    "الخاطين"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "24v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "Hemze yazılı değil: الخاطين.",
+   "en": "No hamza is written: الخاطين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/24v",
+  "kelime": {
+   "12:29": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "12:29": [
+    "الحاطٮں"
+   ]
+  },
+  "en": 1200,
+  "boy": 274,
+  "odak": 63
+ },
+ {
+  "dosya": "12-80-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "12:80"
+  ],
+  "yazi": {
+   "12:80": [
+    "استيسوا"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "92v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: استيسوا.",
+   "en": "No hamza is written: استيسوا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/92v",
+  "kelime": {
+   "12:80": [
+    1
+   ]
+  },
+  "ceviriyazi": {
+   "12:80": [
+    "استٮسوا"
+   ]
+  },
+  "en": 1200,
+  "boy": 331,
+  "odak": 32
+ },
+ {
+  "dosya": "12-82-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "12:82"
+  ],
+  "yazi": {
+   "12:82": [
+    "وسل"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "92v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: وسل.",
+   "en": "No hamza is written: وسل."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/92v",
+  "kelime": {
+   "12:82": [
+    0
+   ]
+  },
+  "ceviriyazi": {
+   "12:82": [
+    "وسل"
+   ]
+  },
+  "en": 1200,
+  "boy": 372,
+  "odak": 55,
+  "ayrica": [
+   "43:45"
+  ]
+ },
+ {
+  "dosya": "12-87-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "12:87"
+  ],
+  "yazi": {
+   "12:87": [
+    "تايسوا",
+    "يايس"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "92v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Elif yazılı, hemze yok: تايسوا، يايس.",
+   "en": "The alif is written, the hamza is not: تايسوا، يايس."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/92v",
+  "kelime": {
+   "12:87": [
+    7,
+    13
+   ]
+  },
+  "ceviriyazi": {
+   "12:87": [
+    "تاٮسوا",
+    "ٮاٮس"
+   ]
+  },
+  "en": 1200,
+  "boy": 397,
+  "odak": 18
+ },
+ {
+  "dosya": "12-91-arabe-328.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "12:91"
+  ],
+  "yazi": {
+   "12:91": [
+    "لخطين"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "49r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: لخطين.",
+   "en": "No hamza is written: لخطين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/49r",
+  "kelime": {
+   "12:91": [
+    8
+   ]
+  },
+  "ceviriyazi": {
+   "12:91": [
+    "لحطىں"
+   ]
+  },
+  "en": 1200,
+  "boy": 424,
+  "odak": 49
+ },
+ {
+  "dosya": "12-97-arabe-328.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "12:97"
+  ],
+  "yazi": {
+   "12:97": [
+    "خطين"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "49r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: خطين.",
+   "en": "No hamza is written: خطين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/49r",
+  "kelime": {
+   "12:97": [
+    7
+   ]
+  },
+  "ceviriyazi": {
+   "12:97": [
+    "حطىں"
+   ]
+  },
+  "en": 1200,
+  "boy": 418,
+  "odak": 51
+ },
+ {
+  "dosya": "12-105-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "12:105"
+  ],
+  "yazi": {
+   "12:105": [
+    "ايه"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "93v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: ايه.",
+   "en": "No hamza is written: ايه."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/93v",
+  "kelime": {
+   "12:105": [
+    2
+   ]
+  },
+  "ceviriyazi": {
+   "12:105": [
+    "اٮه"
+   ]
+  },
+  "en": 1200,
+  "boy": 386,
+  "odak": 26
+ },
+ {
+  "dosya": "12-109-arabe-328.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "12:109"
+  ],
+  "yazi": {
+   "12:109": [
+    "الاخره"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "49v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: الاخره. Kelimenin ilk elifi bir üst satırın sonundadır.",
+   "en": "No hamza is written: الاخره. The first alif of the word stands at the end of the line above."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/49v",
+  "kelime": {
+   "12:109": [
+    23
+   ]
+  },
+  "ceviriyazi": {
+   "12:109": [
+    "الاحره"
+   ]
+  },
+  "en": 1200,
+  "boy": 430,
+  "odak": 85
+ },
+ {
+  "dosya": "13-14-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "13:14"
+  ],
+  "yazi": {
+   "13:14": [
+    "دعا"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "94v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: دعا.",
+   "en": "No hamza is written: دعا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/94v",
+  "kelime": {
+   "13:14": [
+    22
+   ]
+  },
+  "ceviriyazi": {
+   "13:14": [
+    "دعا"
+   ]
+  },
+  "en": 1200,
+  "boy": 374,
+  "odak": 55
+ },
+ {
+  "dosya": "13-29-arabe-328.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "13:29"
+  ],
+  "yazi": {
+   "13:29": [
+    "ماب"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "51r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: ماب.",
+   "en": "No hamza is written: ماب."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/51r",
+  "kelime": {
+   "13:29": [
+    7
+   ]
+  },
+  "ceviriyazi": {
+   "13:29": [
+    "ماٮ"
+   ]
+  },
+  "ayrica": [
+   "38:25",
+   "38:40",
+   "38:49",
+   "38:55",
+   "78:22",
+   "78:39"
+  ],
+  "en": 1200,
+  "boy": 428,
+  "odak": 29
+ },
+ {
+  "dosya": "13-31-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "13:31"
+  ],
+  "yazi": {
+   "13:31": [
+    "يايس"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "95v",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Elif yazılı, hemze yok: يايس.",
+   "en": "The alif is written, the hamza is not: يايس."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/95v",
+  "kelime": {
+   "13:31": [
+    19
+   ]
+  },
+  "ceviriyazi": {
+   "13:31": [
+    "ٮاٮس"
+   ]
+  },
+  "en": 1200,
+  "boy": 375,
+  "odak": 26
+ },
+ {
+  "dosya": "13-33-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "13:33"
+  ],
+  "yazi": {
+   "13:33": [
+    "تنبونه"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "96r",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: تنبونه.",
+   "en": "No hamza is written: تنبونه."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/96r",
+  "kelime": {
+   "13:33": [
+    14
+   ]
+  },
+  "ceviriyazi": {
+   "13:33": [
+    "تنبونه"
+   ]
+  },
+  "en": 1200,
+  "boy": 367,
+  "odak": 48
+ },
+ {
+  "dosya": "13-36-we-ii-1913.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "13:36"
+  ],
+  "yazi": {
+   "13:36": [
+    "ماب"
+   ]
+  },
+  "kurum": {
+   "tr": "Berlin Devlet Kütüphanesi",
+   "en": "Berlin State Library"
+  },
+  "no": {
+   "tr": "Wetzstein II 1913",
+   "en": "Wetzstein II 1913"
+  },
+  "kisa": {
+   "tr": "Berlin, Wetzstein II 1913",
+   "en": "Berlin, Wetzstein II 1913"
+  },
+  "yaprak": "96r",
+  "tarih": {
+   "tr": "660–710",
+   "en": "660–710"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Hemze yazılı değil: ماب.",
+   "en": "No hamza is written: ماب."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/163/page/96r",
+  "kelime": {
+   "13:36": [
+    24
+   ]
+  },
+  "ceviriyazi": {
+   "13:36": [
+    "ماب"
+   ]
+  },
+  "en": 1200,
+  "boy": 362,
+  "odak": 44,
+  "ayrica": [
+   "38:25",
+   "38:40",
+   "38:49",
+   "38:55"
+  ]
+ },
+ {
+  "dosya": "14-21-arabe-331.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "14:21"
+  ],
+  "yazi": {
+   "14:21": [
+    "شى"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 331",
+   "en": "Arabe 331"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 331",
+   "en": "Paris, Arabe 331"
+  },
+  "yaprak": "22v",
+  "tarih": {
+   "tr": "660–700",
+   "en": "660–700"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: شى.",
+   "en": "No hamza is written: شى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/32/page/22v",
+  "kelime": {
+   "14:21": [
+    19
+   ]
+  },
+  "ceviriyazi": {
+   "14:21": [
+    "شے"
+   ]
+  },
+  "en": 1200,
+  "boy": 418,
+  "odak": 20
+ },
+ {
+  "dosya": "14-37-arabe-328.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "14:37"
+  ],
+  "yazi": {
+   "14:37": [
+    "افده"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "53r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: افده.",
+   "en": "No hamza is written: افده."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/53r",
+  "kelime": {
+   "14:37": [
+    16
+   ]
+  },
+  "ceviriyazi": {
+   "14:37": [
+    "اڡده"
+   ]
+  },
+  "en": 1200,
+  "boy": 416,
+  "odak": 39,
+  "ayrica": [
+   "6:113"
+  ]
+ },
+ {
+  "dosya": "14-38-arabe-331.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "14:38"
+  ],
+  "yazi": {
+   "14:38": [
+    "شى"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 331",
+   "en": "Arabe 331"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 331",
+   "en": "Paris, Arabe 331"
+  },
+  "yaprak": "23v",
+  "tarih": {
+   "tr": "660–700",
+   "en": "660–700"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: شى.",
+   "en": "No hamza is written: شى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/32/page/23v",
+  "kelime": {
+   "14:38": [
+    12
+   ]
+  },
+  "ceviriyazi": {
+   "14:38": [
+    "سے"
+   ]
+  },
+  "en": 1200,
+  "boy": 447,
+  "odak": 30
+ },
+ {
+  "dosya": "15-19-arabe-331.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "15:19"
+  ],
+  "yazi": {
+   "15:19": [
+    "شى"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 331",
+   "en": "Arabe 331"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 331",
+   "en": "Paris, Arabe 331"
+  },
+  "yaprak": "24v",
+  "tarih": {
+   "tr": "660–700",
+   "en": "660–700"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: شى.",
+   "en": "No hamza is written: شى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/32/page/24v",
+  "kelime": {
+   "15:19": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "15:19": [
+    "شے"
+   ]
+  },
+  "en": 1200,
+  "boy": 450,
+  "odak": 65
+ },
+ {
+  "dosya": "17-83-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "17:83"
+  ],
+  "yazi": {
+   "17:83": [
+    "يوسا"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "3v",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Hemze yazılı değil: يوسا.",
+   "en": "No hamza is written: يوسا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/3v",
+  "kelime": {
+   "17:83": [
+    11
+   ]
+  },
+  "ceviriyazi": {
+   "17:83": [
+    "ٮوسا"
+   ]
+  },
+  "ayrica": [
+   "11:9",
+   "41:49"
+  ],
+  "en": 1200,
+  "boy": 415,
+  "odak": 37
+ },
+ {
+  "dosya": "22-17-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "22:17"
+  ],
+  "yazi": {
+   "22:17": [
+    "والصبين"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "25r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Hemze yazılı değil: والصبين.",
+   "en": "No hamza is written: والصبين."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/25r",
+  "kelime": {
+   "22:17": [
+    5
+   ]
+  },
+  "ceviriyazi": {
+   "22:17": [
+    "والصبٮں"
+   ]
+  },
+  "ayrica": [
+   "2:62",
+   "5:69"
+  ],
+  "en": 1200,
+  "boy": 452,
+  "odak": 66
+ },
+ {
+  "dosya": "29-20-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "29:20"
+  ],
+  "yazi": {
+   "29:20": [
+    "شى"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "55v",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Hemze yazılı değil: شى.",
+   "en": "No hamza is written: شى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/55v",
+  "kelime": {
+   "29:20": [
+    17
+   ]
+  },
+  "ceviriyazi": {
+   "29:20": [
+    "سے"
+   ]
+  },
+  "en": 1200,
+  "boy": 587,
+  "odak": 13
+ },
+ {
+  "dosya": "31-12-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "31:12"
+  ],
+  "yazi": {
+   "31:12": [
+    "اتينا"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "62r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "İlk yazımda hemze yok: اتينا. Elifin yanındaki gri işaret sonradan konmuş bir hemzedir.",
+   "en": "The first hand has no hamza: اتينا. The grey sign beside the alif is a hamza added later."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/62r",
+  "kelime": {
+   "31:12": [
+    1
+   ]
+  },
+  "ceviriyazi": {
+   "31:12": [
+    "اتٮنا"
+   ]
+  },
+  "en": 1200,
+  "boy": 465,
+  "odak": 62
+ },
+ {
+  "dosya": "31-21-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "31:21"
+  ],
+  "yazi": {
+   "31:21": [
+    "ابانا"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "62v",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "İlk yazımda baştaki elif tektir: ابانا. Yanındaki gri iz sonradan konmuş bir işarettir. Kelime iki satıra bölünmüştür.",
+   "en": "In the first hand there is a single alif at the start: ابانا. The grey trace beside it was added later. The word is split over two lines."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/62v",
+  "kelime": {
+   "31:21": [
+    13
+   ]
+  },
+  "ceviriyazi": {
+   "31:21": [
+    "ابانا"
+   ]
+  },
+  "en": 1200,
+  "boy": 225,
+  "odak": 9
+ },
+ {
+  "dosya": "31-31-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "31:31"
+  ],
+  "yazi": {
+   "31:31": [
+    "ايته"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "63r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "İlk yazımda hemze yok: ايته. Elifin yanındaki gri işaret sonradan konmuş bir hemzedir.",
+   "en": "The first hand has no hamza: ايته. The grey sign beside the alif is a hamza added later."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/63r",
+  "kelime": {
+   "31:31": [
+    11
+   ]
+  },
+  "ceviriyazi": {
+   "31:31": [
+    "اٮته"
+   ]
+  },
+  "en": 1200,
+  "boy": 447,
+  "odak": 48
+ },
+ {
+  "dosya": "31-31b-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "31:31"
+  ],
+  "yazi": {
+   "31:31": [
+    "لايت"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "63r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "İlk yazımda hemze yok: لايت. Elifin yanındaki gri işaret sonradan konmuş bir hemzedir.",
+   "en": "The first hand has no hamza: لايت. The grey sign beside the alif is a hamza added later."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/63r",
+  "kelime": {
+   "31:31": [
+    15
+   ]
+  },
+  "ceviriyazi": {
+   "31:31": [
+    "لاٮت"
+   ]
+  },
+  "en": 1200,
+  "boy": 447,
+  "odak": 43
+ },
+ {
+  "dosya": "31-32-is-1615.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "31:32"
+  ],
+  "yazi": {
+   "31:32": [
+    "باييتنا",
+    "ختار"
+   ]
+  },
+  "kurum": {
+   "tr": "Chester Beatty Kütüphanesi, Dublin",
+   "en": "Chester Beatty Library, Dublin"
+  },
+  "no": {
+   "tr": "Is 1615 I",
+   "en": "Is 1615 I"
+  },
+  "kisa": {
+   "tr": "Dublin, Is 1615 I",
+   "en": "Dublin, Is 1615 I"
+  },
+  "yaprak": "7r",
+  "tarih": {
+   "tr": "640–700",
+   "en": "640–700"
+  },
+  "hak": "© The Trustees of the Chester Beatty Library, Dublin",
+  "soz": {
+   "tr": "Hemze yazılı değil, ye iki dişle yazılı: باييتنا. İkinci kelimenin elifi satırda: ختار.",
+   "en": "No hamza is written, and the ya has two teeth: باييتنا. The alif of the second word is on the line: ختار."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/377/page/7r",
+  "kelime": {
+   "31:32": [
+    17,
+    20
+   ]
+  },
+  "ceviriyazi": {
+   "31:32": [
+    "ٮاٮٮتٮا",
+    "ختار"
+   ]
+  },
+  "benzer": true,
+  "en": 1200,
+  "boy": 315,
+  "odak": 15
+ },
+ {
+  "dosya": "31-32-or-2165.jpg",
+  "konu": "hemzesiz",
+  "tur": "ceviri",
+  "yer": [
+   "31:32"
+  ],
+  "yazi": {
+   "31:32": [
+    "بايتنا",
+    "ختار"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "92v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "Hemze yazılı değil: بايتنا. Kelime iki satıra bölünmüştür. İkinci kelimenin elifi satırda: ختار.",
+   "en": "No hamza is written: بايتنا. The word is split over two lines. The alif of the second word is on the line: ختار."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/92v",
+  "kelime": {
+   "31:32": [
+    17,
+    20
+   ]
+  },
+  "ceviriyazi": {
+   "31:32": [
+    "ٮاٮٮٮا",
+    "ختار"
+   ]
+  },
+  "en": 1200,
+  "boy": 366,
+  "odak": 58
+ },
+ {
+  "dosya": "31-33-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "31:33"
+  ],
+  "yazi": {
+   "31:33": [
+    "شيا"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "63v",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "İlk yazımda hemze yok: شيا. Üstündeki gri işaret sonradan konmuştur.",
+   "en": "The first hand has no hamza: شيا. The grey sign above it was added later."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/63v",
+  "kelime": {
+   "31:33": [
+    17
+   ]
+  },
+  "ceviriyazi": {
+   "31:33": [
+    "سٮا"
+   ]
+  },
+  "en": 1200,
+  "boy": 369,
+  "odak": 24
+ },
+ {
+  "dosya": "32-7-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "32:7"
+  ],
+  "yazi": {
+   "32:7": [
+    "شى"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "64r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Hemze yazılı değil: شى.",
+   "en": "No hamza is written: شى."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/64r",
+  "kelime": {
+   "32:7": [
+    3
+   ]
+  },
+  "ceviriyazi": {
+   "32:7": [
+    "سى"
+   ]
+  },
+  "en": 1200,
+  "boy": 424,
+  "odak": 34
+ },
+ {
+  "dosya": "32-9-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "32:9",
+   "32:10"
+  ],
+  "yazi": {
+   "32:9": [
+    "والافده"
+   ],
+   "32:10": [
+    "اذا",
+    "انا"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "64r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Hemze yazılı değil: والافده. 32:10’da da iki kelime tek elifle başlar: اذا، انا. Bizdeki ye (اَيِذَا، اَيِنَّا) bu nüshada yok.",
+   "en": "No hamza is written: والافده. In 32:10 both words, too, begin with a single alif: اذا، انا. The ya of ours (اَيِذَا، اَيِنَّا) is not in this manuscript."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/64r",
+  "kelime": {
+   "32:9": [
+    10
+   ],
+   "32:10": [
+    1,
+    5
+   ]
+  },
+  "ceviriyazi": {
+   "32:9": [
+    "والاڡده"
+   ],
+   "32:10": [
+    "ادا",
+    "انا"
+   ]
+  },
+  "benzer": [
+   "32:10"
+  ],
+  "en": 1200,
+  "boy": 318,
+  "odak": 54
+ },
+ {
+  "dosya": "32-13-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "32:13"
+  ],
+  "yazi": {
+   "32:13": [
+    "لاتينا"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "64r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Hemze yazılı değil: لاتينا.",
+   "en": "No hamza is written: لاتينا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/64r",
+  "kelime": {
+   "32:13": [
+    2
+   ]
+  },
+  "ceviriyazi": {
+   "32:13": [
+    "لاتٮنا"
+   ]
+  },
+  "en": 1200,
+  "boy": 404,
+  "odak": 35
+ },
+ {
+  "dosya": "32-15-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "32:15"
+  ],
+  "yazi": {
+   "32:15": [
+    "باييتنا"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "64r",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Hemze yazılı değil, ye iki dişle yazılı: باييتنا.",
+   "en": "No hamza is written, and the ya has two teeth: باييتنا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/64r",
+  "kelime": {
+   "32:15": [
+    2
+   ]
+  },
+  "ceviriyazi": {
+   "32:15": [
+    "باٮٮتٮا"
+   ]
+  },
+  "benzer": true,
+  "en": 1200,
+  "boy": 404,
+  "odak": 32
+ },
+ {
+  "dosya": "32-15-or-2165.jpg",
+  "konu": "hemzesiz",
+  "tur": "ceviri",
+  "yer": [
+   "32:15"
+  ],
+  "yazi": {
+   "32:15": [
+    "بايتنا"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "93v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "Hemze yazılı değil: بايتنا.",
+   "en": "No hamza is written: بايتنا."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/93v",
+  "kelime": {
+   "32:15": [
+    2
+   ]
+  },
+  "ceviriyazi": {
+   "32:15": [
+    "ٮاٮتٮا"
+   ]
+  },
+  "en": 1200,
+  "boy": 274,
+  "odak": 53
+ },
+ {
+  "dosya": "32-22-ma-vi-165.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "32:22"
+  ],
+  "yazi": {
+   "32:22": [
+    "باييت"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "64v",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Hemze yazılı değil, ye iki dişle yazılı: باييت.",
+   "en": "No hamza is written, and the ya has two teeth: باييت."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/64v",
+  "kelime": {
+   "32:22": [
+    4
+   ]
+  },
+  "ceviriyazi": {
+   "32:22": [
+    "باٮٮت"
+   ]
+  },
+  "benzer": true,
+  "en": 1200,
+  "boy": 364,
+  "odak": 59
+ },
+ {
+  "dosya": "32-22-or-2165.jpg",
+  "konu": "hemzesiz",
+  "tur": "ceviri",
+  "yer": [
+   "32:22"
+  ],
+  "yazi": {
+   "32:22": [
+    "بايت"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "93v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "Hemze yazılı değil: بايت.",
+   "en": "No hamza is written: بايت."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/93v",
+  "kelime": {
+   "32:22": [
+    4
+   ]
+  },
+  "ceviriyazi": {
+   "32:22": [
+    "ٮاٮٮ"
+   ]
+  },
+  "en": 1200,
+  "boy": 274,
+  "odak": 61
+ },
+ {
+  "dosya": "41-38-is-1615.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "41:38"
+  ],
+  "yazi": {
+   "41:38": [
+    "يسمون"
+   ]
+  },
+  "kurum": {
+   "tr": "Chester Beatty Kütüphanesi, Dublin",
+   "en": "Chester Beatty Library, Dublin"
+  },
+  "no": {
+   "tr": "Is 1615 I",
+   "en": "Is 1615 I"
+  },
+  "kisa": {
+   "tr": "Dublin, Is 1615 I",
+   "en": "Dublin, Is 1615 I"
+  },
+  "yaprak": "23v",
+  "tarih": {
+   "tr": "640–700",
+   "en": "640–700"
+  },
+  "hak": "© The Trustees of the Chester Beatty Library, Dublin",
+  "soz": {
+   "tr": "Hemze yazılı değil: يسمون.",
+   "en": "No hamza is written: يسمون."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/377/page/23v",
+  "kelime": {
+   "41:38": [
+    11
+   ]
+  },
+  "ceviriyazi": {
+   "41:38": [
+    "ٮسموں"
+   ]
+  },
+  "ayrica": [
+   "41:49"
+  ],
+  "en": 1200,
+  "boy": 387,
+  "odak": 59
+ },
+ {
+  "dosya": "41-49-is-1615.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "41:49"
+  ],
+  "yazi": {
+   "41:49": [
+    "فيوس"
+   ]
+  },
+  "kurum": {
+   "tr": "Chester Beatty Kütüphanesi, Dublin",
+   "en": "Chester Beatty Library, Dublin"
+  },
+  "no": {
+   "tr": "Is 1615 I",
+   "en": "Is 1615 I"
+  },
+  "kisa": {
+   "tr": "Dublin, Is 1615 I",
+   "en": "Dublin, Is 1615 I"
+  },
+  "yaprak": "24r",
+  "tarih": {
+   "tr": "640–700",
+   "en": "640–700"
+  },
+  "hak": "© The Trustees of the Chester Beatty Library, Dublin",
+  "soz": {
+   "tr": "Hemze yazılı değil: فيوس.",
+   "en": "No hamza is written: فيوس."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/377/page/24r",
+  "kelime": {
+   "41:49": [
+    9
+   ]
+  },
+  "ceviriyazi": {
+   "41:49": [
+    "ڡٮوس"
+   ]
+  },
+  "ayrica": [
+   "11:9",
+   "17:83"
+  ],
+  "en": 1200,
+  "boy": 414,
+  "odak": 50
+ },
+ {
+  "dosya": "46-26-arabe-331.jpg",
+  "konu": "hemzesiz",
+  "tur": "yazma",
+  "yer": [
+   "46:26"
+  ],
+  "yazi": {
+   "46:26": [
+    "وافده"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 331",
+   "en": "Arabe 331"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 331",
+   "en": "Paris, Arabe 331"
+  },
+  "yaprak": "37r",
+  "tarih": {
+   "tr": "660–700",
+   "en": "660–700"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Hemze yazılı değil: وافده.",
+   "en": "No hamza is written: وافده."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/32/page/37r",
+  "kelime": {
+   "46:26": [
+    10
+   ]
+  },
+  "ceviriyazi": {
+   "46:26": [
+    "واڡده"
+   ]
+  },
+  "ayrica": [
+   "104:7"
+  ],
+  "en": 1200,
+  "boy": 438,
+  "odak": 46
+ },
+ {
+  "dosya": "11-29-arabe-328c.jpg",
+  "konu": "elifsiz",
+  "tur": "yazma",
+  "yer": [
+   "11:29"
+  ],
+  "yazi": {
+   "11:29": [
+    "بطرد"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (c)",
+   "en": "Arabe 328 (c)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (c)",
+   "en": "Paris, Arabe 328 (c)"
+  },
+  "yaprak": "74v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı değil: بطرد.",
+   "en": "The long alif is not written as a letter: بطرد."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/158/page/74v",
+  "kelime": {
+   "11:29": [
+    12
+   ]
+  },
+  "ceviriyazi": {
+   "11:29": [
+    "بطرد"
+   ]
+  },
+  "en": 1200,
+  "boy": 386,
+  "odak": 47,
+  "ayrica": [
+   "26:114"
+  ]
+ },
+ {
+  "dosya": "11-107-or-2165.jpg",
+  "konu": "elifsiz",
+  "tur": "ceviri",
+  "yer": [
+   "11:107",
+   "11:108"
+  ],
+  "yazi": {
+   "11:107": [
+    "دمت"
+   ],
+   "11:108": [
+    "دامت"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "23r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "107. ayette elif yok: دمت. Aynı söz 108. ayette elifle: دامت; o elif sonradan düzeltilmiştir (mavi). Sarı, bugünkü baskının ardına elif koyduğu harftir; 107’de فعل de elifsizdir.",
+   "en": "No alif in verse 107: دمت. The same phrase has one in verse 108: دامت; that alif was corrected later (blue). Yellow marks a letter after which today’s print has an alif; in 107 فعل lacks it too."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/23r",
+  "kelime": {
+   "11:107": [
+    3
+   ],
+   "11:108": [
+    8
+   ]
+  },
+  "ceviriyazi": {
+   "11:107": [
+    "دمت"
+   ],
+   "11:108": [
+    "دامت"
+   ]
+  },
+  "en": 1200,
+  "boy": 549,
+  "odak": 30
+ },
+ {
+  "dosya": "12-11-or-2165.jpg",
+  "konu": "elifsiz",
+  "tur": "ceviri",
+  "yer": [
+   "12:11"
+  ],
+  "yazi": {
+   "12:11": [
+    "يابنا"
+   ]
+  },
+  "kurum": {
+   "tr": "Britanya Kütüphanesi, Londra",
+   "en": "British Library, London"
+  },
+  "no": {
+   "tr": "Or. 2165",
+   "en": "Or. 2165"
+  },
+  "kisa": {
+   "tr": "Londra, Or. 2165",
+   "en": "London, Or. 2165"
+  },
+  "yaprak": "24r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı değil: يابنا. Sarı, bugünkü baskının ardına elif koyduğu harftir.",
+   "en": "The long alif is not written as a letter: يابنا. Yellow marks the letter after which today’s print has an alif."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/12/page/24r",
+  "kelime": {
+   "12:11": [
+    1
+   ]
+  },
+  "ceviriyazi": {
+   "12:11": [
+    "ٮابٮا"
+   ]
+  },
+  "en": 1200,
+  "boy": 274,
+  "odak": 37
+ },
+ {
+  "dosya": "13-38-arabe-328.jpg",
+  "konu": "elifsiz",
+  "tur": "yazma",
+  "yer": [
+   "13:38"
+  ],
+  "yazi": {
+   "13:38": [
+    "كتب"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "51v",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı değil: كتب.",
+   "en": "The long alif is not written as a letter: كتب."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/51v",
+  "kelime": {
+   "13:38": [
+    20
+   ]
+  },
+  "ceviriyazi": {
+   "13:38": [
+    "کٮٮ"
+   ]
+  },
+  "en": 1200,
+  "boy": 368,
+  "odak": 66
+ },
+ {
+  "dosya": "14-18-arabe-331.jpg",
+  "konu": "elifsiz",
+  "tur": "yazma",
+  "yer": [
+   "14:18"
+  ],
+  "yazi": {
+   "14:18": [
+    "كرمد"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 331",
+   "en": "Arabe 331"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 331",
+   "en": "Paris, Arabe 331"
+  },
+  "yaprak": "22v",
+  "tarih": {
+   "tr": "660–700",
+   "en": "660–700"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Uzun elif harf olarak yazılı değil: كرمد.",
+   "en": "The long alif is not written as a letter: كرمد."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/32/page/22v",
+  "kelime": {
+   "14:18": [
+    5
+   ]
+  },
+  "ceviriyazi": {
+   "14:18": [
+    "کرمد"
+   ]
+  },
+  "en": 1200,
+  "boy": 448,
+  "odak": 67
+ },
+ {
+  "dosya": "6-22-arabe-328.jpg",
+  "konu": "cekim",
+  "tur": "yazma",
+  "yer": [
+   "6:22"
+  ],
+  "yazi": {
+   "6:22": [
+    "شركاوكم"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 328 (a)",
+   "en": "Arabe 328 (a)"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 328 (a)",
+   "en": "Paris, Arabe 328 (a)"
+  },
+  "yaprak": "23r",
+  "tarih": {
+   "tr": "640–680",
+   "en": "640–680"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Vav yazılı: شركاوكم. Aynı nüsha onu 10:28’de de yazar; orada hemzeyi isteyen basılı sayıdır.",
+   "en": "The waw is written: شركاوكم. The same manuscript writes it in 10:28 as well; there it is the printed number that asks for the hamza."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/13/page/23r",
+  "kelime": {
+   "6:22": [
+    8
+   ]
+  },
+  "ceviriyazi": {
+   "6:22": [
+    "سرکاوکم"
+   ]
+  },
+  "en": 1200,
+  "boy": 426,
+  "odak": 70
+ },
+ {
+  "dosya": "33-14-ma-vi-165.jpg",
+  "konu": "cekim",
+  "tur": "yazma",
+  "yer": [
+   "33:14"
+  ],
+  "yazi": {
+   "33:14": [
+    "سيلوا"
+   ]
+  },
+  "kurum": {
+   "tr": "Tübingen Üniversite Kütüphanesi",
+   "en": "Tübingen University Library"
+  },
+  "no": {
+   "tr": "Ma VI 165",
+   "en": "Ma VI 165"
+  },
+  "kisa": {
+   "tr": "Tübingen, Ma VI 165",
+   "en": "Tübingen, Ma VI 165"
+  },
+  "yaprak": "65v",
+  "tarih": {
+   "tr": "650–700",
+   "en": "650–700"
+  },
+  "hak": "Universitätsbibliothek Tübingen",
+  "soz": {
+   "tr": "Sin’den sonra elif yok: سيلوا. Gri işaretler sonradan konmuştur.",
+   "en": "No alif after the sin: سيلوا. The grey signs were added later."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/107/page/65v",
+  "kelime": {
+   "33:14": [
+    6
+   ]
+  },
+  "ceviriyazi": {
+   "33:14": [
+    "سٮلوا"
+   ]
+  },
+  "en": 1200,
+  "boy": 428,
+  "odak": 14
+ },
+ {
+  "dosya": "81-8-arabe-5122.jpg",
+  "konu": "cekim",
+  "tur": "yazma",
+  "yer": [
+   "81:8"
+  ],
+  "yazi": {
+   "81:8": [
+    "سيلت"
+   ]
+  },
+  "kurum": {
+   "tr": "Fransa Millî Kütüphanesi, Paris",
+   "en": "Bibliothèque nationale de France, Paris"
+  },
+  "no": {
+   "tr": "Arabe 5122",
+   "en": "Arabe 5122"
+  },
+  "kisa": {
+   "tr": "Paris, Arabe 5122",
+   "en": "Paris, Arabe 5122"
+  },
+  "yaprak": "288v",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "gallica.bnf.fr / Bibliothèque nationale de France",
+  "soz": {
+   "tr": "Sin’den sonra elif yok: سيلت.",
+   "en": "No alif after the sin: سيلت."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/755/page/288v",
+  "kelime": {
+   "81:8": [
+    2
+   ]
+  },
+  "en": 1200,
+  "boy": 202,
+  "odak": 28
+ },
+ {
+  "dosya": "7-69-samarkand.jpg",
+  "konu": "sin",
+  "tur": "yazma",
+  "yer": [
+   "7:69"
+  ],
+  "yazi": {
+   "7:69": [
+    "بسطه"
+   ]
+  },
+  "kurum": {
+   "tr": "Semerkant nüshasının 1905 tıpkıbasımı, Berlin Devlet Kütüphanesi",
+   "en": "1905 facsimile of the Samarkand codex, Berlin State Library"
+  },
+  "no": {
+   "tr": "gr.2\" Zu 5956",
+   "en": "gr.2\" Zu 5956"
+  },
+  "kisa": {
+   "tr": "Semerkant nüshası",
+   "en": "Samarkand codex"
+  },
+  "yaprak": "181r",
+  "tarih": {
+   "tr": "700–800",
+   "en": "700–800"
+  },
+  "hak": "Staatsbibliothek zu Berlin",
+  "soz": {
+   "tr": "Kelime Sin ile yazılı: بسطه. Bu nüsha bugün Taşkent’tedir.",
+   "en": "The word is written with a Sin: بسطه. This codex is kept in Tashkent today."
+  },
+  "kaynak": "https://corpuscoranicum.org/en/manuscripts/141/page/181r",
+  "kelime": {
+   "7:69": [
+    21
+   ]
+  },
+  "en": 1200,
+  "boy": 255,
+  "odak": 84
+ },
+ {
+  "dosya": "68-1-nun.jpg",
+  "konu": "nun",
+  "tur": "liste",
+  "yer": [
+   "68:1"
+  ],
+  "sayfa": 26,
+  "soz": {
+   "tr": "Harfin adı üç harfle yazılı: نون.",
+   "en": "The name of the letter is spelled out with three letters: نون."
+  },
+  "kaynak": null,
+  "kelime": {
+   "68:1": [
+    0
+   ]
+  },
+  "en": 1200,
+  "boy": 202,
+  "odak": 19
+ }
+]

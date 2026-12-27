@@ -66,7 +66,9 @@ yaz('quran.xlsx', zip([
 
 // Hafs yazı tipi bu rakamları ayet gülünün içinde çizer
 const rakam = (n) => String(n).replace(/\d/g, (r) => String.fromCharCode(0x660 + Number(r)));
-const sureHtml = (s, yazi = (t) => t) => `<section id="s${s}"><h2><span>${rakam(s)}</span> ${x(adlar[s])}</h2>${s !== 1 && s !== 9 ? `<p class="b">${yazi(BESMELE)}</p>` : ''}<p>${Object.entries(METIN.diacritics[s]).map(([v, t]) => `${yazi(t)}\u00A0<span class="n">${rakam(v)}</span>`).join(' ')}</p></section>`;
+// 2:33 يَٰءَادَمُ: ye tek başına kalınca küçük elif onun çukuruna düşüyor; yalnız baskıda, kısa bir çizginin üstüne yazılır
+const basim = (t) => t.replace(/يَٰ(?=ء)/g, 'يَـٰ');
+const sureHtml = (s, yazi = (t) => t) => `<section id="s${s}"><h2><span>${rakam(s)}</span> ${x(adlar[s])}</h2>${s !== 1 && s !== 9 ? `<p class="b">${yazi(BESMELE)}</p>` : ''}<p>${Object.entries(METIN.diacritics[s]).map(([v, t]) => `${yazi(basim(t))}\u00A0<span class="n">${rakam(v)}</span>`).join(' ')}</p></section>`;
 const STIL = `@font-face{font-family:Hafs;src:url(Hafs.ttf)}
 body{margin:0;direction:rtl;font-family:Hafs,serif;color:#111}
 h2{margin:1.4em 2px .5em;padding:.25em .6em;border:1.5px solid #1d3f8f;border-radius:.4em;color:#1d3f8f;font-weight:400;text-align:center;break-after:avoid;page-break-after:avoid}
@@ -79,7 +81,7 @@ const sayfa = (baslik, govde) => `<?xml version="1.0" encoding="UTF-8"?>\n<!DOCT
 yaz('quran.epub', zip([
     ['mimetype', 'application/epub+zip', false],
     ['META-INF/container.xml', '<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="q/icerik.opf" media-type="application/oebps-package+xml"/></rootfiles></container>'],
-    ['q/icerik.opf', `<?xml version="1.0" encoding="UTF-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id" xml:lang="ar"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">urn:sha256:${crypto.createHash('sha256').update(JSON.stringify(METIN.diacritics)).digest('hex')}</dc:identifier><dc:title>الْقُرْءَان</dc:title><dc:language>ar</dc:language><dc:rights>The mushaf belongs to GOD. No license covers it.</dc:rights><meta property="dcterms:modified">2026-12-26T00:00:00Z</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="on" href="on.xhtml" media-type="application/xhtml+xml"/><item id="stil" href="stil.css" media-type="text/css"/><item id="hafs" href="Hafs.ttf" media-type="font/ttf"/>${sureler.map((s) => `<item id="s${s}" href="s${s}.xhtml" media-type="application/xhtml+xml"/>`).join('')}</manifest><spine page-progression-direction="rtl"><itemref idref="on"/>${sureler.map((s) => `<itemref idref="s${s}"/>`).join('')}</spine></package>`],
+    ['q/icerik.opf', `<?xml version="1.0" encoding="UTF-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id" xml:lang="ar"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">urn:sha256:${crypto.createHash('sha256').update(JSON.stringify(METIN.diacritics)).digest('hex')}</dc:identifier><dc:title>الْقُرْءَان</dc:title><dc:language>ar</dc:language><dc:rights>The mushaf belongs to GOD. No license covers it.</dc:rights><meta property="dcterms:modified">2026-12-27T00:00:00Z</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="on" href="on.xhtml" media-type="application/xhtml+xml"/><item id="stil" href="stil.css" media-type="text/css"/><item id="hafs" href="Hafs.ttf" media-type="font/ttf"/>${sureler.map((s) => `<item id="s${s}" href="s${s}.xhtml" media-type="application/xhtml+xml"/>`).join('')}</manifest><spine page-progression-direction="rtl"><itemref idref="on"/>${sureler.map((s) => `<itemref idref="s${s}"/>`).join('')}</spine></package>`],
     ['q/nav.xhtml', sayfa('الْقُرْءَان', `<nav epub:type="toc"><ol>${sureler.map((s) => `<li><a href="s${s}.xhtml">${x(adlar[s])}</a></li>`).join('')}</ol></nav>`)],
     ['q/on.xhtml', sayfa('الْقُرْءَان', ON)],
     ['q/stil.css', STIL],
@@ -109,7 +111,7 @@ if (process.argv.includes('--renkli')) pdfYaz('quran-colored.pdf', { yazi: boya,
 
 const farklar = [['sura', 'verse', 'word', 'source', 'ours', 'ours_with_diacritics', 'alif_source', 'alif_ours', 'change']];
 for (const [s, v, t] of ayetler(METIN.plain)) for (const f of esle(`${s}:${v}`, kaynak[s][v], t).satirlar) {
-    if (harfleri(f.kaynak) !== f.bizim) farklar.push([s, v, f.no, f.kaynak, f.bizim, f.yazi, countOf(f.kaynak, 'ا'), countOf(f.bizim, 'ا'), f.islem.join(' ')]);
+    if (harfleri(f.kaynak) !== f.bizim || f.islem.includes('elle')) farklar.push([s, v, f.no, f.kaynak, f.bizim, f.yazi, countOf(f.kaynak, 'ا'), countOf(f.bizim, 'ا'), f.islem.join(' ')]);
 }
 yaz('differences.csv', csv(farklar));
 

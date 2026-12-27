@@ -44,5 +44,5 @@ Aşağıdakiler kendi koşullarıyla kalır, bu lisans onları değiştirmez.
 | `src/assets/Hafs.ttf` | King Fahd Glorious Quran Printing Complex; free to use, copy and distribute, not to be sold or modified · ücretsiz kullanılır ve dağıtılır, satılamaz ve değiştirilemez |
 | `src/assets/qurantft.json` | *Quran: The Final Testament*, Rashad Khalifa; its own rights apply · kendi hakları geçerlidir |
 | `src/assets/counts.json` | Letter counts printed in *Quran: Visual Presentation of the Miracle*, Rashad Khalifa, 1982 · bu kitapta basılı harf sayıları |
-| `pictures/` | Pages of printed mushafs and manuscripts, shown as evidence; rights stay with their owners · kanıt olarak gösterilen mushaf ve nüsha sayfaları, hakları sahiplerindedir |
+| `pictures/`, `src/assets/evidence/` | Pages of printed mushafs, manuscripts and books, cropped and shown as evidence; rights stay with the libraries and owners named under each picture · kanıt olarak kırpılıp gösterilen mushaf, nüsha ve kitap sayfaları, hakları her resmin altında adı geçen kütüphanelerin ve sahiplerindir |
 | `node_modules/` | The licenses of the individual packages · paketlerin kendi lisansları |

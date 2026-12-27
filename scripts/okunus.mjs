@@ -64,7 +64,6 @@ export function okunusAyni(kaynak, bizim) {
             r = dene(!k.h && k.c && harf && ayni, 1, 1)
                 // hemze: satırda, kendi harfinin düz hâlinde ya da elif olarak
                 ?? dene(k.h && b.c === 'ء' && ayni && ['', 'ء', 'ؤ', 'ئ'].includes(k.c), 1, 1, k.c === 'ء' ? '' : 'hemze satırda')
-                ?? dene('ئؤأ'.includes(k.c || '-') && b.c === { 'ئ': 'ى', 'ؤ': 'و', 'أ': 'ا' }[k.c] && !b.m && b1?.c === 'ء' && k.m === b1.m, 1, 2, 'hemze satırda, harfinin yanında')
                 ?? dene(k.h && 'أإ'.includes(k.c || '-') && b.c === 'ا' && ayni, 1, 1)
                 ?? dene(k.h && ayni && ((k.c === 'ؤ' && b.c === 'و') || (k.c === 'ئ' && b.c === (k1 ? 'ي' : 'ى'))), 1, 1, 'işareti yazılmayan hemze, harfi duruyor')
                 // eklenen elif okunmaz: üstünden sonra gelmiyorsa zaten uzun okunamaz, hareke ye'de kalır; üstünden sonra geliyorsa hemzenin harekesini kendi taşır
@@ -75,8 +74,7 @@ export function okunusAyni(kaynak, bizim) {
                 ?? dene(k.c === 'ء' && once?.c === 'أ' && k.m.includes('\u0650') && b.c === 'ي' && ayni, 1, 1, 'hemze ye')
                 ?? dene(k.h && ['', 'ء'].includes(k.c) && uzun && k.m === USTUN && b.c === 'ا' && b.m === CEKER, 2, 1, 'hemze ile uzun a tek elif')
                 // harfi yazılmayan hemze: harekesi çizgide, uzun a'dan sonra elifte
-                ?? dene(k.h && ['', 'ء', 'أ'].includes(k.c) && k.m && cizgi && ayni, 1, 1, 'sayılmayan hemze, harekesi yerinde')
-                ?? dene(k.sessiz && !k.m, 1, 0, 'okunmayan harf yazılmamış')
+                ?? dene(k.h && ['', 'ء'].includes(k.c) && k.m && cizgi && ayni, 1, 1, 'sayılmayan hemze, harekesi yerinde')
                 ?? dene(sonHemze && k.c === 'ى' && !k.m.includes(CEKER) && b.c === 'ي' && ayni && b1?.c === CIZGI && k1.m === b1.m, 2, 2, 'sayılmayan hemze, harekesi yerinde')
                 ?? dene(!k.h && uzun && harf && arti(k.m) === b.m && k2?.c === 'ء' && k2.m && b1?.c === 'ا' && k2.m === b1.m, 3, 2, 'sayılmayan hemze, harekesi elifte')
                 // küçük ye, harf olarak

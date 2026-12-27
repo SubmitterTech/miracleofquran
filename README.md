@@ -6,15 +6,59 @@ An attempt to visualize the miracle of quran CODE 19. I hope GOD is with us.
 # THE MUSHAF
 **The mushaf belongs to GOD. No license covers it. Everyone may use it as they wish.**
 
-The alif count is settled. In all 13 suras where the book counts the alifs, every one of the 1,422 verses matches the printed number. The text is written so that it can be both read and counted: a letter that is counted stands on the line, and what is not counted is not written.
+The alif count is settled. In all 13 suras where the book counts the alifs, every one of the 1,422 verses matches the printed number. All 7,740 printed letter counts of the 29 initialed suras hold. The text is written so that it can be both read and counted: a letter that is counted stands on the line, and what is not counted is not written. The spelling of a word may differ in one place, but no alif correction changes how it is read or what it means. A script checks this word by word.
 
-- [How we reached this mushaf](docs/MUSHAF.md), with the evidence · [Bu mushafa nasıl ulaştık](docs/MUSHAF.tr.md), kanıtlarıyla
 - [Download the mushaf](mushaf/README.md), with and without diacritics: PDF, EPUB, Excel, JSON, CSV, TXT, XML, SQLite · Mushafı indirin, harekeli ve harekesiz
+- [How we reached this mushaf](docs/MUSHAF.md) · [Bu mushafa nasıl ulaştık](docs/MUSHAF.tr.md)
+- [The evidence in pictures](docs/evidence.md) · [Kanıt resimleri](docs/kanitlar.tr.md)
+- [The 81 verses settled one by one](docs/alif-81.md) · [Tek tek çözülen 81 ayet](docs/elif-81.tr.md)
+
+## The chain of evidence
+
+Every correction that rests on manuscripts goes the same way, and every step can be checked by anyone:
+
+1. **The place.** A number that does not match, or a word the counts never reach, points to a verse.
+2. **The manuscript.** We open that verse in the oldest manuscripts at [Corpus Coranicum](https://corpuscoranicum.org/en) and look at the letters, not at the signs added later.
+3. **The picture.** The word is framed, cropped and kept in [`src/assets/evidence`](src/assets/evidence), with the library, the shelfmark, the folio, the date and a link to the source.
+4. **The text.** Only that word is written with the letters the manuscripts show.
+5. **The counts and the reading.** All 7,740 printed numbers are checked again, and every word but eight, which were typed by hand, is compared with its source, sound by sound. If a single one fails, no file is written.
+
+Of the 81 verses that had to be settled one by one, 77 can be shown in an old manuscript with the letters of this mushaf, eight of them in another verse with the same word. Here are a few of them, together with the word written with a Sin (7:69); [the complete table and all the pictures are on the evidence page](docs/evidence.md). A verse opens its pictures, a manuscript opens its page at Corpus Coranicum:
+
+<!-- zincir -->
+| Verse | Source text | This mushaf | Manuscripts, folio, date |
+|---|---|---|---|
+| [2:31](docs/evidence.md#r2-31) | أَنۢبِـُٔونِى | اَنبِـُونِى | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/4v) 4v, 700–800 ✓ |
+| [2:108](docs/evidence.md#r2-108) | سُئِلَ | سُايِلَ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/18r) 18r, 700–800 ✓ |
+| [3:49](docs/evidence.md#r3-49) | إِسْرَٰٓءِيلَ<br>جِئْتُكُم | اِسْرَاءِيلَ<br>جِايْتُكُم | جايتكم: [Tashkent, 11604](https://corpuscoranicum.org/en/manuscripts/547/page/1v) 1v, 660–800 ✓<br>اسراءيل: [Paris, Arabe 337 (b)](https://corpuscoranicum.org/en/manuscripts/559/page/9r) 9r, 700–850<br>اسراءيل: [Paris, Arabe 339](https://corpuscoranicum.org/en/manuscripts/41/page/14v) 14v, 700–900<br>اسراءيل: [Doha, HC.MS.03184](https://corpuscoranicum.org/en/manuscripts/1334/page/1r) 1r, 750–900 ✓ |
+| [3:66](docs/evidence.md#r3-66) | حَٰجَجْتُمْ | حَاجَجْتُمْ | [Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/32v) 32v, 700–800<br>[Dublin, Is 1431](https://corpuscoranicum.org/en/manuscripts/152/page/35r) 35r, 1000–1001 |
+| [3:87](docs/evidence.md#r3-87) | وَٱلْمَلَٰٓئِكَةِ | وَالْمَلَايِكَةِ | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/57r) 57r, 700–800 ✓ |
+| [3:157, 3:158](docs/evidence.md#r3-157) | وَلَئِن | وَلَاِين | [St Petersburg, Marcel 17](https://corpuscoranicum.org/en/manuscripts/333/page/9r) 9r, 660–700 ✓ |
+| [6:38](docs/evidence.md#r6-38) | طَٰٓئِرٍ | طَايِرٍ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/23v) 23v, 640–680 ✓ |
+| [7:69](docs/evidence.md#r7-69) | بَصْۜطَةً | بَسْطَةً | [Samarkand codex](https://corpuscoranicum.org/en/manuscripts/141/page/181r) 181r, 700–800 |
+| [7:95](docs/evidence.md#r7-95) | ٱلسَّيِّئَةِ | السَّيِّاَةِ | [Paris, Arabe 328 (a)](https://corpuscoranicum.org/en/manuscripts/13/page/34v) 34v, 640–680<br>[London, Or. 2165](https://corpuscoranicum.org/en/manuscripts/12/page/3r) 3r, 640–680 |
+| [7:101](docs/evidence.md#r7-101) | بِٱلْبَيِّنَٰتِ | بِالْبَيِّنَاتِ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/59v) 59v, 660–710<br>[Paris, Arabe 5122](https://corpuscoranicum.org/en/manuscripts/755/page/85v) 85v, 700–800 |
+| [11:9](docs/evidence.md#r11-9) | لَيَـُٔوسٌ | لَيَـُوسٌ | [Berlin, Wetzstein II 1913](https://corpuscoranicum.org/en/manuscripts/163/page/83r) 83r, 660–710 ✓ |
+| [29:10](docs/evidence.md#r29-10) | وَلَئِن | وَلَاِين | [Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/55r) 55r, 650–700 ✓<br>[St Petersburg, E-20](https://corpuscoranicum.org/en/manuscripts/165/page/42v) 42v, 660–800 ✓ |
+| [30:58](docs/evidence.md#r30-58) | وَلَئِن | وَلَاِين | [Dublin, Is 1615 I](https://corpuscoranicum.org/en/manuscripts/377/page/6r) 6r, 640–700 ✓<br>[Tübingen, Ma VI 165](https://corpuscoranicum.org/en/manuscripts/107/page/61v) 61v, 650–700 ✓ |
+<!-- /zincir -->
+
+✓ Corpus Coranicum has also published a letter-by-letter transcription of that folio, and the word stands there with the same letters. Where a manuscript differs in a letter, the caption of its picture says so.
+
+One correction shows how it works. In وَلَئِن ("and if") today's printings put the hamza on the ya, where it has no letter of its own, but in ten verses the printed number asks for it. Three manuscripts dated to the seventh century write the word with an alif and a ya, ولاين, and so does this mushaf in all ten ([more](docs/MUSHAF.md#the-letter-of-the-counted-hamza)):
+
+<!-- r29-10 -->
+![29:10](src/assets/evidence/29-10-ma-vi-165.jpg)
+
+*29:10. Both the alif and the ya are written: ولاين. Corpus Coranicum transcribes the letters as ولاٮں. Tübingen University Library, Ma VI 165, folio 55r, 650–700. Picture: Universitätsbibliothek Tübingen. [Source](https://corpuscoranicum.org/en/manuscripts/107/page/55r)*
+<!-- /r29-10 -->
 
 # IN SEARCH OF THE CORRECT MUSHAF
 By seeking refuge in GOD, we are striving to obtain a verifiable and accessible mushaf by examining all the mushafs on earth that we can access, using all the counts and evidence of GOD's Messenger of the Covenant. This effort is being advanced by updating verses with the unvowelled Arabic text obtained from an uthmani mushaf, utilizing the counting methodology hints found in the footnote of Quran The Final Testament 41:53 and in the Y.S. (YASEEN) paragraph in Appendix 1. May GOD be our helper; if GOD wills, our sole purpose is to serve GOD.
 
 ## METHODOLOGY
+
+Appendix 1 of the book begins with "the unique spelling of certain words". A word may be spelled differently in one place; its reading and its meaning never change. The harakat are there to prove it ([the method, step by step](docs/MUSHAF.md#the-method-the-spelling-may-differ-the-reading-and-the-meaning-never)).
 
 ![mothod.png](pictures/mothod.png)
 
